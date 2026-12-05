@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102439">
+  <title>リーディング模擬試験（全2回・各100問） | TOEIC L&amp;R 模擬問題</title>
+  <link rel="icon" href="../icon-192.png">
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; font: 100%/1.65 system-ui, sans-serif; color: #13273b; background: #edf2f7; }
+    body { margin: 0; }
+    main { max-width: 64rem; margin: auto; padding: clamp(1rem, 3vw, 2rem); }
+    [hidden] { display: none !important; }
+    .hero { border-radius: 1.25rem; padding: 1.4rem; color: #f6f9ff; background: linear-gradient(135deg, #102439, #1f4563); margin-bottom: 1rem; }
+    .hero a { color: #b8dcff; }
+    .hero h1 { margin: .4rem 0 .2rem; font-size: clamp(1.5rem, 4vw, 2.15rem); }
+    .hero p { margin: .25rem 0 0; opacity: .92; }
+    .sticky-bar {
+      position: sticky; top: 0; z-index: 20;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem;
+      background: #fff; border: 1px solid #c3d0dd; border-radius: .9rem; padding: .65rem 1rem;
+      margin-bottom: 1rem; box-shadow: 0 4px 12px #10243914;
+    }
+    .bar-group { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+    .pill { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .65rem; border-radius: 999px; background: #edf2f7; font-size: .9rem; font-weight: 700; }
+    .pill.timer-warn { background: #fde8e8; color: #9b1c1c; }
+    .panel { background: #fff; border: 1px solid #c3d0dd; border-radius: 1rem; padding: 1.2rem; margin-bottom: 1rem; }
+    select, button { font: inherit; min-height: 44px; padding: .45rem .85rem; border-radius: .55rem; }
+    button { border: 1px solid #124d75; background: #124d75; color: #fff; cursor: pointer; }
+    button:disabled { opacity: .55; cursor: default; }
+    button.secondary { background: #fff; color: #124d75; }
+    button.danger { background: #9b1c1c; border-color: #9b1c1c; }
+    .part-tabs { display: flex; flex-wrap: wrap; gap: .45rem; margin-bottom: .85rem; }
+    .part-tabs button[aria-pressed="true"] { background: #102439; border-color: #102439; color: #fff; }
+    .doc-card { background: #f8fafc; border: 1px solid #cad9e6; border-radius: .85rem; padding: 1rem 1.15rem; margin-bottom: 1rem; }
+    .doc-meta { font-size: .82rem; font-weight: 700; color: #40566a; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .35rem; }
+    .doc-title { font-weight: 700; font-size: 1.05rem; margin: 0 0 .5rem; color: #102439; }
+    .doc-header { margin: 0 0 .75rem; padding: .55rem .75rem; background: #eef4fa; border-radius: .5rem; font-size: .92rem; }
+    .doc-header div { margin: .1rem 0; }
+    .doc-table-wrap { overflow-x: auto; margin: .65rem 0; }
+    table.doc-table { width: 100%; border-collapse: collapse; font-size: .92rem; background: #fff; }
+    table.doc-table th, table.doc-table td { border: 1px solid #c3d0dd; padding: .45rem .6rem; text-align: left; }
+    table.doc-table th { background: #e8eff7; font-weight: 700; }
+    .doc-seg { margin: .45rem 0; }
+    .chat-line { margin: .4rem 0; padding: .45rem .7rem; background: #fff; border-left: 3px solid #124d75; border-radius: .35rem; }
+    .chat-speaker { font-weight: 700; color: #124d75; margin-right: .35rem; }
+    .doc-ja { margin-top: .85rem; padding-top: .75rem; border-top: 1px dashed #b9cad9; font-size: .92rem; color: #243b53; }
+    fieldset { border: 1px solid #c3d0dd; border-radius: .85rem; padding: 1rem; margin: 0 0 1rem; }
+    fieldset.is-correct { border-color: #0e7c5a; background: #f3fbf7; }
+    fieldset.is-wrong { border-color: #c53030; background: #fff5f5; }
+    legend { font-weight: 700; padding-inline: .35rem; }
+    label { display: block; padding: .35rem .45rem; border-radius: .4rem; min-height: 40px; cursor: pointer; }
+    label:hover { background: #edf4fa; }
+    .review-box { background: #f2f6fa; border: 1px solid #d2dfeb; border-radius: .65rem; padding: .85rem 1rem; margin-top: .75rem; font-size: .94rem; }
+    .review-box ul { padding-left: 1.25rem; margin: .4rem 0; }
+    .status-ok { color: #03543f; font-weight: 700; margin: 0 0 .35rem; }
+    .status-ng { color: #9b1c1c; font-weight: 700; margin: 0 0 .35rem; }
+    .score-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .7rem; margin: .8rem 0; }
+    .score-card { background: #f4f7fb; border: 1px solid #cad9e6; border-radius: .75rem; padding: .75rem; text-align: center; }
+    .score-card strong { display: block; font-size: 1.4rem; color: #102439; }
+    .nav-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem; margin-top: 1rem; }
+    .vocab-list { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .4rem; }
+    .vocab-chip { background: #fff; border: 1px solid #c3d0dd; border-radius: .45rem; padding: .2rem .55rem; font-size: .86rem; }
+  </style>
+  <script src="../adaptive.js" defer></script>
+  <script src="./reading-mock.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <a href="../">← 学習メニューへ戻る</a>
+      <h1 id="exam-title">リーディング模擬試験 第1回（100問）</h1>
+      <p>Part 5（30問）・Part 6（16問）・Part 7（54問） / 目安時間 75分</p>
+      <div class="bar-group" style="margin-top: .8rem;" role="group" aria-label="模擬試験の回を切替">
+        <a href="./?exam=m01" id="switch-m01" style="padding: .35rem .8rem; border-radius: .5rem; background: #ffffff22; color: #fff; text-decoration: none; font-weight: 700;">第1回（100問）</a>
+        <a href="./?exam=m02" id="switch-m02" style="padding: .35rem .8rem; border-radius: .5rem; background: #ffffff22; color: #fff; text-decoration: none; font-weight: 700;">第2回（100問）</a>
+      </div>
+    </header>
+
+    <section class="sticky-bar" aria-label="受験コントロール">
+      <div class="bar-group">
+        <span id="progress-pill" class="pill">回答済み 0 / 100</span>
+        <span id="timer-pill" class="pill">残り 75:00</span>
+        <button type="button" id="timer-toggle" class="secondary">タイマー開始</button>
+      </div>
+      <div class="bar-group">
+        <button type="button" id="submit-exam">採点して復習する</button>
+        <button type="button" id="reset-exam" class="secondary">リセット</button>
+      </div>
+    </section>
+
+    <section id="result-panel" class="panel" hidden>
+      <h2>採点結果（リーディング第1回）</h2>
+      <div id="score-grid" class="score-grid"></div>
+      <p>※非公式のオリジナル模試のため、公式スコアへの換算は行いません。各セットの解説・日本語訳・単語一覧が開放されました。</p>
+      <div class="bar-group">
+        <label><input type="checkbox" id="filter-wrong"> 誤答・未回答の問題だけ表示する</label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="part-tabs" role="group" aria-label="Part切替">
+        <button type="button" class="secondary" data-jump-part="5">Part 5 (101–130)</button>
+        <button type="button" class="secondary" data-jump-part="6">Part 6 (131–146)</button>
+        <button type="button" class="secondary" data-jump-part="7">Part 7 (147–200)</button>
+      </div>
+      <div class="bar-group" style="margin-bottom: .9rem;">
+        <button type="button" id="prev-set" class="secondary">前のセット</button>
+        <select id="set-select" aria-label="問題セットを選択"></select>
+        <button type="button" id="next-set" class="secondary">次のセット</button>
+      </div>
+      <p id="load-status" role="status">問題データを読み込んでいます...</p>
+      <div id="set-container" hidden>
+        <div id="passages-area"></div>
+        <div id="questions-area"></div>
+        <div class="nav-footer">
+          <button type="button" id="prev-set-bottom" class="secondary">← 前のセット</button>
+          <button type="button" id="next-set-bottom" class="secondary">次のセット →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -3,6 +3,880 @@
   "revision": 1,
   "parts": [
     {
+      "part": 1,
+      "sets": [
+        {
+          "setId": "s001",
+          "part": 1,
+          "setting": "図書館",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s001.mp3",
+              "startMs": 0,
+              "scriptSha256": "ef2839443143acf84a4523118b2c203ea468e03f1ea349f5f52ee48f97d7b974",
+              "durationMs": 36445,
+              "masterSha256": "d8cf8943aa3d9fde2b7a57c7503a088398a3ff08da76d597f786bed7e5798524",
+              "sha256": "40a080de7e0c7efbd7ea7db5f5ac68810dc04a421d43bd460680ea354444825a"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q001.webp",
+              "altJa": "問題1の写真",
+              "descriptionJa": "男性が本棚の上の段に本を置いている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A man in a casual gray sweater stands beside a wooden library bookshelf and reaches up with both hands to place a single hardcover book onto an upper shelf above his shoulder height. Rows of books sit neatly on the shelves. Clear side-angle view in a bright quiet library. No ladder, no cart, no seated readers, no laptop. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "354f9f6795a7325372a7b93794185a8a381f99549f4609a97dd38a17b5aab589"
+            }
+          },
+          "items": [
+            {
+              "id": "l02-q001",
+              "number": 1,
+              "stem": "",
+              "skill": "写真描写・動作",
+              "difficulty": "easy",
+              "answerId": "A",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A man is placing a book on a high shelf."
+                },
+                {
+                  "id": "B",
+                  "text": "A man is pushing a book cart."
+                },
+                {
+                  "id": "C",
+                  "text": "A man is climbing a wooden ladder."
+                },
+                {
+                  "id": "D",
+                  "text": "A man is reading a book at a desk."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "男性が肩より高い段に両手で本を差し込んでいます。"
+                }
+              ],
+              "explanationJa": "男性が肩より高い段に両手で本を差し込んでいます。",
+              "translationJa": {
+                "stem": "男性が本棚の上の段に本を置いている。",
+                "choices": {
+                  "A": "男性が高い棚に本を置いている。",
+                  "B": "男性が本の台車を押している。",
+                  "C": "男性が木製のはしごを登っている。",
+                  "D": "男性が机で本を読んでいる。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "男性が肩より高い段に両手で本を差し込んでいます。",
+                "B": "本棚に向かって本を置いており、台車は写っていません。",
+                "C": "男性は床に立っており、はしごは写っていません。",
+                "D": "男性は本棚の横に立っていて、机に座っていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "place",
+                  "meaningJa": "置く"
+                },
+                {
+                  "term": "high shelf",
+                  "meaningJa": "高い棚"
+                },
+                {
+                  "term": "ladder",
+                  "meaningJa": "はしご"
+                },
+                {
+                  "term": "cart",
+                  "meaningJa": "台車"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "intro",
+              "type": "instruction",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Part one. For each photograph, listen to four descriptions. Mark the letter of the description that fits the photograph best.",
+              "translationJa": "写真ごとに4つの描写を聞き、写真に最も合う描写を選んでください。",
+              "pauseAfterMs": 1900
+            },
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 1.",
+              "translationJa": "第1問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A man is placing a book on a high shelf.",
+              "translationJa": "男性が高い棚に本を置いている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A man is pushing a book cart.",
+              "translationJa": "男性が本の台車を押している。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A man is climbing a wooden ladder.",
+              "translationJa": "男性が木製のはしごを登っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A man is reading a book at a desk.",
+              "translationJa": "男性が机で本を読んでいる。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s002",
+          "part": 1,
+          "setting": "カフェ",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s002.mp3",
+              "startMs": 36445,
+              "scriptSha256": "9fb01f1cbe49fef879400fe3f9abab6fe2bf235df52b30a79134496b98d68aa4",
+              "durationMs": 25495,
+              "masterSha256": "5483ded311e0fc65843c07ddada91b5f3d292cf7922c5555878ff93df01a833c",
+              "sha256": "35fddd4b1d0a0982afa54278d8f25895c6bea12a0437ff3b4154c52e6abfbf95"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q002.webp",
+              "altJa": "問題2の写真",
+              "descriptionJa": "女性がカウンターの上のカップにコーヒーを注いでいる。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A woman barista wearing a dark green apron stands behind a clean wooden cafe counter, pouring dark coffee from a glass carafe into a white ceramic mug sitting on the counter. A clear stream of coffee enters the mug. Neutral daylight, side view showing her hands, carafe, and mug clearly. No customers, no broom, no wiping cloth, no pastries being eaten. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "079a2c3e5a49edf9474c444b33c5fbdbb50fb9206abde13dc1777163a11f99de"
+            }
+          },
+          "items": [
+            {
+              "id": "l02-q002",
+              "number": 2,
+              "stem": "",
+              "skill": "写真描写・動作",
+              "difficulty": "easy",
+              "answerId": "B",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A woman is handing a cup to a customer."
+                },
+                {
+                  "id": "B",
+                  "text": "A woman is pouring a beverage into a cup."
+                },
+                {
+                  "id": "C",
+                  "text": "A woman is wiping down a counter."
+                },
+                {
+                  "id": "D",
+                  "text": "A woman is sweeping the floor."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "ガラスのポットからカウンター上のマグカップへコーヒーが注がれています。"
+                }
+              ],
+              "explanationJa": "ガラスのポットからカウンター上のマグカップへコーヒーが注がれています。",
+              "translationJa": {
+                "stem": "女性がカウンターの上のカップにコーヒーを注いでいる。",
+                "choices": {
+                  "A": "女性が客にカップを手渡している。",
+                  "B": "女性がカップに飲み物を注いでいる。",
+                  "C": "女性がカウンターを拭いている。",
+                  "D": "女性が床を掃いている。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "カップはカウンター上に置かれており、客も写っていません。",
+                "B": "ガラスのポットからカウンター上のマグカップへコーヒーが注がれています。",
+                "C": "手にあるのはポットで、布巾でカウンターを拭く動作はありません。",
+                "D": "カウンターの後ろで飲み物を注いでおり、ほうきは持っていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "pour",
+                  "meaningJa": "注ぐ"
+                },
+                {
+                  "term": "beverage",
+                  "meaningJa": "飲み物"
+                },
+                {
+                  "term": "wipe down",
+                  "meaningJa": "拭き取る"
+                },
+                {
+                  "term": "sweep",
+                  "meaningJa": "掃く"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 2.",
+              "translationJa": "第2問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A woman is handing a cup to a customer.",
+              "translationJa": "女性が客にカップを手渡している。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A woman is pouring a beverage into a cup.",
+              "translationJa": "女性がカップに飲み物を注いでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A woman is wiping down a counter.",
+              "translationJa": "女性がカウンターを拭いている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A woman is sweeping the floor.",
+              "translationJa": "女性が床を掃いている。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s003",
+          "part": 1,
+          "setting": "遊歩道",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s003.mp3",
+              "startMs": 61940,
+              "scriptSha256": "15f273180d9aa3938f4437ccafa77d658bf886a183419d3b7485300a16fe2936",
+              "durationMs": 26395,
+              "masterSha256": "c081e2546d91815567c74dc3a98fe136728135209cdc2f624a221d714243f5f9",
+              "sha256": "f7745b2dcabc03a963e649390b0b4a91094d38c29101c74897f32969d7f5a011"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q003.webp",
+              "altJa": "問題3の写真",
+              "descriptionJa": "舗装された歩道に沿ってベンチが並んでいる。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. An empty riverside park walkway in clear morning daylight. Three wooden park benches with dark metal armrests are lined up in a neat row along one side of a wide paved walkway, facing a calm river. Trees and grass border the path. Completely empty of people, no bicycles, no umbrellas, no construction cones. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "73c44145662abb2154dd40febbc16ef8890223be03450b5dfa4661fedd779eb9"
+            }
+          },
+          "items": [
+            {
+              "id": "l02-q003",
+              "number": 3,
+              "stem": "",
+              "skill": "写真描写・配置",
+              "difficulty": "easy",
+              "answerId": "D",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Bicycles are chained to the benches."
+                },
+                {
+                  "id": "B",
+                  "text": "Some people are sitting on park benches."
+                },
+                {
+                  "id": "C",
+                  "text": "Construction cones are blocking a path."
+                },
+                {
+                  "id": "D",
+                  "text": "Several benches are lined up along a walkway."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "舗装された道の片側に木製のベンチが等間隔に並んでいます。"
+                }
+              ],
+              "explanationJa": "舗装された道の片側に木製のベンチが等間隔に並んでいます。",
+              "translationJa": {
+                "stem": "舗装された歩道に沿ってベンチが並んでいる。",
+                "choices": {
+                  "A": "自転車がベンチに鎖でつながれている。",
+                  "B": "何人かの人が公園のベンチに座っている。",
+                  "C": "工事用のコーンが道をふさいでいる。",
+                  "D": "歩道に沿って何脚かのベンチが並んでいる。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "ベンチの周りに自転車は見当たりません。",
+                "B": "ベンチはすべて空いており、人は写っていません。",
+                "C": "歩道は開けており、工事用コーンはありません。",
+                "D": "舗装された道の片側に木製のベンチが等間隔に並んでいます。"
+              },
+              "vocabulary": [
+                {
+                  "term": "line up",
+                  "meaningJa": "並ぶ"
+                },
+                {
+                  "term": "walkway",
+                  "meaningJa": "歩道・遊歩道"
+                },
+                {
+                  "term": "chain",
+                  "meaningJa": "鎖でつなぐ"
+                },
+                {
+                  "term": "block",
+                  "meaningJa": "ふさぐ"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 3.",
+              "translationJa": "第3問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, Bicycles are chained to the benches.",
+              "translationJa": "自転車がベンチに鎖でつながれている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, Some people are sitting on park benches.",
+              "translationJa": "何人かの人が公園のベンチに座っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, Construction cones are blocking a path.",
+              "translationJa": "工事用のコーンが道をふさいでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, Several benches are lined up along a walkway.",
+              "translationJa": "歩道に沿って何脚かのベンチが並んでいる。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s004",
+          "part": 1,
+          "setting": "オフィス",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s004.mp3",
+              "startMs": 88335,
+              "scriptSha256": "61fb006b831304fc59459dac195db1f01310d37c4bd7a9ead1b6c9d023ab5a84",
+              "durationMs": 26820,
+              "masterSha256": "190b5d7d6ac96ff346ad4ffa14dce320b86a008e38871d8fc592cfbc35b67920",
+              "sha256": "a30aa0d5fb75d2571ad71523ded4936dee7bec751e917ba4f29e58e595fc9568"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q004.webp",
+              "altJa": "問題4の写真",
+              "descriptionJa": "2人の同僚がテーブルに広げた地図を見ている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. Two office colleagues, a man and a woman in smart casual attire, stand side by side leaning slightly over a rectangular wooden conference table looking down at a large unfolded paper map spread flat across the table. One of them points at a spot on the map with one finger. Bright modern office, clear view of their faces, hands, and the map. No laptops, no projector screen, no coffee cups, no shaking hands. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "6d5e5912fd90a22b907c96c4b08fe05dcd12eb667c049c4cb664204b440cc991"
+            }
+          },
+          "items": [
+            {
+              "id": "l02-q004",
+              "number": 4,
+              "stem": "",
+              "skill": "写真描写・人物間の動作",
+              "difficulty": "medium",
+              "answerId": "A",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Two people are examining a map on a table."
+                },
+                {
+                  "id": "B",
+                  "text": "Two people are folding a piece of paper."
+                },
+                {
+                  "id": "C",
+                  "text": "Two people are shaking hands across a table."
+                },
+                {
+                  "id": "D",
+                  "text": "Two people are typing on laptop computers."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "男女2人がテーブルに広げた紙の地図をのぞき込んでいます。"
+                }
+              ],
+              "explanationJa": "男女2人がテーブルに広げた紙の地図をのぞき込んでいます。",
+              "translationJa": {
+                "stem": "2人の同僚がテーブルに広げた地図を見ている。",
+                "choices": {
+                  "A": "2人の人がテーブルの上の地図を調べている。",
+                  "B": "2人の人が紙を折りたたんでいる。",
+                  "C": "2人の人がテーブル越しに握手している。",
+                  "D": "2人の人がノートパソコンを打っている。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "男女2人がテーブルに広げた紙の地図をのぞき込んでいます。",
+                "B": "地図はテーブルの上に平らに広げられた状態です。",
+                "C": "2人は横に並んで地図を見ており、握手はしていません。",
+                "D": "テーブルの上にあるのは地図で、パソコンは写っていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "examine",
+                  "meaningJa": "調べる・詳しく見る"
+                },
+                {
+                  "term": "shake hands",
+                  "meaningJa": "握手する"
+                },
+                {
+                  "term": "fold",
+                  "meaningJa": "折りたたむ"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 4.",
+              "translationJa": "第4問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, Two people are examining a map on a table.",
+              "translationJa": "2人の人がテーブルの上の地図を調べている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, Two people are folding a piece of paper.",
+              "translationJa": "2人の人が紙を折りたたんでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, Two people are shaking hands across a table.",
+              "translationJa": "2人の人がテーブル越しに握手している。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, Two people are typing on laptop computers.",
+              "translationJa": "2人の人がノートパソコンを打っている。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s005",
+          "part": 1,
+          "setting": "歩道",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s005.mp3",
+              "startMs": 115155,
+              "scriptSha256": "4f77ad4ff2206ef9826cd2acb2954accf926bb590fbeab045406b1a4af9bea6b",
+              "durationMs": 26370,
+              "masterSha256": "f62f0b17a6681b4a112fe079b056dcab3c356bc379681cdbd936e0379a1c21d5",
+              "sha256": "abf9ce748ed17896bb2a7cd4960d25c0456cc6ea16c3d3b2e7a05c609d2bc7c5"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q005.webp",
+              "altJa": "問題5の写真",
+              "descriptionJa": "作業員がほうきで歩道の落ち葉を掃いている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A maintenance worker wearing a high-visibility yellow vest and work gloves stands on a brick-paved sidewalk sweeping dry autumn leaves into a neat small pile using a long-handled push broom. Both hands hold the broom handle. Clear full-body view in natural daylight. No ladder, no lawn mower, no painting brush, no trash truck. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "9c9890ae1f6e210508641ada0b13142574cc6fe7e376d1b34c76bc623ceff54e"
+            }
+          },
+          "items": [
+            {
+              "id": "l02-q005",
+              "number": 5,
+              "stem": "",
+              "skill": "写真描写・動作",
+              "difficulty": "medium",
+              "answerId": "C",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A worker is loading bags into a truck."
+                },
+                {
+                  "id": "B",
+                  "text": "A worker is trimming branches from a tree."
+                },
+                {
+                  "id": "C",
+                  "text": "A worker is sweeping leaves off a sidewalk."
+                },
+                {
+                  "id": "D",
+                  "text": "A worker is painting a brick wall."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "長い柄のほうきを両手で持ち、歩道の落ち葉を集めています。"
+                }
+              ],
+              "explanationJa": "長い柄のほうきを両手で持ち、歩道の落ち葉を集めています。",
+              "translationJa": {
+                "stem": "作業員がほうきで歩道の落ち葉を掃いている。",
+                "choices": {
+                  "A": "作業員が袋をトラックに積み込んでいる。",
+                  "B": "作業員が木の枝を刈り込んでいる。",
+                  "C": "作業員が歩道の落ち葉を掃いている。",
+                  "D": "作業員がれんがの壁を塗っている。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "落ち葉を掃いている途中で、トラックは写っていません。",
+                "B": "歩道の上で落ち葉を掃いており、枝を切る道具はありません。",
+                "C": "長い柄のほうきを両手で持ち、歩道の落ち葉を集めています。",
+                "D": "手にしているのはほうきで、塗装作業はしていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "sweep",
+                  "meaningJa": "掃く"
+                },
+                {
+                  "term": "sidewalk",
+                  "meaningJa": "歩道"
+                },
+                {
+                  "term": "trim",
+                  "meaningJa": "刈り込む"
+                },
+                {
+                  "term": "load",
+                  "meaningJa": "積み込む"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 5.",
+              "translationJa": "第5問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A worker is loading bags into a truck.",
+              "translationJa": "作業員が袋をトラックに積み込んでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A worker is trimming branches from a tree.",
+              "translationJa": "作業員が木の枝を刈り込んでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A worker is sweeping leaves off a sidewalk.",
+              "translationJa": "作業員が歩道の落ち葉を掃いている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A worker is painting a brick wall.",
+              "translationJa": "作業員がれんがの壁を塗っている。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s006",
+          "part": 1,
+          "setting": "桟橋",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s006.mp3",
+              "startMs": 141525,
+              "scriptSha256": "669a9e8d75a5ad56e9820097fae14d5d4e9f1bb84135bbe0e16f6d63c3931aff",
+              "durationMs": 26720,
+              "masterSha256": "1ad45efa0fe872af4ee9b40beaf42318341ee86b1132a0f8a0a8c0153648e349",
+              "sha256": "0606d486b55551aaf02c9cd9107bdaa3f75345f69c53b8d144ef69339e620718"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q006.webp",
+              "altJa": "問題6の写真",
+              "descriptionJa": "木製の桟橋に沿って小さなボートが係留されている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A calm harbor morning scene. Four small white and blue wooden rowboats are tied with ropes in a neat line along a weathered wooden dock extending into still water. All boats float upright in the water with no people aboard. Clear daylight, gentle reflections on the water. No large cargo ship, no people fishing, no boats pulled onto dry land, no bridge overhead. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "350ea460aee85fbbffba9efe2758876dd82fe877f8f9417a7f3bcc67d01bf793"
+            }
+          },
+          "items": [
+            {
+              "id": "l02-q006",
+              "number": 6,
+              "stem": "",
+              "skill": "写真描写・状態",
+              "difficulty": "medium",
+              "answerId": "B",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Several boats have been pulled onto the grass."
+                },
+                {
+                  "id": "B",
+                  "text": "Some small boats are tied along a wooden dock."
+                },
+                {
+                  "id": "C",
+                  "text": "People are fishing from a wooden pier."
+                },
+                {
+                  "id": "D",
+                  "text": "A large cargo ship is passing under a bridge."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "静かな水面に浮かぶ小型ボートが木製の桟橋に沿って係留されています。"
+                }
+              ],
+              "explanationJa": "静かな水面に浮かぶ小型ボートが木製の桟橋に沿って係留されています。",
+              "translationJa": {
+                "stem": "木製の桟橋に沿って小さなボートが係留されている。",
+                "choices": {
+                  "A": "何艘かのボートが芝生の上に引き上げられている。",
+                  "B": "小さなボートが何艘か木製の桟橋につながれている。",
+                  "C": "人々が木製の桟橋から釣りをしている。",
+                  "D": "大型の貨物船が橋の下を通過している。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "ボートはすべて水面に浮かんでおり、陸には上がっていません。",
+                "B": "静かな水面に浮かぶ小型ボートが木製の桟橋に沿って係留されています。",
+                "C": "桟橋にもボートにも人の姿は見られません。",
+                "D": "写っているのは小型ボートのみで、貨物船も橋もありません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "tie",
+                  "meaningJa": "結ぶ・係留する"
+                },
+                {
+                  "term": "dock",
+                  "meaningJa": "桟橋・波止場"
+                },
+                {
+                  "term": "pull onto",
+                  "meaningJa": "～の上に引き上げる"
+                },
+                {
+                  "term": "cargo ship",
+                  "meaningJa": "貨物船"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 6.",
+              "translationJa": "第6問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, Several boats have been pulled onto the grass.",
+              "translationJa": "何艘かのボートが芝生の上に引き上げられている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, Some small boats are tied along a wooden dock.",
+              "translationJa": "小さなボートが何艘か木製の桟橋につながれている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, People are fishing from a wooden pier.",
+              "translationJa": "人々が木製の桟橋から釣りをしている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A large cargo ship is passing under a bridge.",
+              "translationJa": "大型の貨物船が橋の下を通過している。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        }
+      ]
+    },
+    {
       "part": 2,
       "sets": [
         {
@@ -23,7 +897,7 @@
           "media": {
             "audio": {
               "src": "audio/s007.mp3",
-              "startMs": 0,
+              "startMs": 168245,
               "scriptSha256": "7c5b92fd088978776536e9142ab1be1ab9d1b2f802742a26b3b250cd44dd8e65",
               "durationMs": 37780,
               "masterSha256": "24f3277d7c148a0099ae2bd9d432dac98e2dfd8ee279e9f1b08c706ee2698c77",
@@ -165,7 +1039,7 @@
           "media": {
             "audio": {
               "src": "audio/s008.mp3",
-              "startMs": 37780,
+              "startMs": 206025,
               "scriptSha256": "f99ce51b7a5d8269221162dafc0b101fe7562459a0768ecda01ffb2ad9757c67",
               "durationMs": 26105,
               "masterSha256": "708f1fb470efafde0a231c992438d9fb256910458544ed2d40ef2bef474b87e6",
@@ -298,7 +1172,7 @@
           "media": {
             "audio": {
               "src": "audio/s009.mp3",
-              "startMs": 63885,
+              "startMs": 232130,
               "scriptSha256": "d0597d5c392abb4b3d694bb54b3d9c93ee1ec6956f21a567958379581cf05bb4",
               "durationMs": 24205,
               "masterSha256": "b921937d8d144f149b80314aa57dbe16abf212d25e3a60bee8eff7f953307391",
@@ -431,7 +1305,7 @@
           "media": {
             "audio": {
               "src": "audio/s010.mp3",
-              "startMs": 88090,
+              "startMs": 256335,
               "scriptSha256": "e68b9b7709a333bab6e91dd7c3c61d23ea776f969d28124ccbe6e38ccc2e908a",
               "durationMs": 24580,
               "masterSha256": "6cdc4aee4580bae6b580aa402fb19a9b2de87bb07282dfe807bbdd24a3c74f16",
@@ -564,7 +1438,7 @@
           "media": {
             "audio": {
               "src": "audio/s011.mp3",
-              "startMs": 112670,
+              "startMs": 280915,
               "scriptSha256": "0cde97c7a5fe72261881f21ec8392043554b28ff070d457c4a8da7fe3b4de3bf",
               "durationMs": 24280,
               "masterSha256": "f07689738d630f3150b837d3d4e765e838c675ab90f952c73149e9fc29b5531b",
@@ -697,7 +1571,7 @@
           "media": {
             "audio": {
               "src": "audio/s012.mp3",
-              "startMs": 136950,
+              "startMs": 305195,
               "scriptSha256": "a5d470db7f457cba40b1c18846b1821d88dcfea55058d7df9b61efea17efe206",
               "durationMs": 25455,
               "masterSha256": "a9224dafd17bd3e1b0a2f948377b52ede89caadddba8a25d322195ca7ae032df",
@@ -830,7 +1704,7 @@
           "media": {
             "audio": {
               "src": "audio/s013.mp3",
-              "startMs": 162405,
+              "startMs": 330650,
               "scriptSha256": "ac5fd5f77883ff260cb1198d988759052e14e782eae799fda495b83ab6e665cf",
               "durationMs": 25655,
               "masterSha256": "50629388cc6fa57c9e325b59e397905f8360767089c6ad6065bdbbfd60bec3ad",
@@ -963,7 +1837,7 @@
           "media": {
             "audio": {
               "src": "audio/s014.mp3",
-              "startMs": 188060,
+              "startMs": 356305,
               "scriptSha256": "c59531670977bae2a1827e339b6365e40b4f697e25401406c11231e9154db03c",
               "durationMs": 25205,
               "masterSha256": "1f5c04d075bc9b41794405c7899f6e5ac9428e69dcd26d0b19f87a56d91f5a8b",
@@ -1096,7 +1970,7 @@
           "media": {
             "audio": {
               "src": "audio/s015.mp3",
-              "startMs": 213265,
+              "startMs": 381510,
               "scriptSha256": "d0fcd6dd063579203282842c1de63125d98028673a4ba2b5c738e78df3c41685",
               "durationMs": 25705,
               "masterSha256": "d2d0e678194eee8c0f5b8a8442d9ed44f4c2b48801a038227b03378965467633",
@@ -1229,7 +2103,7 @@
           "media": {
             "audio": {
               "src": "audio/s016.mp3",
-              "startMs": 238970,
+              "startMs": 407215,
               "scriptSha256": "aaf1690d278179e02caf48b53470584dcc13027e72a6846de6e87d8c764eb7cc",
               "durationMs": 26630,
               "masterSha256": "ab9607ece60e13e40e681794b32d1e7c78a7ac2c7841146063d8fcee73247737",
@@ -1362,7 +2236,7 @@
           "media": {
             "audio": {
               "src": "audio/s017.mp3",
-              "startMs": 265600,
+              "startMs": 433845,
               "scriptSha256": "12b73951d215a11316ace80a2d794e43419867534587e598cb73162b7c9c6823",
               "durationMs": 25030,
               "masterSha256": "a330017f7ae03f531f4021a3469facb48de92f210fc38ee0af342d1ac4f31dd4",
@@ -1495,7 +2369,7 @@
           "media": {
             "audio": {
               "src": "audio/s018.mp3",
-              "startMs": 290630,
+              "startMs": 458875,
               "scriptSha256": "75f9333370affdc5372d2f0b6ce498962cc6766551fcf8f8aae9c0f365e7c859",
               "durationMs": 24530,
               "masterSha256": "3de53dcaeecf719a1cae2095be353228e2688171ca0916d038d97de4cfd06dda",
@@ -1628,7 +2502,7 @@
           "media": {
             "audio": {
               "src": "audio/s019.mp3",
-              "startMs": 315160,
+              "startMs": 483405,
               "scriptSha256": "628b6b0502cc8c228c9ffa7e0d7e47053d7650861a79ae173ee3cc68b10acec1",
               "durationMs": 26030,
               "masterSha256": "952279f736ee9a1de9c506e86b4f7d96bada48228694834e2a9f30f0aac55b56",
@@ -1761,7 +2635,7 @@
           "media": {
             "audio": {
               "src": "audio/s020.mp3",
-              "startMs": 341190,
+              "startMs": 509435,
               "scriptSha256": "e49f95efbc3b31f2e1dd5c56c843674a41fc30db71ef187f78f6b2f14a1bf7cb",
               "durationMs": 27555,
               "masterSha256": "119a44ca32107919dd919fc207dbec9e58ad95af8267cc1f94d00dca6e897f50",
@@ -1894,7 +2768,7 @@
           "media": {
             "audio": {
               "src": "audio/s021.mp3",
-              "startMs": 368745,
+              "startMs": 536990,
               "scriptSha256": "26677e17e566b3b620fbaee30fe724707a13ff3b6784a111c66f33b38c960fa0",
               "durationMs": 24805,
               "masterSha256": "9edbd91bac1ddf8b60656d739f0ea01051c68358db7648e3978f1cba4a179838",
@@ -2027,7 +2901,7 @@
           "media": {
             "audio": {
               "src": "audio/s022.mp3",
-              "startMs": 393550,
+              "startMs": 561795,
               "scriptSha256": "36037b37b46b5a8befd8616c76067beb70333c11c1ef94f5c4beefcdbfb9ccd5",
               "durationMs": 26880,
               "masterSha256": "6c48526be92d99603417dc92c5847914fdb8e877bfa8b75463e12bcd3ffdb1eb",
@@ -2160,7 +3034,7 @@
           "media": {
             "audio": {
               "src": "audio/s023.mp3",
-              "startMs": 420430,
+              "startMs": 588675,
               "scriptSha256": "640cbda2ebf295f1715269c51a4cc754712fdc99a0b8037566c9bdfef0c2eaa4",
               "durationMs": 25355,
               "masterSha256": "626a9e2b40bbc160e38ecef51fe081bafe5ed1f15ade5600fafaf7548739f25b",
@@ -2293,7 +3167,7 @@
           "media": {
             "audio": {
               "src": "audio/s024.mp3",
-              "startMs": 445785,
+              "startMs": 614030,
               "scriptSha256": "f82772dcfd6bcae03620bc15d08578c727c283529df5b017639249a6d2b3a537",
               "durationMs": 26655,
               "masterSha256": "5de319bc738d6385f2980c87d9a8f341d90440ba5737d2d2b91fef7a2c0979fb",
@@ -2426,7 +3300,7 @@
           "media": {
             "audio": {
               "src": "audio/s025.mp3",
-              "startMs": 472440,
+              "startMs": 640685,
               "scriptSha256": "3431fe2bf75fb0110e8a3ab568d32ab88c268003ac78cdb57f03af55fbaafcf1",
               "durationMs": 23755,
               "masterSha256": "5220f265238c73870303f7fe3d38dc951a5e9519bf4101cc1c45efcd12e32cfe",
@@ -2559,7 +3433,7 @@
           "media": {
             "audio": {
               "src": "audio/s026.mp3",
-              "startMs": 496195,
+              "startMs": 664440,
               "scriptSha256": "0b8cacc2cba6273570e0a259aab285ee4c4afaa3d5753561d90eb093f5f462d2",
               "durationMs": 25855,
               "masterSha256": "304f908e14c391adea8f1f0cfb2efdfd328589cfdac86cbcdacacbd1edc6af7c",
@@ -2692,7 +3566,7 @@
           "media": {
             "audio": {
               "src": "audio/s027.mp3",
-              "startMs": 522050,
+              "startMs": 690295,
               "scriptSha256": "7af98ed315fde7fea5ffaa5ada336ce6074cc47bdc4e86d64aeea217fe1da278",
               "durationMs": 27180,
               "masterSha256": "10eaea0983894f0477875c65df4a9e0356c572c9dffbdf08f04ea571236826b7",
@@ -2825,7 +3699,7 @@
           "media": {
             "audio": {
               "src": "audio/s028.mp3",
-              "startMs": 549230,
+              "startMs": 717475,
               "scriptSha256": "fc38f3805b7abbf918b6c698a20e0c18b0b6c4845866508e45c1e14f3b355868",
               "durationMs": 24880,
               "masterSha256": "76a488d87ce548be57ae65925d1fed2f1b5419fd7f68d9945669066ccf28d51d",
@@ -2958,7 +3832,7 @@
           "media": {
             "audio": {
               "src": "audio/s029.mp3",
-              "startMs": 574110,
+              "startMs": 742355,
               "scriptSha256": "de5cd5cc73c898a4bef0f71ae6e90daafe4d50eda49684337cd5dc2070f6825f",
               "durationMs": 25130,
               "masterSha256": "1a38bd23779869370fc3998d9ff2fe155dcec11d756e67f0c5392be46297b436",
@@ -3091,7 +3965,7 @@
           "media": {
             "audio": {
               "src": "audio/s030.mp3",
-              "startMs": 599240,
+              "startMs": 767485,
               "scriptSha256": "4648f70141587b802a8814a08e64d948243415c142ddffd62c24a684dd7614d1",
               "durationMs": 26305,
               "masterSha256": "19a01d15e8e8bb2f0bd38fa781bfa01c2fdb8a099337fdd73ab27329bcf31d6d",
@@ -3224,7 +4098,7 @@
           "media": {
             "audio": {
               "src": "audio/s031.mp3",
-              "startMs": 625545,
+              "startMs": 793790,
               "scriptSha256": "94d218c15e44af6230d2c8976cb4fb6bc94cf1e375e1bdd7c3efa9bf67fade33",
               "durationMs": 26180,
               "masterSha256": "5174587b67d5a75b70ee20083ab09477d93b6d3d50ac50aae567e7c3feefd293",
@@ -3389,7 +4263,7 @@
           "media": {
             "audio": {
               "src": "audio/s032.mp3",
-              "startMs": 651725,
+              "startMs": 819970,
               "scriptSha256": "4dacfbf86604cdda74e477d18dac643db22d2e91f21203dc59716b7b02853d7a",
               "durationMs": 106240,
               "masterSha256": "7775bf5f413b13e8fbe5bcd21be4898349e2db93e2a7a93c106c82230d22cf75",
@@ -3728,7 +4602,7 @@
           "media": {
             "audio": {
               "src": "audio/s035.mp3",
-              "startMs": 757965,
+              "startMs": 926210,
               "scriptSha256": "fa810b720a282103d434d2eeaa22bff1f27967bd88e44fbbbf35c704db943609",
               "durationMs": 95700,
               "masterSha256": "19913d9ecbe54f83676124e16e50fc31e71fb39d702b4e8651bcc77c4b6b194c",
@@ -4069,7 +4943,7 @@
           "media": {
             "audio": {
               "src": "audio/s038.mp3",
-              "startMs": 853665,
+              "startMs": 1021910,
               "scriptSha256": "52f641bfa609aa0659a82af4be4adcd9df238cc11349831d9231a8cd3dcd4377",
               "durationMs": 90525,
               "masterSha256": "f45fad8df0511b75c46dc73d7dbd9bf61b5e7987b0de55eaee0bbd5991eccf68",
@@ -4402,7 +5276,7 @@
           "media": {
             "audio": {
               "src": "audio/s041.mp3",
-              "startMs": 944190,
+              "startMs": 1112435,
               "scriptSha256": "64932d6869bcd7197fadc03fc8b9ae75b7907d7148501810dd36a039d8780c11",
               "durationMs": 90215,
               "masterSha256": "bba3484a39f61f06288d13bbacc80168fdfe871508b5031f53a8462eb1400dc1",
@@ -4818,7 +5692,7 @@
           "media": {
             "audio": {
               "src": "audio/s044.mp3",
-              "startMs": 1034405,
+              "startMs": 1202650,
               "scriptSha256": "1c20003bc7f4bb02f084b2c31e5b72aed9dc6750aa6e27cc227f6fbf6d8d8de6",
               "durationMs": 88990,
               "masterSha256": "710585f35df80c3598bb45e97e1a3a2792bace48cb03a46311f7d488b8c1b058",
@@ -5159,7 +6033,7 @@
           "media": {
             "audio": {
               "src": "audio/s047.mp3",
-              "startMs": 1123395,
+              "startMs": 1291640,
               "scriptSha256": "fded47e82fdab077573dcffecd30e35b792f3d45adb2506db11aed51be09d97a",
               "durationMs": 97935,
               "masterSha256": "6d39524d53a7ce578c6267562c1d769123bc333ac5a619029a93f8d379b1cdb9",
@@ -5499,7 +6373,7 @@
           "media": {
             "audio": {
               "src": "audio/s050.mp3",
-              "startMs": 1221330,
+              "startMs": 1389575,
               "scriptSha256": "5d29f6c1ff1574e20a83408fe4a1ddaf7d9b2b71b509062e082b15ae94323c4d",
               "durationMs": 96040,
               "masterSha256": "ccfef4a285a9d948b0877676b0867634320a40ed4f402df9e14577cb4e7dfa46",
@@ -5935,7 +6809,7 @@
           "media": {
             "audio": {
               "src": "audio/s053.mp3",
-              "startMs": 1317370,
+              "startMs": 1485615,
               "scriptSha256": "bd1d2722fce4b68a35dff1d5505877bd155a656ac8b93791a6d2e12028237fe9",
               "durationMs": 100810,
               "masterSha256": "fcb7ed449c62ff7e5723c2698ba203ccd78029ba1eea15c14b7f60481c6716ea",
@@ -6285,7 +7159,7 @@
           "media": {
             "audio": {
               "src": "audio/s056.mp3",
-              "startMs": 1418180,
+              "startMs": 1586425,
               "scriptSha256": "3c8858fd7ba782c559e4cc6cbcc1bde7a6e399d71679ac341005876dc1dda4d6",
               "durationMs": 90675,
               "masterSha256": "eee2df96a3a3290ae867332332ea11a098269f3a864310f249c088d3781d9121",
@@ -6634,7 +7508,7 @@
           "media": {
             "audio": {
               "src": "audio/s059.mp3",
-              "startMs": 1508855,
+              "startMs": 1677100,
               "scriptSha256": "5ccf346b6f823e62eb48822f50d1ebf1805d71b5734a8384798faea6c409fffa",
               "durationMs": 94735,
               "masterSha256": "d9580eed443b781462145be870c53f2f3211b4997cdac4d585d81eb388530ae4",
@@ -6983,7 +7857,7 @@
           "media": {
             "audio": {
               "src": "audio/s062.mp3",
-              "startMs": 1603590,
+              "startMs": 1771835,
               "scriptSha256": "b2df0882bbe020753b3dcfed216eb80ca4ce25b983153224242cb2058d394546",
               "durationMs": 94950,
               "masterSha256": "c7dc629c0892d0e36d182c155b8fddd81336abd3b2adeee697966b0759708ac4",
@@ -7410,7 +8284,7 @@
           "media": {
             "audio": {
               "src": "audio/s065.mp3",
-              "startMs": 1698540,
+              "startMs": 1866785,
               "scriptSha256": "7d52d44a4be9d6d2d0a4e37337b8ac974b27e82a0f28b174fd76c0c8292d62d6",
               "durationMs": 82090,
               "masterSha256": "af495f19d9df9c68393953ca41d329af8a43c5e761bc685da37391fb5f1f2280",
@@ -7741,7 +8615,7 @@
           "media": {
             "audio": {
               "src": "audio/s068.mp3",
-              "startMs": 1780630,
+              "startMs": 1948875,
               "scriptSha256": "1269ef5e6b3f0862718e775fe467ec46fd437210d95d6e95cbfef63ee29dcbf6",
               "durationMs": 89400,
               "masterSha256": "b49aec8525150ef8c4b0fd82637f4423323588668ebdd5d04f83ec1451d1add3",
@@ -8067,7 +8941,7 @@
           "media": {
             "audio": {
               "src": "audio/s071.mp3",
-              "startMs": 1870030,
+              "startMs": 2038275,
               "scriptSha256": "5da366a7f60647c2b032482690da2113bdd5bae0d7f36fef0e691561fb7f654f",
               "durationMs": 98955,
               "masterSha256": "aecd189abc4aa5bb9992c4e4aeeb8976bd690de6192522f2f825fc4dafccacc0",
@@ -8379,7 +9253,7 @@
           "media": {
             "audio": {
               "src": "audio/s074.mp3",
-              "startMs": 1968985,
+              "startMs": 2137230,
               "scriptSha256": "13d1081ee9b452f3d584985d10d2aa1a7795fd2b12c89341147ee15cb51b5370",
               "durationMs": 89155,
               "masterSha256": "7e5a68d236136c81bc032fc25b2099729402f26d0bb0ebd92382a797f9fe4d70",
@@ -8682,7 +9556,7 @@
           "media": {
             "audio": {
               "src": "audio/s077.mp3",
-              "startMs": 2058140,
+              "startMs": 2226385,
               "scriptSha256": "32bfae149a66f4f381d348494203e24cd53d84e4616b5b33f4015132a4d84c48",
               "durationMs": 90855,
               "masterSha256": "961ae50cac27c76a3138fbafb75bba7e26c7b9e5ba783b8994b65f8c7f41931d",
@@ -8985,7 +9859,7 @@
           "media": {
             "audio": {
               "src": "audio/s080.mp3",
-              "startMs": 2148995,
+              "startMs": 2317240,
               "scriptSha256": "243ea33429b65bf0fae968ab0515439bc594c2ca8eeb1b5a9699915653b31dde",
               "durationMs": 97780,
               "masterSha256": "0083486393bc5631b44a19bf1dfdcd5e6c492e3688dcff267266897bc46e029b",
@@ -9357,7 +10231,7 @@
           "media": {
             "audio": {
               "src": "audio/s083.mp3",
-              "startMs": 2246775,
+              "startMs": 2415020,
               "scriptSha256": "8241c08e54aa956678abab00bb10d65db2285c0614e983adb6402871c40eed8f",
               "durationMs": 90180,
               "masterSha256": "de43507d6be7dd17296fc3b17c7a8ff368f46e141b5ecf190ab1152048122453",
@@ -9661,7 +10535,7 @@
           "media": {
             "audio": {
               "src": "audio/s086.mp3",
-              "startMs": 2336955,
+              "startMs": 2505200,
               "scriptSha256": "674a3c9992d7c3a00bc3525d97c08767fe0df661f549c0a70d94f38b7ef8a2eb",
               "durationMs": 87905,
               "masterSha256": "5da18c54f895edbbd1dfef34981005ea07bfdd7e00239a039ac9a4cc67cb82b0",
@@ -10059,7 +10933,7 @@
           "media": {
             "audio": {
               "src": "audio/s089.mp3",
-              "startMs": 2424860,
+              "startMs": 2593105,
               "scriptSha256": "9fb98a91012dde4ac8ad2f0ba440ca7847740ef163d3a2dc8ba8ea48f58cdfc3",
               "durationMs": 88780,
               "masterSha256": "6e829ff6dbfd99cb3ebf06beaf0fafce223bb77f17257c5b6a12e638fad2b847",
@@ -10362,7 +11236,7 @@
           "media": {
             "audio": {
               "src": "audio/s092.mp3",
-              "startMs": 2513640,
+              "startMs": 2681885,
               "scriptSha256": "5ad8733920cce653e45afb3aede1e3906244ad1bb0ef64d1f47f326d328baa8b",
               "durationMs": 96155,
               "masterSha256": "a7a851f7362c824c754ed23f5e98276af8fdb6610a354873d3af3853edbd9d0b",
@@ -10665,7 +11539,7 @@
           "media": {
             "audio": {
               "src": "audio/s095.mp3",
-              "startMs": 2609795,
+              "startMs": 2778040,
               "scriptSha256": "5d99ef2ad3ca4e036c2ccd9ea5b3966c84828720cf45868040f4926c0f51e0a8",
               "durationMs": 91280,
               "masterSha256": "6a76d4d36f48aeae826fba253fa58b84d216a146b5556988b517dc9dd6f6e312",
@@ -10968,7 +11842,7 @@
           "media": {
             "audio": {
               "src": "audio/s098.mp3",
-              "startMs": 2701075,
+              "startMs": 2869320,
               "scriptSha256": "f10c2565636a341b86c36664005eabff44a7b842ad02e6969f2dea8eb94fd26e",
               "durationMs": 92305,
               "masterSha256": "748cf6ab97d5322094169c6502f8cb855f5c97aa3ee3f84f9947454b351e5d28",
@@ -11311,9 +12185,9 @@
   "media": {
     "audio": {
       "src": "audio/exam.mp3",
-      "durationMs": 2793380,
-      "masterSha256": "910d6b438bc9d290a54128b8da804aefa003f3e69458b5b9bdfcb1cbb0b2172e",
-      "sha256": "266b7d6b88d294196b42b85ac2dae4650dff63641ac90d27c5bfbfbe2e132c1e"
+      "durationMs": 2961625,
+      "masterSha256": "b41bee395cdb3c98e2d81abcdd1265015ad07236aceeda47629808ae92a39f34",
+      "sha256": "16c0e876a8901d4e237abd29a5c5e8d34b4c1b127efd48ddeb62c96309fc8575"
     },
     "production": {
       "model": "onnx-community/Kokoro-82M-v1.0-ONNX",

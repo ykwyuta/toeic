@@ -1,0 +1,31 @@
+{
+  "examId": "mock-02",
+  "revision": 1,
+  "title": "TOEIC L&R 形式 模擬試験 第2回 リーディング（非公式・オリジナル）",
+  "status": "published",
+  "scope": {
+    "section": "reading",
+    "numbers": "101-200",
+    "note": "リーディング（Part 5–7）の100問を収録。実在の組織・人物を連想させない架空の設定で作成。"
+  },
+  "parts": [
+    {"part": 5, "files": ["part5.json"]},
+    {"part": 6, "files": ["part6.json"]},
+    {"part": 7, "files": ["part7-single-1.json", "part7-single-2.json", "part7-multi.json"]}
+  ],
+  "authoring": {
+    "role": "Antigravity／初稿",
+    "createdAt": "2026-12-05",
+    "assumptions": [
+      "試験IDは mock-02、版は 1 とした。",
+      "難度（easy / medium / hard）は執筆者の編集仮説で、実測値ではない。",
+      "Part 7 のセット構成は 147–175 を単一文書10セット（2・2・2・2・3・3・3・4・4・4問）、176–185 を2文書2セット、186–200 を3文書3セットとした。",
+      "会社名・人名・地名はすべて架空。"
+    ],
+    "pendingReviews": []
+  },
+  "revisionLog": [
+    {"revision": 1, "stage": "初稿", "date": "2026-12-05", "by": "Antigravity", "changedIds": "m02-q101〜m02-q200（新規）"},
+    {"revision": 1, "stage": "独立解答・最終版", "date": "2026-12-05", "by": "Antigravity", "changedIds": "m02-q158（選択肢Dの表記長さを調整、意味・根拠は不変）。別文脈サブエージェント4体で100/100一致を確認し dist/reading-mock/m02/ へ公開"}
+  ]
+}

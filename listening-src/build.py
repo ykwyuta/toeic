@@ -21,11 +21,10 @@ EXAMS = {
         "parts": {1: ("part1.txt",), 2: ("part2.txt",),
                   3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
     },
-    # The second exam has no photographs, so it starts at question 7 with Part 2.
     "l02": {
         "examId": "listening-02", "prefix": "l02", "seed": 9127, "source": SOURCE / "l02",
         "release": ROOT / "dist/listening/l02/r1",
-        "parts": {2: ("part2.txt",), 3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
+        "parts": {1: ("part1.txt",), 2: ("part2.txt",), 3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
     },
 }
 VOICES = {

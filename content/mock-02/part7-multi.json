@@ -1,0 +1,2342 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m02-p7-s11",
+      "part": 7,
+      "setting": "オフィス機器レンタル会社のプリンターリース料金表と、設計事務所の担当者からのプラン変更問い合わせメール（2文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Northbrook Office Solutions / Creekside Architecture Studio"
+        },
+        {
+          "type": "person",
+          "value": "Hannah Okafor（Operations Manager, Creekside Architecture Studio）"
+        },
+        {
+          "type": "date",
+          "value": "March 14（メール送信日）/ 契約開始から11か月経過（来月更新）"
+        },
+        {
+          "type": "amount",
+          "value": "Basic $65 (500枚) / Standard $110 (1,500枚) / Business Plus $175 (3,500枚) / Enterprise $260 (7,000枚)、超過カラー印刷 $0.08/枚、平均3,200枚/月"
+        },
+        {
+          "type": "rule",
+          "value": "全プラン白黒印刷無制限、24か月契約は配送・設置無料"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s11-d1",
+          "type": "brochure",
+          "title": "Northbrook Office Solutions — Monthly Printer Leasing Plans",
+          "titleTranslationJa": "ノースブルック・オフィス・ソリューションズ — 月額プリンターリースプラン",
+          "table": {
+            "columns": [
+              "Plan",
+              "Monthly Rate",
+              "Color Pages Included",
+              "On-Site Repair Response",
+              "Minimum Term"
+            ],
+            "columnsJa": [
+              "プラン",
+              "月額料金",
+              "含まれるカラー枚数",
+              "出張修理対応",
+              "最低契約期間"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m02-p7-s11-d1-r1",
+              "cells": [
+                "Basic",
+                "$65",
+                "500",
+                "Next business day",
+                "12 months"
+              ],
+              "text": "Basic | $65 | 500 | Next business day | 12 months",
+              "translationJa": "ベーシック｜65ドル｜500枚｜翌営業日｜12か月"
+            },
+            {
+              "id": "m02-p7-s11-d1-r2",
+              "cells": [
+                "Standard",
+                "$110",
+                "1,500",
+                "Within 8 business hours",
+                "12 months"
+              ],
+              "text": "Standard | $110 | 1,500 | Within 8 business hours | 12 months",
+              "translationJa": "スタンダード｜110ドル｜1,500枚｜8営業時間以内｜12か月"
+            },
+            {
+              "id": "m02-p7-s11-d1-r3",
+              "cells": [
+                "Business Plus",
+                "$175",
+                "3,500",
+                "Within 4 business hours",
+                "24 months"
+              ],
+              "text": "Business Plus | $175 | 3,500 | Within 4 business hours | 24 months",
+              "translationJa": "ビジネスプラス｜175ドル｜3,500枚｜4営業時間以内｜24か月"
+            },
+            {
+              "id": "m02-p7-s11-d1-r4",
+              "cells": [
+                "Enterprise",
+                "$260",
+                "7,000",
+                "Within 2 business hours",
+                "24 months"
+              ],
+              "text": "Enterprise | $260 | 7,000 | Within 2 business hours | 24 months",
+              "translationJa": "エンタープライズ｜260ドル｜7,000枚｜2営業時間以内｜24か月"
+            },
+            {
+              "id": "m02-p7-s11-d1-n1",
+              "text": "Extra color pages are billed at $0.08 per page. Black-and-white printing is unlimited on all plans. Free delivery and setup are included for 24-month contracts.",
+              "translationJa": "超過分のカラー印刷は1枚あたり0.08ドルで請求されます。白黒印刷はすべてのプランで無制限です。24か月契約には無料の配送と設置が含まれます。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s11-d2",
+          "type": "email",
+          "header": {
+            "to": "sales@northbrookoffice.com",
+            "from": "h.okafor@creeksidearch.com",
+            "date": "March 14",
+            "subject": "Leasing plan upgrade"
+          },
+          "headerTranslationJa": "宛先：sales@northbrookoffice.com／差出人：h.okafor@creeksidearch.com／日付：3月14日／件名：リースプランのアップグレード",
+          "segments": [
+            {
+              "id": "m02-p7-s11-d2-g1",
+              "text": "Hello,",
+              "translationJa": "こんにちは。"
+            },
+            {
+              "id": "m02-p7-s11-d2-g2",
+              "text": "Creekside Architecture Studio has been on your Standard printer leasing plan for eleven months, and our agreement is scheduled to renew next month. Recently, we began printing full-color architectural proposals in-house, averaging about 3,200 color pages per month. As a result, our overage charges have been much higher than expected.",
+              "translationJa": "クリークサイド建築設計事務所は貴社のスタンダード・プリンターリースプランを11か月間利用しており、来月に契約更新の予定です。最近、フルカラーの建築提案書を社内で印刷するようになり、月平均で約3,200枚のカラー印刷を行っています。その結果、超過料金が予想以上に高くなっています。"
+            },
+            {
+              "id": "m02-p7-s11-d2-g3",
+              "text": "We would like to switch to the plan that covers our current monthly color volume without paying for unnecessary extra capacity. Could you let me know whether we can keep our existing printer under the upgraded plan, or whether a technician will need to install a different model?",
+              "translationJa": "不要な追加容量に支払うことなく、現在の月間カラー印刷枚数をカバーするプランに切り替えたいと考えています。アップグレード後のプランでも現在のプリンターをそのまま使い続けられるのか、それとも技術者が別機種を設置する必要があるのか教えていただけますか。"
+            },
+            {
+              "id": "m02-p7-s11-d2-g4",
+              "text": "Best regards, Hannah Okafor, Operations Manager",
+              "translationJa": "よろしくお願いいたします。運営部長 ハンナ・オカフォー"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q176",
+          "number": 176,
+          "stem": "What is included with all leasing plans?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Free delivery and setup"
+            },
+            {
+              "id": "B",
+              "text": "Same-day on-site repair"
+            },
+            {
+              "id": "C",
+              "text": "At least 1,500 color pages"
+            },
+            {
+              "id": "D",
+              "text": "Unlimited black-and-white printing"
+            }
+          ],
+          "answerId": "D",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s11-d1-n1",
+              "keyPoint": "Black-and-white printing is unlimited on all plans."
+            }
+          ],
+          "explanationJa": "料金表の注記に「白黒印刷はすべてのプランで無制限」と明記されているため、Dが正解です。",
+          "translationJa": {
+            "text": "すべてのリースプランに含まれているものは何ですか。",
+            "choices": {
+              "A": "無料の配送と設置",
+              "B": "当日の出張修理",
+              "C": "最低1,500枚のカラー印刷",
+              "D": "無制限の白黒印刷"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "無料の配送と設置が含まれるのは24か月契約のプランのみで、12か月契約は対象外です。",
+            "B": "ベーシックプランの出張修理対応は翌営業日であり、当日対応は全プラン共通ではありません。",
+            "C": "ベーシックプランに含まれるカラー印刷は500枚であり、1,500枚未満です。",
+            "D": "注記に「Black-and-white printing is unlimited on all plans」とあり、全プラン共通の特典です。"
+          },
+          "vocabulary": [
+            {
+              "term": "leasing plan",
+              "meaningJa": "リースプラン・賃貸契約"
+            },
+            {
+              "term": "on-site repair",
+              "meaningJa": "出張修理・現地修理"
+            },
+            {
+              "term": "unlimited",
+              "meaningJa": "無制限の"
+            }
+          ]
+        },
+        {
+          "id": "m02-q177",
+          "number": 177,
+          "stem": "Why did Ms. Okafor write the e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To request a change to a higher-tier leasing plan"
+            },
+            {
+              "id": "B",
+              "text": "To cancel her company's printer contract early"
+            },
+            {
+              "id": "C",
+              "text": "To report a malfunction with an office printer"
+            },
+            {
+              "id": "D",
+              "text": "To dispute an error on a recent monthly invoice"
+            }
+          ],
+          "answerId": "A",
+          "skill": "目的・主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s11-d2-g3",
+              "keyPoint": "We would like to switch to the plan that covers our current monthly color volume."
+            }
+          ],
+          "explanationJa": "メールの件名が「リースプランのアップグレード」であり、本文でも現在の月間カラー印刷量をカバーする上位プランへの切り替えを希望しているため、Aが正解です。",
+          "translationJa": {
+            "text": "オカフォーさんがメールを書いたのはなぜですか。",
+            "choices": {
+              "A": "より上位のリースプランへの変更を依頼するため",
+              "B": "会社のプリンター契約を中途解約するため",
+              "C": "オフィスのプリンターの故障を報告するため",
+              "D": "最近の月額請求書の誤りに異議を唱えるため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "カラー印刷の超過料金を抑えるため、上位プランへ切り替えたいと述べており正解です。",
+            "B": "来月の契約更新に合わせたプラン変更の相談であり、中途解約の申し出ではありません。",
+            "C": "プリンターの故障や修理依頼についてはメール内で一切触れられていません。",
+            "D": "超過料金が高くなったのは印刷枚数増加が原因で、請求ミスへの抗議ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "in-house",
+              "meaningJa": "社内で・自社内で"
+            },
+            {
+              "term": "overage charge",
+              "meaningJa": "超過料金"
+            },
+            {
+              "term": "higher-tier",
+              "meaningJa": "上位の・より高いランクの"
+            }
+          ]
+        },
+        {
+          "id": "m02-q178",
+          "number": 178,
+          "stem": "Which plan best meets Creekside Architecture Studio's current needs?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Basic"
+            },
+            {
+              "id": "B",
+              "text": "Standard"
+            },
+            {
+              "id": "C",
+              "text": "Business Plus"
+            },
+            {
+              "id": "D",
+              "text": "Enterprise"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s11-d2-g2",
+              "keyPoint": "月平均約3,200枚のカラー印刷。"
+            },
+            {
+              "ref": "m02-p7-s11-d2-g3",
+              "keyPoint": "不要な追加容量に支払わず現在の印刷量をカバーするプランを希望。"
+            },
+            {
+              "ref": "m02-p7-s11-d1-r3",
+              "keyPoint": "Business Plusはカラー3,500枚を含む。"
+            }
+          ],
+          "explanationJa": "メールでは月平均3,200枚のカラー印刷をカバーし、不要な余剰容量のないプランを希望しています。料金表では3,500枚を含むBusiness Plusが最も適しているため、Cが正解です。",
+          "translationJa": {
+            "text": "クリークサイド建築設計事務所の現在のニーズに最も合うプランはどれですか。",
+            "choices": {
+              "A": "ベーシック",
+              "B": "スタンダード",
+              "C": "ビジネスプラス",
+              "D": "エンタープライズ"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ベーシックはカラー500枚までで、現在の月間3,200枚を大きく下回ります。",
+            "B": "スタンダードは現在契約中のプラン（1,500枚）で、超過料金が多額になっています。",
+            "C": "ビジネスプラスは3,500枚を含み、3,200枚の需要を無駄なく満たすため正解です。",
+            "D": "エンタープライズは7,000枚で、不要な追加容量に支払いたくないという条件に合いません。"
+          },
+          "vocabulary": [
+            {
+              "term": "capacity",
+              "meaningJa": "容量・許容量"
+            },
+            {
+              "term": "proposal",
+              "meaningJa": "提案書・企画書"
+            },
+            {
+              "term": "average",
+              "meaningJa": "平均〜になる"
+            }
+          ]
+        },
+        {
+          "id": "m02-q179",
+          "number": 179,
+          "stem": "What benefit will Creekside Architecture Studio receive if it switches to the plan Ms. Okafor wants?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "On-site repair within two business hours"
+            },
+            {
+              "id": "B",
+              "text": "Complimentary delivery and installation"
+            },
+            {
+              "id": "C",
+              "text": "A discount on extra color pages"
+            },
+            {
+              "id": "D",
+              "text": "A shorter minimum contract period"
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m02-p7-s11-d1-r3",
+              "keyPoint": "Business Plusの最低契約期間は24 months。"
+            },
+            {
+              "ref": "m02-p7-s11-d1-n1",
+              "keyPoint": "Free delivery and setup are included for 24-month contracts."
+            }
+          ],
+          "explanationJa": "オカフォーさんが希望するプランはBusiness Plusで、最低契約期間は24か月です。注記に24か月契約は配送・設置が無料とあるため、B（complimentary＝無料の）が正解です。",
+          "translationJa": {
+            "text": "オカフォーさんが希望するプランに切り替えた場合、クリークサイド建築設計事務所はどのような特典を受けられますか。",
+            "choices": {
+              "A": "2営業時間以内の出張修理",
+              "B": "無料の配送と設置",
+              "C": "超過カラー印刷の割引",
+              "D": "より短い最低契約期間"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "2営業時間以内の出張修理はエンタープライズの特典で、ビジネスプラスは4営業時間以内です。",
+            "B": "ビジネスプラスは24か月契約であり、注記の無料配送・設置（Free delivery and setup）の対象です。",
+            "C": "超過カラー印刷は全プラン一律1枚0.08ドルで、割引の記載はありません。",
+            "D": "現在のスタンダードは12か月ですが、ビジネスプラスは24か月に延びます。"
+          },
+          "vocabulary": [
+            {
+              "term": "complimentary",
+              "meaningJa": "無料の"
+            },
+            {
+              "term": "minimum term",
+              "meaningJa": "最低契約期間"
+            },
+            {
+              "term": "setup",
+              "meaningJa": "設置・初期設定"
+            }
+          ]
+        },
+        {
+          "id": "m02-q180",
+          "number": 180,
+          "stem": "What does Ms. Okafor ask about?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Whether her office will need a different printer"
+            },
+            {
+              "id": "B",
+              "text": "When her current contract expires"
+            },
+            {
+              "id": "C",
+              "text": "How much extra color pages cost"
+            },
+            {
+              "id": "D",
+              "text": "Who will be assigned as her account manager"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s11-d2-g3",
+              "keyPoint": "whether we can keep our existing printer under the upgraded plan, or whether a technician will need to install a different model"
+            }
+          ],
+          "explanationJa": "オカフォーさんはメール末尾で、現在のプリンターをそのまま使えるか、別機種を設置する必要があるかを尋ねているため、Aが正解です。",
+          "translationJa": {
+            "text": "オカフォーさんは何について尋ねていますか。",
+            "choices": {
+              "A": "オフィスに別のプリンターが必要になるかどうか",
+              "B": "現在の契約がいつ満了するか",
+              "C": "超過カラー印刷の料金がいくらか",
+              "D": "誰が担当者に割り当てられるか"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "既存機を使い続けられるか、別機種の設置が必要かを質問しており、内容が一致します。",
+            "B": "来月に契約更新予定であることはオカフォーさん自身が把握しており、質問していません。",
+            "C": "超過料金の単価についての質問はなく、料金表にも明記されています。",
+            "D": "担当者（account manager）の割り当てについてはメール内で触れられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "existing",
+              "meaningJa": "既存の・現在の"
+            },
+            {
+              "term": "technician",
+              "meaningJa": "技術者・整備士"
+            },
+            {
+              "term": "install",
+              "meaningJa": "設置する・取り付ける"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s12",
+      "part": 7,
+      "setting": "食品・飲料展示会の出展者向け設営ガイドラインと、出展企業から安全担当者へのメール（2文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Harborview Food & Beverage Expo / Harborview Convention Hall / Suncrest Tea Company"
+        },
+        {
+          "type": "person",
+          "value": "Devon Brooks（Safety Coordinator）/ Keiko Fujimoto（Suncrest Tea Company）"
+        },
+        {
+          "type": "date",
+          "value": "June 18–20（展示会）/ June 17 8:00 A.M.–6:00 P.M.（設営）/ June 5（電気・冷蔵申込締切）/ June 10（食品取扱許可証締切）/ June 8（メール送信日）"
+        },
+        {
+          "type": "amount",
+          "value": "$75（電気・冷蔵の締切後申込にかかる遅延手数料）"
+        },
+        {
+          "type": "rule",
+          "value": "荷捌き場利用は事前予約枠が必要、試飲・試食提供には臨時食品取扱許可証が必要"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s12-d1",
+          "type": "notice",
+          "title": "Harborview Food & Beverage Expo — Exhibitor Setup Guidelines",
+          "titleTranslationJa": "ハーバービュー食品・飲料エキスポ — 出展者設営ガイドライン",
+          "segments": [
+            {
+              "id": "m02-p7-s12-d1-p1",
+              "text": "The Harborview Food & Beverage Expo will take place June 18–20 at Harborview Convention Hall. Booth setup is scheduled for Thursday, June 17, from 8:00 A.M. to 6:00 P.M. To prevent congestion, access to the loading dock requires a pre-assigned time slot, which can be reserved through the Exhibitor Portal.",
+              "translationJa": "ハーバービュー食品・飲料エキスポは6月18日〜20日にハーバービュー・コンベンションホールで開催されます。ブース設営は6月17日（木）午前8時〜午後6時に予定されています。混雑を防ぐため、荷捌き場への入場には事前割り当ての時間枠が必要で、出展者ポータルから予約できます。"
+            },
+            {
+              "id": "m02-p7-s12-d1-p2",
+              "text": "Requests for electrical hookups and refrigeration units must be submitted through the Exhibitor Portal by June 5. Requests received after June 5 will be accommodated subject to availability and will incur a $75 late processing fee.",
+              "translationJa": "電源接続と冷蔵設備の申し込みは、6月5日までに出展者ポータルから提出する必要があります。6月5日以降の申し込みは空き状況に応じて対応されますが、75ドルの遅延手数料が発生します。"
+            },
+            {
+              "id": "m02-p7-s12-d1-p3",
+              "text": "All exhibitors planning to distribute food or beverage samples must submit a copy of their temporary food-handling permit to Safety Coordinator Devon Brooks (d.brooks@harborviewexpo.org) no later than June 10.",
+              "translationJa": "食品や飲料の試供品を配布する予定のすべての出展者は、6月10日までに臨時食品取扱許可証の写しを安全担当者のデヴォン・ブルックス（d.brooks@harborviewexpo.org）へ提出しなければなりません。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s12-d2",
+          "type": "email",
+          "header": {
+            "to": "Devon Brooks <d.brooks@harborviewexpo.org>",
+            "from": "Keiko Fujimoto <kfujimoto@suncresttea.com>",
+            "date": "June 8",
+            "subject": "Booth 214 — Permit and equipment"
+          },
+          "headerTranslationJa": "宛先：デヴォン・ブルックス <d.brooks@harborviewexpo.org>／差出人：ケイコ・フジモト <kfujimoto@suncresttea.com>／日付：6月8日／件名：ブース214 — 許可証と設備について",
+          "segments": [
+            {
+              "id": "m02-p7-s12-d2-g1",
+              "text": "Dear Mr. Brooks,",
+              "translationJa": "ブルックス様"
+            },
+            {
+              "id": "m02-p7-s12-d2-g2",
+              "text": "Attached is the temporary food-handling permit for Suncrest Tea Company's iced tea tasting booth (Booth 214). Please let me know if any additional documentation is needed before the event.",
+              "translationJa": "サンクレスト・ティー社のアイスティー試飲ブース（ブース214）の臨時食品取扱許可証を添付いたします。イベント前に追加の書類が必要でしたらお知らせください。"
+            },
+            {
+              "id": "m02-p7-s12-d2-g3",
+              "text": "In addition, although we reserved our standard booth in May, we only realized yesterday that we will need an electrical hookup for a second commercial tea brewer. I submitted the request on the portal this morning. Could you confirm how we should pay the additional charge?",
+              "translationJa": "また、5月に標準ブースを予約しておりましたが、2台目の業務用ティーブルーワー用に電源接続が必要であることに昨日ようやく気づきました。今朝ポータルから申し込みを済ませました。追加料金の支払い方法をご確認いただけますでしょうか。"
+            },
+            {
+              "id": "m02-p7-s12-d2-g4",
+              "text": "Finally, we would appreciate a morning loading dock slot on June 17, as our delivery van has another scheduled drop-off across town that afternoon.",
+              "translationJa": "最後に、当社の配送バンはその日の午後に市内別の場所への配送予定があるため、6月17日の午前中の荷捌き場枠を希望いたします。"
+            },
+            {
+              "id": "m02-p7-s12-d2-g5",
+              "text": "Thank you, Keiko Fujimoto",
+              "translationJa": "よろしくお願いいたします。ケイコ・フジモト"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q181",
+          "number": 181,
+          "stem": "What is required to use the loading dock on June 17?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A $75 deposit"
+            },
+            {
+              "id": "B",
+              "text": "A reserved time slot"
+            },
+            {
+              "id": "C",
+              "text": "A food-handling permit"
+            },
+            {
+              "id": "D",
+              "text": "Written approval from Mr. Brooks"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s12-d1-p1",
+              "keyPoint": "access to the loading dock requires a pre-assigned time slot, which can be reserved through the Exhibitor Portal."
+            }
+          ],
+          "explanationJa": "ガイドラインに「荷捌き場への入場には事前割り当ての時間枠が必要で、ポータルから予約できる」とあるため、Bが正解です。",
+          "translationJa": {
+            "text": "6月17日に荷捌き場を利用するために必要なものは何ですか。",
+            "choices": {
+              "A": "75ドルの保証金",
+              "B": "予約された時間枠",
+              "C": "食品取扱許可証",
+              "D": "ブルックス氏の書面による承認"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "75ドルは6月5日以降の電源・冷蔵申込にかかる遅延手数料であり、荷捌き場の保証金ではありません。",
+            "B": "pre-assigned time slot（事前割り当ての時間枠）の予約が必要と明記されており正解です。",
+            "C": "食品取扱許可証は試供品配布に必要な書類で、荷捌き場利用の条件ではありません。",
+            "D": "時間枠は出展者ポータルで予約する仕組みで、ブルックス氏の書面承認は不要です。"
+          },
+          "vocabulary": [
+            {
+              "term": "loading dock",
+              "meaningJa": "荷捌き場・搬入口"
+            },
+            {
+              "term": "congestion",
+              "meaningJa": "混雑・渋滞"
+            },
+            {
+              "term": "pre-assigned",
+              "meaningJa": "事前に割り当てられた"
+            }
+          ]
+        },
+        {
+          "id": "m02-q182",
+          "number": 182,
+          "stem": "What did Ms. Fujimoto attach to her e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A booth layout diagram"
+            },
+            {
+              "id": "B",
+              "text": "A payment receipt"
+            },
+            {
+              "id": "C",
+              "text": "A delivery schedule"
+            },
+            {
+              "id": "D",
+              "text": "A food-handling permit"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s12-d2-g2",
+              "keyPoint": "Attached is the temporary food-handling permit for Suncrest Tea Company's iced tea tasting booth."
+            }
+          ],
+          "explanationJa": "メール冒頭に「臨時食品取扱許可証を添付いたします」とあるため、Dが正解です。",
+          "translationJa": {
+            "text": "フジモトさんはメールに何を添付しましたか。",
+            "choices": {
+              "A": "ブースのレイアウト図",
+              "B": "支払いの領収書",
+              "C": "配送スケジュール",
+              "D": "食品取扱許可証"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ブース番号（214）の記載はありますが、レイアウト図を添付したとは書かれていません。",
+            "B": "追加料金の支払い方法をこれから確認している段階であり、領収書は添付していません。",
+            "C": "配送バンの午後予定に触れていますが、スケジュール表の添付はありません。",
+            "D": "Attached is the temporary food-handling permit と明記されているため正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "attached",
+              "meaningJa": "添付された"
+            },
+            {
+              "term": "temporary",
+              "meaningJa": "臨時の・一時的な"
+            },
+            {
+              "term": "documentation",
+              "meaningJa": "書類・証明資料"
+            }
+          ]
+        },
+        {
+          "id": "m02-q183",
+          "number": 183,
+          "stem": "What is indicated about Ms. Fujimoto's permit submission?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It was sent to the wrong department."
+            },
+            {
+              "id": "B",
+              "text": "It was submitted after the deadline."
+            },
+            {
+              "id": "C",
+              "text": "It was sent before the required deadline."
+            },
+            {
+              "id": "D",
+              "text": "It was uploaded to the Exhibitor Portal."
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s12-d1-p3",
+              "keyPoint": "許可証の提出期限は6月10日（no later than June 10）。"
+            },
+            {
+              "ref": "m02-p7-s12-d2-g2",
+              "keyPoint": "6月8日付のメールでブルックス氏へ添付送付。"
+            }
+          ],
+          "explanationJa": "ガイドラインでは許可証の提出期限が6月10日で、フジモトさんは6月8日にメールで提出しているため、期限前に送られたとするCが正解です。",
+          "translationJa": {
+            "text": "フジモトさんの許可証提出について何が示されていますか。",
+            "choices": {
+              "A": "誤った部署に送られた。",
+              "B": "締切後に提出された。",
+              "C": "所定の締切前に送られた。",
+              "D": "出展者ポータルにアップロードされた。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "宛先は安全担当者のデヴォン・ブルックス氏であり、ガイドラインの指定通りです。",
+            "B": "締切は6月10日、送信日は6月8日なので、締切後ではありません。",
+            "C": "6月10日の締切より2日前の6月8日に送信されており、正解です。",
+            "D": "ポータルから申し込んだのは電源接続であり、許可証はメールに添付して送っています。"
+          },
+          "vocabulary": [
+            {
+              "term": "no later than",
+              "meaningJa": "遅くとも〜までに"
+            },
+            {
+              "term": "submission",
+              "meaningJa": "提出・提出物"
+            },
+            {
+              "term": "distribute",
+              "meaningJa": "配布する"
+            }
+          ]
+        },
+        {
+          "id": "m02-q184",
+          "number": 184,
+          "stem": "Why will Suncrest Tea Company have to pay a $75 fee?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It requested an electrical hookup after June 5."
+            },
+            {
+              "id": "B",
+              "text": "It reserved its standard booth too late."
+            },
+            {
+              "id": "C",
+              "text": "It asked for a refrigeration unit."
+            },
+            {
+              "id": "D",
+              "text": "It changed its booth number."
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s12-d1-p2",
+              "keyPoint": "6月5日以降の電源接続・冷蔵設備の申込には75ドルの遅延手数料。"
+            },
+            {
+              "ref": "m02-p7-s12-d2-g3",
+              "keyPoint": "6月8日の朝に電源接続を申し込んだ。"
+            }
+          ],
+          "explanationJa": "電源接続の締切は6月5日で、それ以降は75ドルの遅延手数料がかかります。フジモトさんは6月8日の朝に電源接続を申し込んだため、Aが正解です。",
+          "translationJa": {
+            "text": "サンクレスト・ティー社が75ドルの手数料を支払わなければならないのはなぜですか。",
+            "choices": {
+              "A": "6月5日以降に電源接続を申し込んだから。",
+              "B": "標準ブースの予約が遅すぎたから。",
+              "C": "冷蔵設備を依頼したから。",
+              "D": "ブース番号を変更したから。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "6月5日の締切を過ぎた6月8日に電源接続を申し込んだため、遅延手数料75ドルが発生します。",
+            "B": "標準ブースは5月に予約済みであり、ブース予約の遅れは手数料の理由ではありません。",
+            "C": "申し込んだのは業務用ティーブルーワー用の電源接続であり、冷蔵設備ではありません。",
+            "D": "ブース番号（214）を変更したという記述はどちらの文書にもありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "electrical hookup",
+              "meaningJa": "電源接続"
+            },
+            {
+              "term": "incur",
+              "meaningJa": "（費用・手数料などが）発生する"
+            },
+            {
+              "term": "subject to availability",
+              "meaningJa": "空き状況に応じて"
+            }
+          ]
+        },
+        {
+          "id": "m02-q185",
+          "number": 185,
+          "stem": "Why does Ms. Fujimoto want a morning setup time?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Her staff must attend an afternoon training session."
+            },
+            {
+              "id": "B",
+              "text": "The delivery vehicle is needed elsewhere later in the day."
+            },
+            {
+              "id": "C",
+              "text": "The iced tea must be brewed before noon."
+            },
+            {
+              "id": "D",
+              "text": "The loading dock closes at 1:00 P.M."
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s12-d2-g4",
+              "keyPoint": "our delivery van has another scheduled drop-off across town that afternoon."
+            }
+          ],
+          "explanationJa": "メール末尾に「配送バンはその日の午後に市内別の場所への配送予定があるため」とあるので、Bが正解です。",
+          "translationJa": {
+            "text": "フジモトさんが午前中の設営時間を希望するのはなぜですか。",
+            "choices": {
+              "A": "スタッフが午後の研修に参加しなければならないから。",
+              "B": "配送車両がその日の後半に別の場所で必要だから。",
+              "C": "アイスティーを正午前に淹れなければならないから。",
+              "D": "荷捌き場が午後1時に閉まるから。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "スタッフの研修についての言及はメール内にありません。",
+            "B": "午後に市内別の場所への配送（another scheduled drop-off）があるため、車両が別件で必要になります。",
+            "C": "設営日にアイスティーを正午前に淹れる必要があるとは書かれていません。",
+            "D": "設営時間は午後6時までであり、午後1時に荷捌き場が閉まるわけではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "drop-off",
+              "meaningJa": "荷下ろし・配送"
+            },
+            {
+              "term": "commercial",
+              "meaningJa": "業務用の・商業用の"
+            },
+            {
+              "term": "brewer",
+              "meaningJa": "抽出機・ブルーワー"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s13",
+      "part": 7,
+      "setting": "会計事務所のオフィス移転に関する社内メモ、引っ越し業者の見積書、および担当者からの修正依頼メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Alder & Finch Accounting / Swiftway Commercial Movers / Maplewood Plaza"
+        },
+        {
+          "type": "person",
+          "value": "Martin Morales（Office Director, Alder & Finch）/ Tessa Lindholm（Swiftway Commercial Movers）"
+        },
+        {
+          "type": "date",
+          "value": "August 3（メモ）/ August 5（見積書）/ August 7（メール）/ August 21 3:00 P.M.（梱包締切）/ August 22–23（移転週末）/ August 29（クレート返却期限）"
+        },
+        {
+          "type": "amount",
+          "value": "当初見積 $2,200（作業員6h $1,440 + クレート40箱 $160 + 会議テーブル解体組立 $250 + サーバーラック輸送 $350）→ サーバーラック除外後 $1,850"
+        },
+        {
+          "type": "rule",
+          "value": "PCの配線はITチームが担当、新ビルの荷下ろしは土曜午後5時完了必須、クレートは移転後7日以内に返却"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s13-d1",
+          "type": "memo",
+          "title": "Internal Memorandum",
+          "titleTranslationJa": "社内メモ",
+          "header": {
+            "to": "All Staff, Alder & Finch Accounting",
+            "from": "Martin Morales, Office Director",
+            "date": "August 3",
+            "subject": "Office Relocation to Maplewood Plaza"
+          },
+          "headerTranslationJa": "宛先：アルダー＆フィンチ会計事務所 全社員／差出人：オフィス部長 マーティン・モラレス／日付：8月3日／件名：メープルウッド・プラザへのオフィス移転",
+          "segments": [
+            {
+              "id": "m02-p7-s13-d1-p1",
+              "text": "Our relocation from 410 Cedar Street to Suite 600 at Maplewood Plaza is scheduled for the weekend of August 22–23. Please pack all personal desk items into the labeled plastic crates that will be delivered next week, and have them sealed by 3:00 P.M. on Friday, August 21.",
+              "translationJa": "シダー通り410番地からメープルウッド・プラザ600号室への移転は、8月22日〜23日の週末に予定されています。来週届くラベル付きのプラスチック製クレートに個人のデスク用品をすべて詰め、8月21日（金）午後3時までに封をしてください。"
+            },
+            {
+              "id": "m02-p7-s13-d1-p2",
+              "text": "Our IT team will disconnect and reconnect all desktop computers and monitors. Employees should not unplug any computer equipment themselves.",
+              "translationJa": "デスクトップパソコンとモニターの取り外しと再接続はすべてITチームが行います。社員は自分でパソコン機器の電源やケーブルを抜かないでください。"
+            },
+            {
+              "id": "m02-p7-s13-d1-p3",
+              "text": "Please note that Maplewood Plaza's building management requires all moving trucks to finish unloading by 5:00 P.M. on Saturday.",
+              "translationJa": "メープルウッド・プラザのビル管理会社により、すべての引っ越しトラックは土曜日の午後5時までに荷下ろしを完了することが義務付けられていますのでご留意ください。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s13-d2",
+          "type": "invoice",
+          "title": "Swiftway Commercial Movers — Service Estimate #SW-4821",
+          "titleTranslationJa": "スウィフトウェイ商業引っ越し社 — サービス見積書 #SW-4821",
+          "header": {
+            "preparedFor": "Alder & Finch Accounting",
+            "date": "August 5",
+            "moveDate": "Saturday, August 22 (9:00 A.M. start)"
+          },
+          "headerTranslationJa": "宛先：アルダー＆フィンチ会計事務所／日付：8月5日／作業日：8月22日（土）（午前9時開始）",
+          "table": {
+            "columns": [
+              "Service Item",
+              "Quantity / Hours",
+              "Rate",
+              "Subtotal"
+            ],
+            "columnsJa": [
+              "サービス項目",
+              "数量／時間",
+              "単価",
+              "小計"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m02-p7-s13-d2-r1",
+              "cells": [
+                "Moving Crew (4 movers + 1 truck)",
+                "6 hours",
+                "$240/hour",
+                "$1,440"
+              ],
+              "text": "Moving Crew (4 movers + 1 truck) | 6 hours | $240/hour | $1,440",
+              "translationJa": "引っ越し作業員（作業員4名＋トラック1台）｜6時間｜240ドル/時間｜1,440ドル"
+            },
+            {
+              "id": "m02-p7-s13-d2-r2",
+              "cells": [
+                "Heavy-Duty Plastic Crates (Rental)",
+                "40 crates",
+                "$4/crate",
+                "$160"
+              ],
+              "text": "Heavy-Duty Plastic Crates (Rental) | 40 crates | $4/crate | $160",
+              "translationJa": "高耐久プラスチック製クレート（レンタル）｜40箱｜4ドル/箱｜160ドル"
+            },
+            {
+              "id": "m02-p7-s13-d2-r3",
+              "cells": [
+                "Conference Table Disassembly & Reassembly",
+                "2 tables",
+                "$125/table",
+                "$250"
+              ],
+              "text": "Conference Table Disassembly & Reassembly | 2 tables | $125/table | $250",
+              "translationJa": "会議用テーブル解体・再組立｜2台｜125ドル/台｜250ドル"
+            },
+            {
+              "id": "m02-p7-s13-d2-r4",
+              "cells": [
+                "Server Rack Specialized Transport",
+                "1 unit",
+                "$350/unit",
+                "$350"
+              ],
+              "text": "Server Rack Specialized Transport | 1 unit | $350/unit | $350",
+              "translationJa": "サーバーラック専用輸送｜1台｜350ドル/台｜350ドル"
+            },
+            {
+              "id": "m02-p7-s13-d2-n1",
+              "text": "Total Estimate: $2,200. Additional hours beyond 6 hours are billed at $240/hour. Rented crates must be returned within 7 days of the move.",
+              "translationJa": "見積合計：2,200ドル。6時間を超える延長作業は1時間あたり240ドルで請求されます。レンタルクレートは引っ越し日から7日以内に返却してください。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s13-d3",
+          "type": "email",
+          "header": {
+            "to": "Tessa Lindholm <tlindholm@swiftwaymovers.com>",
+            "from": "Martin Morales <mmorales@alderfinch.com>",
+            "date": "August 7",
+            "subject": "Re: Estimate #SW-4821"
+          },
+          "headerTranslationJa": "宛先：テッサ・リンドホルム <tlindholm@swiftwaymovers.com>／差出人：マーティン・モラレス <mmorales@alderfinch.com>／日付：8月7日／件名：Re: 見積書 #SW-4821",
+          "segments": [
+            {
+              "id": "m02-p7-s13-d3-g1",
+              "text": "Hi Tessa,",
+              "translationJa": "テッサ様"
+            },
+            {
+              "id": "m02-p7-s13-d3-g2",
+              "text": "Thank you for sending Estimate #SW-4821. We are ready to approve it with one change: our IT vendor has decided to handle the server rack transport directly, so please remove that line item from the order.",
+              "translationJa": "見積書 #SW-4821 をお送りいただきありがとうございます。1点変更のうえ承認いたします。当社のIT業者がサーバーラックの輸送を直接担当することになったため、その項目を注文から削除してください。"
+            },
+            {
+              "id": "m02-p7-s13-d3-g3",
+              "text": "Also, could we move the Saturday start time up by one hour? That will give your crew a comfortable buffer to finish unloading well before Maplewood Plaza's deadline, even if we run into traffic.",
+              "translationJa": "また、土曜日の開始時刻を1時間早めることは可能でしょうか。そうすれば、渋滞に巻き込まれた場合でも、メープルウッド・プラザの締切時刻より十分に余裕を持って荷下ろしを終えられます。"
+            },
+            {
+              "id": "m02-p7-s13-d3-g4",
+              "text": "Best, Martin Morales",
+              "translationJa": "よろしくお願いいたします。マーティン・モラレス"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q186",
+          "number": 186,
+          "stem": "What are employees instructed NOT to do?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Pack personal items in plastic crates"
+            },
+            {
+              "id": "B",
+              "text": "Label their own moving boxes"
+            },
+            {
+              "id": "C",
+              "text": "Unplug their office computers"
+            },
+            {
+              "id": "D",
+              "text": "Work at the Cedar Street office on August 21"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s13-d1-p2",
+              "keyPoint": "Employees should not unplug any computer equipment themselves."
+            }
+          ],
+          "explanationJa": "社内メモに「社員は自分でパソコン機器の電源やケーブルを抜かないでください」と明記されているため、Cが正解です。",
+          "translationJa": {
+            "text": "社員がしてはいけないと指示されていることは何ですか。",
+            "choices": {
+              "A": "私物をプラスチック製クレートに詰めること",
+              "B": "引っ越し用の箱に自分でラベルを貼ること",
+              "C": "オフィスのパソコンのケーブルを抜くこと",
+              "D": "8月21日にシダー通りのオフィスで働くこと"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "私物をプラスチック製クレートに詰めることは、8月21日午後3時までに実施するよう指示されています。",
+            "B": "ラベル付きのクレートが届くとあり、ラベル貼りを禁止する指示はありません。",
+            "C": "PC機器の取り外しはITチームが行うため、社員が自分で抜かないよう指示されており正解です。",
+            "D": "8月21日（金）午後3時までに梱包するよう指示されており、出社自体は禁止されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "relocation",
+              "meaningJa": "移転・引っ越し"
+            },
+            {
+              "term": "unplug",
+              "meaningJa": "プラグを抜く・電源を抜く"
+            },
+            {
+              "term": "crate",
+              "meaningJa": "運搬用箱・クレート"
+            }
+          ]
+        },
+        {
+          "id": "m02-q187",
+          "number": 187,
+          "stem": "What will be the revised total cost of Swiftway Commercial Movers' services?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$1,440"
+            },
+            {
+              "id": "B",
+              "text": "$1,600"
+            },
+            {
+              "id": "C",
+              "text": "$1,950"
+            },
+            {
+              "id": "D",
+              "text": "$1,850"
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s13-d2-n1",
+              "keyPoint": "当初の見積合計は$2,200。"
+            },
+            {
+              "ref": "m02-p7-s13-d2-r4",
+              "keyPoint": "Server Rack Specialized Transportは$350。"
+            },
+            {
+              "ref": "m02-p7-s13-d3-g2",
+              "keyPoint": "サーバーラック輸送の項目を削除するよう依頼。"
+            }
+          ],
+          "explanationJa": "当初の見積合計2,200ドルから、メールで削除を依頼したサーバーラック専用輸送の350ドルを差し引くと1,850ドルになるため、Dが正解です。",
+          "translationJa": {
+            "text": "スウィフトウェイ商業引っ越し社のサービスの修正後の合計費用はいくらになりますか。",
+            "choices": {
+              "A": "1,440ドル",
+              "B": "1,600ドル",
+              "C": "1,950ドル",
+              "D": "1,850ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "1,440ドルは引っ越し作業員とトラック6時間分のみの小計です。",
+            "B": "1,600ドルは作業員1,440ドルとクレート160ドルのみの合計で、テーブル解体費が抜けています。",
+            "C": "1,950ドルは会議テーブル解体費250ドルを差し引いた金額で、削除項目が誤っています。",
+            "D": "総額2,200ドルからサーバーラック輸送350ドルを引いた1,850ドルが正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "line item",
+              "meaningJa": "明細項目"
+            },
+            {
+              "term": "disassembly",
+              "meaningJa": "解体・分解"
+            },
+            {
+              "term": "revised",
+              "meaningJa": "修正された・改訂された"
+            }
+          ]
+        },
+        {
+          "id": "m02-q188",
+          "number": 188,
+          "stem": "What time does Mr. Morales want the movers to start on August 22?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "At 8:00 A.M."
+            },
+            {
+              "id": "B",
+              "text": "At 9:00 A.M."
+            },
+            {
+              "id": "C",
+              "text": "At 10:00 A.M."
+            },
+            {
+              "id": "D",
+              "text": "At 3:00 P.M."
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s13-d2-r1",
+              "keyPoint": "見積書ヘッダーに Saturday, August 22 (9:00 A.M. start)。"
+            },
+            {
+              "ref": "m02-p7-s13-d3-g3",
+              "keyPoint": "move the Saturday start time up by one hour（開始時刻を1時間早める）。"
+            }
+          ],
+          "explanationJa": "見積書の開始時刻は午前9時ですが、モラレス氏はメールで1時間早める（move up by one hour）ことを依頼しているため、午前8時のAが正解です。",
+          "translationJa": {
+            "text": "モラレス氏は8月22日に引っ越し業者に何時に開始してほしいと考えていますか。",
+            "choices": {
+              "A": "午前8時",
+              "B": "午前9時",
+              "C": "午前10時",
+              "D": "午後3時"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "当初予定の午前9時から1時間早める依頼なので、午前8時が正解です。",
+            "B": "午前9時は見積書に記載された当初の開始時刻であり、モラレス氏は変更を求めています。",
+            "C": "move upは「早める」意味であり、1時間遅らせた午前10時ではありません。",
+            "D": "午後3時は前日8月21日の梱包締切時刻であり、引っ越し当日の開始時刻ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "move up",
+              "meaningJa": "（予定・時刻を）早める"
+            },
+            {
+              "term": "buffer",
+              "meaningJa": "余裕・緩衝時間"
+            },
+            {
+              "term": "run into traffic",
+              "meaningJa": "渋滞に巻き込まれる"
+            }
+          ]
+        },
+        {
+          "id": "m02-q189",
+          "number": 189,
+          "stem": "Why does Mr. Morales request an earlier start time?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To avoid paying for an extra truck"
+            },
+            {
+              "id": "B",
+              "text": "To finish unloading before 5:00 P.M."
+            },
+            {
+              "id": "C",
+              "text": "To allow the IT vendor to arrive first"
+            },
+            {
+              "id": "D",
+              "text": "To give employees time to unpack on Saturday"
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s13-d1-p3",
+              "keyPoint": "メープルウッド・プラザは土曜午後5時までの荷下ろし完了を義務付けている。"
+            },
+            {
+              "ref": "m02-p7-s13-d3-g3",
+              "keyPoint": "メープルウッド・プラザの締切前に余裕を持って荷下ろしを終えるため。"
+            }
+          ],
+          "explanationJa": "メールではメープルウッド・プラザの締切前に余裕を持って荷下ろしを終えるためと述べており、社内メモでその締切が土曜午後5時と示されているため、Bが正解です。",
+          "translationJa": {
+            "text": "モラレス氏が開始時刻を早めるよう依頼したのはなぜですか。",
+            "choices": {
+              "A": "追加のトラック料金を払わずに済ませるため",
+              "B": "午後5時前に荷下ろしを終えるため",
+              "C": "IT業者が先に到着できるようにするため",
+              "D": "土曜日に社員が荷ほどきする時間を確保するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "追加トラックの費用を避けるという記述はありません。",
+            "B": "新ビルの荷下ろし締切である土曜午後5時より前に余裕を持って終えるためであり、正解です。",
+            "C": "IT業者が先に到着するかどうかや到着順序については、メール内で触れられていません。",
+            "D": "土曜日に社員が荷ほどきを行うという記載はどの文書にもありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "unload",
+              "meaningJa": "荷を下ろす"
+            },
+            {
+              "term": "building management",
+              "meaningJa": "ビル管理会社"
+            },
+            {
+              "term": "deadline",
+              "meaningJa": "締切・期限"
+            }
+          ]
+        },
+        {
+          "id": "m02-q190",
+          "number": 190,
+          "stem": "By when must the rented plastic crates be returned?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "August 21"
+            },
+            {
+              "id": "B",
+              "text": "August 23"
+            },
+            {
+              "id": "C",
+              "text": "August 26"
+            },
+            {
+              "id": "D",
+              "text": "August 29"
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s13-d2-n1",
+              "keyPoint": "Rented crates must be returned within 7 days of the move."
+            },
+            {
+              "ref": "m02-p7-s13-d2-r1",
+              "keyPoint": "引っ越し作業日はSaturday, August 22。"
+            }
+          ],
+          "explanationJa": "見積書の注記に「レンタルクレートは引っ越し日から7日以内に返却」とあり、引っ越し作業日は8月22日なので、7日後の8月29日（D）が正解です。",
+          "translationJa": {
+            "text": "レンタルしたプラスチック製クレートはいつまでに返却しなければなりませんか。",
+            "choices": {
+              "A": "8月21日",
+              "B": "8月23日",
+              "C": "8月26日",
+              "D": "8月29日"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "8月21日はクレートへの梱包締切日であり、返却期限ではありません。",
+            "B": "8月23日は移転週末の2日目であり、7日後ではありません。",
+            "C": "8月26日は引っ越し日から4日後であり、7日以内の期限とは一致しません。",
+            "D": "引っ越し作業日の8月22日から7日後は8月29日であり、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "heavy-duty",
+              "meaningJa": "高耐久の・頑丈な"
+            },
+            {
+              "term": "within 7 days of",
+              "meaningJa": "〜から7日以内に"
+            },
+            {
+              "term": "seal",
+              "meaningJa": "封をする・密閉する"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s14",
+      "part": 7,
+      "setting": "生活雑貨オンラインストアの配送・返品ポリシー、注文確認書、および購入者からの返品・交換依頼メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Bramble & Oak Home Goods"
+        },
+        {
+          "type": "person",
+          "value": "Nadia Benali（顧客）"
+        },
+        {
+          "type": "date",
+          "value": "October 4（注文日）/ October 11（配達日）/ October 15（メール送信日）"
+        },
+        {
+          "type": "amount",
+          "value": "通常配送$12（$150以上で無料）、速達$28、自己都合返品ラベル料$10、トレイ$68 + テーブルランナー2枚$70（1枚$35）+ マグセット$44 = $182"
+        },
+        {
+          "type": "rule",
+          "value": "配達後30日以内の未使用品は全額返金、不良・誤配送は返送料無料、名入れ商品は不良時以外返品不可"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s14-d1",
+          "type": "webpage",
+          "title": "Bramble & Oak Home Goods — Shipping & Return Policy",
+          "titleTranslationJa": "ブランブル＆オーク・ホームグッズ — 配送・返品ポリシー",
+          "segments": [
+            {
+              "id": "m02-p7-s14-d1-p1",
+              "text": "Standard shipping takes 5–7 business days and costs $12, or is free on orders over $150. Express shipping takes 2 business days and costs $28 regardless of order total.",
+              "translationJa": "通常配送は5〜7営業日かかり、送料は12ドルです（150ドルを超えるご注文は無料）。速達配送は2営業日かかり、注文合計額にかかわらず28ドルです。"
+            },
+            {
+              "id": "m02-p7-s14-d1-p2",
+              "text": "Unused items may be returned within 30 days of delivery for a full refund. Return shipping is free for damaged or incorrect items. For preference-based returns, a $10 return label fee will be deducted from the refund.",
+              "translationJa": "未使用の商品は配達から30日以内であれば返品でき、全額返金いたします。破損品や誤配送品の返送料は無料です。お客様都合の返品の場合は、返金額から10ドルの返送ラベル料が差し引かれます。"
+            },
+            {
+              "id": "m02-p7-s14-d1-p3",
+              "text": "Please note that custom-engraved or monogrammed items cannot be returned unless they arrive defective.",
+              "translationJa": "特注の刻印入り商品やモノグラム（イニシャル）入り商品は、到着時に欠陥がある場合を除き返品できませんのでご了承ください。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s14-d2",
+          "type": "receipt",
+          "title": "Bramble & Oak Home Goods — Order Confirmation #BO-9034",
+          "titleTranslationJa": "ブランブル＆オーク・ホームグッズ — 注文確認書 #BO-9034",
+          "header": {
+            "customer": "Nadia Benali",
+            "orderDate": "October 4",
+            "deliveryDate": "October 11"
+          },
+          "headerTranslationJa": "顧客名：ナディア・ベナリ／注文日：10月4日／配達日：10月11日",
+          "table": {
+            "columns": [
+              "Item",
+              "Code",
+              "Qty",
+              "Price"
+            ],
+            "columnsJa": [
+              "商品名",
+              "商品コード",
+              "数量",
+              "金額"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m02-p7-s14-d2-r1",
+              "cells": [
+                "Walnut Serving Tray (Monogrammed: N.B.)",
+                "WT-104",
+                "1",
+                "$68.00"
+              ],
+              "text": "Walnut Serving Tray (Monogrammed: N.B.) | WT-104 | 1 | $68.00",
+              "translationJa": "ウォルナット製サービングトレイ（モノグラム入り：N.B.）｜WT-104｜1｜68.00ドル"
+            },
+            {
+              "id": "m02-p7-s14-d2-r2",
+              "cells": [
+                "Linen Table Runner — Sage Green",
+                "LT-219",
+                "2",
+                "$70.00"
+              ],
+              "text": "Linen Table Runner — Sage Green | LT-219 | 2 | $70.00",
+              "translationJa": "リネン製テーブルランナー（セージグリーン）｜LT-219｜2｜70.00ドル"
+            },
+            {
+              "id": "m02-p7-s14-d2-r3",
+              "cells": [
+                "Ceramic Mug Set (4-pack)",
+                "CM-305",
+                "1",
+                "$44.00"
+              ],
+              "text": "Ceramic Mug Set (4-pack) | CM-305 | 1 | $44.00",
+              "translationJa": "陶器製マグカップセット（4個入り）｜CM-305｜1｜44.00ドル"
+            },
+            {
+              "id": "m02-p7-s14-d2-n1",
+              "text": "Subtotal: $182.00 | Shipping (Standard): $0.00 | Total Paid: $182.00",
+              "translationJa": "小計：182.00ドル｜送料（通常配送）：0.00ドル｜支払合計：182.00ドル"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s14-d3",
+          "type": "email",
+          "header": {
+            "to": "support@brambleandoak.com",
+            "from": "n.benali@mailpost.net",
+            "date": "October 15",
+            "subject": "Order #BO-9034"
+          },
+          "headerTranslationJa": "宛先：support@brambleandoak.com／差出人：n.benali@mailpost.net／日付：10月15日／件名：注文 #BO-9034",
+          "segments": [
+            {
+              "id": "m02-p7-s14-d3-g1",
+              "text": "Hello Customer Support,",
+              "translationJa": "カスタマーサポートご担当者様"
+            },
+            {
+              "id": "m02-p7-s14-d3-g2",
+              "text": "My order #BO-9034 arrived on October 11. The walnut tray looks wonderful, and I really like the ceramic mugs, except that one of the four mugs has a thin crack near the handle. Could you send a replacement set?",
+              "translationJa": "注文 #BO-9034 が10月11日に届きました。ウォルナットのトレイはとても素敵で、陶器製マグも気に入っていますが、4個のうち1個の取っ手付近に細いひびが入っていました。交換用のセットを送っていただけますでしょうか。"
+            },
+            {
+              "id": "m02-p7-s14-d3-g3",
+              "text": "Also, the sage green table runners are a bit darker than they appeared on your website. I plan to keep one for my dining room, but I would like to return the second one, which is still unopened. Please let me know how to proceed.",
+              "translationJa": "また、セージグリーンのテーブルランナーはウェブサイトで見たより少し暗い色合いでした。1枚はダイニング用に手元に残す予定ですが、まだ未開封のもう1枚を返品したいと思います。手続き方法を教えてください。"
+            },
+            {
+              "id": "m02-p7-s14-d3-g4",
+              "text": "Thank you, Nadia Benali",
+              "translationJa": "よろしくお願いいたします。ナディア・ベナリ"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q191",
+          "number": 191,
+          "stem": "Why did Ms. Benali not pay for shipping?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "She used a promotional code."
+            },
+            {
+              "id": "B",
+              "text": "She picked up the order at a store."
+            },
+            {
+              "id": "C",
+              "text": "Her order subtotal exceeded $150."
+            },
+            {
+              "id": "D",
+              "text": "She is a member of a loyalty program."
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s14-d1-p1",
+              "keyPoint": "通常配送は150ドルを超える注文で無料。"
+            },
+            {
+              "ref": "m02-p7-s14-d2-n1",
+              "keyPoint": "小計は$182.00、通常配送で送料$0.00。"
+            }
+          ],
+          "explanationJa": "ポリシーに「150ドルを超える注文は通常配送が無料」とあり、注文確認書の小計が182ドルで通常配送が選ばれているため、Cが正解です。",
+          "translationJa": {
+            "text": "ベナリさんが送料を支払わなかったのはなぜですか。",
+            "choices": {
+              "A": "プロモーションコードを使ったから。",
+              "B": "店舗で注文品を受け取ったから。",
+              "C": "注文の小計が150ドルを超えていたから。",
+              "D": "ポイント会員プログラムの会員だから。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "プロモーションコードの使用についてはどの文書にも記載がありません。",
+            "B": "10月11日に配達された（arrived）とあり、店舗受け取りではありません。",
+            "C": "小計182ドルが送料無料基準の150ドルを超えており、通常配送のため無料になりました。",
+            "D": "ロイヤルティプログラム（会員制度）に関する記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "subtotal",
+              "meaningJa": "小計"
+            },
+            {
+              "term": "regardless of",
+              "meaningJa": "〜にかかわらず"
+            },
+            {
+              "term": "exceed",
+              "meaningJa": "〜を超える"
+            }
+          ]
+        },
+        {
+          "id": "m02-q192",
+          "number": 192,
+          "stem": "What is the price of a single Linen Table Runner?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$34.00"
+            },
+            {
+              "id": "B",
+              "text": "$35.00"
+            },
+            {
+              "id": "C",
+              "text": "$44.00"
+            },
+            {
+              "id": "D",
+              "text": "$70.00"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s14-d2-r2",
+              "keyPoint": "Linen Table Runner — Sage Green | Qty: 2 | Price: $70.00"
+            }
+          ],
+          "explanationJa": "注文確認書ではリネン製テーブルランナーが数量2で70.00ドルとなっているため、1枚あたり35.00ドルのBが正解です。",
+          "translationJa": {
+            "text": "リネン製テーブルランナー1枚の価格はいくらですか。",
+            "choices": {
+              "A": "34.00ドル",
+              "B": "35.00ドル",
+              "C": "44.00ドル",
+              "D": "70.00ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "34.00ドルはトレイ68ドルの半額であり、テーブルランナーの単価ではありません。",
+            "B": "2枚で70.00ドルなので、1枚あたり35.00ドルとなり正解です。",
+            "C": "44.00ドルは陶器製マグカップセットの価格です。",
+            "D": "70.00ドルは2枚分の合計金額であり、1枚の価格ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "qty (quantity)",
+              "meaningJa": "数量"
+            },
+            {
+              "term": "linen",
+              "meaningJa": "リネン・麻布"
+            },
+            {
+              "term": "single",
+              "meaningJa": "1つの・単品の"
+            }
+          ]
+        },
+        {
+          "id": "m02-q193",
+          "number": 193,
+          "stem": "Which item from Ms. Benali's order would NOT be eligible for a preference-based return?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Item WT-104"
+            },
+            {
+              "id": "B",
+              "text": "Item LT-219"
+            },
+            {
+              "id": "C",
+              "text": "Item CM-305"
+            },
+            {
+              "id": "D",
+              "text": "All items in the order"
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s14-d1-p3",
+              "keyPoint": "モノグラム入り商品は欠陥がある場合を除き返品不可。"
+            },
+            {
+              "ref": "m02-p7-s14-d2-r1",
+              "keyPoint": "WT-104はWalnut Serving Tray (Monogrammed: N.B.)。"
+            }
+          ],
+          "explanationJa": "ポリシーに「モノグラム入り商品は欠陥がある場合を除き返品不可」とあり、注文確認書でモノグラムが入っているのはWT-104のトレイなので、Aが正解です。",
+          "translationJa": {
+            "text": "ベナリさんの注文品のうち、購入者都合の返品対象外となる商品はどれですか。",
+            "choices": {
+              "A": "商品 WT-104",
+              "B": "商品 LT-219",
+              "C": "商品 CM-305",
+              "D": "注文内のすべての商品"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "WT-104はモノグラム（N.B.）入りのトレイであり、欠陥以外の返品は不可のため正解です。",
+            "B": "LT-219は通常のテーブルランナーで、未使用なら30日以内に返品可能です。",
+            "C": "CM-305は通常のマグセットで、名入れ商品ではありません。",
+            "D": "名入れのないLT-219やCM-305は返品対象なので、全品不可ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "monogrammed",
+              "meaningJa": "イニシャル（モノグラム）入りの"
+            },
+            {
+              "term": "defective",
+              "meaningJa": "欠陥のある・不良の"
+            },
+            {
+              "term": "eligible",
+              "meaningJa": "資格がある・対象となる"
+            }
+          ]
+        },
+        {
+          "id": "m02-q194",
+          "number": 194,
+          "stem": "What is true about returning the unopened table runner?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It cannot be returned because the 30-day window has passed."
+            },
+            {
+              "id": "B",
+              "text": "It qualifies for free return shipping."
+            },
+            {
+              "id": "C",
+              "text": "Both table runners must be returned together."
+            },
+            {
+              "id": "D",
+              "text": "A $10 return label fee will be deducted from the refund."
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s14-d1-p2",
+              "keyPoint": "お客様都合の返品では10ドルの返送ラベル料が返金額から差し引かれる。"
+            },
+            {
+              "ref": "m02-p7-s14-d3-g3",
+              "keyPoint": "色合いが思ったより暗いため未開封の1枚を返品希望（自己都合）。"
+            }
+          ],
+          "explanationJa": "テーブルランナーの返品理由は「色がウェブサイトより暗かった」という顧客都合（preference-based）であるため、ポリシー通り10ドルの返送ラベル料が差し引かれるDが正解です。",
+          "translationJa": {
+            "text": "未開封のテーブルランナーの返品について正しいのはどれですか。",
+            "choices": {
+              "A": "30日の期限を過ぎているため返品できない。",
+              "B": "返送料無料の対象になる。",
+              "C": "2枚のテーブルランナーを一緒に返品しなければならない。",
+              "D": "返金額から10ドルの返送ラベル料が差し引かれる。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "配達日は10月11日、連絡日は10月15日なので、30日以内で期限内です。",
+            "B": "返送料無料になるのは破損品や誤配送品の場合のみで、色味の違いは対象外です。",
+            "C": "2枚セット商品ではなく数量2での購入であり、2枚同時返品の条件はありません。",
+            "D": "顧客都合の返品（preference-based return）に該当し、10ドルが差し引かれるため正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "preference-based",
+              "meaningJa": "好み・顧客都合による"
+            },
+            {
+              "term": "deduct",
+              "meaningJa": "差し引く・控除する"
+            },
+            {
+              "term": "unopened",
+              "meaningJa": "未開封の"
+            }
+          ]
+        },
+        {
+          "id": "m02-q195",
+          "number": 195,
+          "stem": "What does Ms. Benali request for item CM-305?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A partial refund"
+            },
+            {
+              "id": "B",
+              "text": "A store credit"
+            },
+            {
+              "id": "C",
+              "text": "A replacement set"
+            },
+            {
+              "id": "D",
+              "text": "A single matching mug"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s14-d2-r3",
+              "keyPoint": "CM-305はCeramic Mug Set (4-pack)。"
+            },
+            {
+              "ref": "m02-p7-s14-d3-g2",
+              "keyPoint": "Could you send a replacement set?"
+            }
+          ],
+          "explanationJa": "注文確認書でCM-305は陶器製マグカップセットであり、メールで「交換用のセットを送っていただけますでしょうか」と依頼しているため、Cが正解です。",
+          "translationJa": {
+            "text": "ベナリさんは商品 CM-305 について何を依頼していますか。",
+            "choices": {
+              "A": "一部返金",
+              "B": "ストアクレジット（店舗ポイント）",
+              "C": "交換用のセット",
+              "D": "同じ柄のマグカップ1個"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "マグカップについては返金ではなく交換を希望しています。",
+            "B": "ストアクレジット（店舗ポイント）の発行はメール内で依頼していません。",
+            "C": "Could you send a replacement set? と明記されているため正解です。",
+            "D": "ひびが入っていたのは1個ですが、依頼しているのは1個ではなくセット全体の交換です。"
+          },
+          "vocabulary": [
+            {
+              "term": "crack",
+              "meaningJa": "ひび・亀裂"
+            },
+            {
+              "term": "replacement",
+              "meaningJa": "交換品・代替品"
+            },
+            {
+              "term": "proceed",
+              "meaningJa": "手続きを進める"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s15",
+      "part": 7,
+      "setting": "地域交通局の朝急行バス新設ニュース記事、平日朝の時刻表、および通勤客からのフィードバックメール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Silverline Transit Authority"
+        },
+        {
+          "type": "person",
+          "value": "Gavin Cho（通勤客・定期券保有者）"
+        },
+        {
+          "type": "date",
+          "value": "November 2（記事公開）/ November 16（運行開始）/ November 19（メール送信日）"
+        },
+        {
+          "type": "amount",
+          "value": "42X片道$4.50（各停42番は$3.00）、定期券（monthly pass）保有者は追加料金なし、所要時間15分短縮"
+        },
+        {
+          "type": "rule",
+          "value": "42XはWestvale Station（Bay 3）発、途中停車はRiverbend Park & Rideのみ、Downtown Financial District着"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s15-d1",
+          "type": "article",
+          "title": "Silverline Transit Authority Expands Morning Express Service",
+          "titleTranslationJa": "シルバーライン交通局、朝の急行バス運行を拡充",
+          "header": {
+            "date": "November 2"
+          },
+          "headerTranslationJa": "公開日：11月2日",
+          "segments": [
+            {
+              "id": "m02-p7-s15-d1-p1",
+              "text": "Beginning November 16, Silverline Transit Authority will launch a new morning express bus, Route 42X, connecting Westvale Station to the Downtown Financial District. The new route cuts travel time by 15 minutes compared to the existing local Route 42.",
+              "translationJa": "11月16日より、シルバーライン交通局はウェストベール駅とダウンタウン金融街を結ぶ新しい朝急行バス「42X系統」の運行を開始します。この新路線は、既存の普通バス42系統と比べて所要時間を15分短縮します。"
+            },
+            {
+              "id": "m02-p7-s15-d1-p2",
+              "text": "To keep trips fast, Route 42X makes only one intermediate stop, at Riverbend Park & Ride. Monthly pass holders may board Route 42X at no extra charge, while single-ride tickets cost $4.50 (compared to $3.00 on local routes).",
+              "translationJa": "速達性を維持するため、42X系統の途中停車はリバーベンド・パーク＆ライドの1か所のみです。月間定期券の保有者は追加料金なしで42X系統に乗車でき、1回乗車券は4.50ドルです（普通路線は3.00ドル）。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s15-d2",
+          "type": "schedule",
+          "title": "Route 42X — Weekday Morning Schedule (Effective November 16)",
+          "titleTranslationJa": "42X系統 — 平日朝の時刻表（11月16日発効）",
+          "table": {
+            "columns": [
+              "Trip",
+              "Departs Westvale",
+              "Riverbend Park & Ride",
+              "Arrives Downtown"
+            ],
+            "columnsJa": [
+              "便名",
+              "ウェストベール発",
+              "リバーベンド・パーク＆ライド",
+              "ダウンタウン着"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m02-p7-s15-d2-r1",
+              "cells": [
+                "42X-A",
+                "6:45 A.M.",
+                "7:02 A.M.",
+                "7:25 A.M."
+              ],
+              "text": "42X-A | 6:45 A.M. | 7:02 A.M. | 7:25 A.M.",
+              "translationJa": "42X-A｜午前6時45分｜午前7時02分｜午前7時25分"
+            },
+            {
+              "id": "m02-p7-s15-d2-r2",
+              "cells": [
+                "42X-B",
+                "7:15 A.M.",
+                "7:32 A.M.",
+                "7:55 A.M."
+              ],
+              "text": "42X-B | 7:15 A.M. | 7:32 A.M. | 7:55 A.M.",
+              "translationJa": "42X-B｜午前7時15分｜午前7時32分｜午前7時55分"
+            },
+            {
+              "id": "m02-p7-s15-d2-r3",
+              "cells": [
+                "42X-C",
+                "7:45 A.M.",
+                "8:02 A.M.",
+                "8:25 A.M."
+              ],
+              "text": "42X-C | 7:45 A.M. | 8:02 A.M. | 8:25 A.M.",
+              "translationJa": "42X-C｜午前7時45分｜午前8時02分｜午前8時25分"
+            },
+            {
+              "id": "m02-p7-s15-d2-r4",
+              "cells": [
+                "42X-D",
+                "8:15 A.M.",
+                "8:32 A.M.",
+                "8:55 A.M."
+              ],
+              "text": "42X-D | 8:15 A.M. | 8:32 A.M. | 8:55 A.M.",
+              "translationJa": "42X-D｜午前8時15分｜午前8時32分｜午前8時55分"
+            },
+            {
+              "id": "m02-p7-s15-d2-n1",
+              "text": "Buses depart from Bay 3 at Westvale Station. Real-time arrival alerts are available on the Silverline Go mobile app.",
+              "translationJa": "バスはウェストベール駅の3番乗り場から出発します。リアルタイムの到着通知はモバイルアプリ「Silverline Go」で利用できます。"
+            }
+          ]
+        },
+        {
+          "id": "m02-p7-s15-d3",
+          "type": "email",
+          "header": {
+            "to": "feedback@silverlinetransit.org",
+            "from": "gavin.cho@citymail.org",
+            "date": "November 19",
+            "subject": "Route 42X feedback"
+          },
+          "headerTranslationJa": "宛先：feedback@silverlinetransit.org／差出人：gavin.cho@citymail.org／日付：11月19日／件名：42X系統に関するご意見",
+          "segments": [
+            {
+              "id": "m02-p7-s15-d3-g1",
+              "text": "To Silverline Transit Authority,",
+              "translationJa": "シルバーライン交通局様"
+            },
+            {
+              "id": "m02-p7-s15-d3-g2",
+              "text": "I want to thank you for introducing Route 42X. I boarded at Riverbend Park & Ride three times this week to get to my 8:30 A.M. shift downtown, and the express bus got me there comfortably on time without costing anything beyond my monthly pass.",
+              "translationJa": "42X系統の導入に感謝いたします。今週3回、ダウンタウンの午前8時30分からのシフトに間に合うようリバーベンド・パーク＆ライドから乗車しましたが、月間定期券以外の追加費用なしで余裕を持って定刻通りに到着できました。"
+            },
+            {
+              "id": "m02-p7-s15-d3-g3",
+              "text": "I did notice one problem, though. On Wednesday morning, the 7:45 A.M. departure from Westvale was already full by the time it reached Riverbend Park & Ride, so several commuters had to wait for the next express bus. I recommend assigning a larger articulated bus to that trip.",
+              "translationJa": "ただ、1つ問題に気づきました。水曜日の朝、ウェストベール午前7時45分発の便がリバーベンド・パーク＆ライドに着いた時点ですでに満員で、数人の通勤客が次の急行バスを待たざるを得ませんでした。その便にはより大型の連節バスを割り当てることをお勧めします。"
+            },
+            {
+              "id": "m02-p7-s15-d3-g4",
+              "text": "Sincerely, Gavin Cho",
+              "translationJa": "敬具 ギャビン・チョー"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q196",
+          "number": 196,
+          "stem": "How much faster is Route 42X than Route 42?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "10 minutes"
+            },
+            {
+              "id": "B",
+              "text": "15 minutes"
+            },
+            {
+              "id": "C",
+              "text": "25 minutes"
+            },
+            {
+              "id": "D",
+              "text": "40 minutes"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s15-d1-p1",
+              "keyPoint": "The new route cuts travel time by 15 minutes compared to the existing local Route 42."
+            }
+          ],
+          "explanationJa": "記事に「既存の普通バス42系統と比べて所要時間を15分短縮する」と明記されているため、Bが正解です。",
+          "translationJa": {
+            "text": "42X系統は42系統よりどれくらい速いですか。",
+            "choices": {
+              "A": "10分",
+              "B": "15分",
+              "C": "25分",
+              "D": "40分"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "10分という数値は記事にも時刻表にも登場しません。",
+            "B": "cuts travel time by 15 minutes と明記されているため正解です。",
+            "C": "25分は各便の到着時刻の分表示（7:25など）に過ぎず、短縮時間ではありません。",
+            "D": "40分は42X系統の全区間の所要時間（6:45発→7:25着）であり、短縮分ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "launch",
+              "meaningJa": "開始する・立ち上げる"
+            },
+            {
+              "term": "intermediate stop",
+              "meaningJa": "途中停車駅・途中停留所"
+            },
+            {
+              "term": "travel time",
+              "meaningJa": "所要時間"
+            }
+          ]
+        },
+        {
+          "id": "m02-q197",
+          "number": 197,
+          "stem": "How much extra does Mr. Cho pay for each ride on Route 42X?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Nothing"
+            },
+            {
+              "id": "B",
+              "text": "$1.50"
+            },
+            {
+              "id": "C",
+              "text": "$3.00"
+            },
+            {
+              "id": "D",
+              "text": "$4.50"
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s15-d1-p2",
+              "keyPoint": "Monthly pass holders may board Route 42X at no extra charge."
+            },
+            {
+              "ref": "m02-p7-s15-d3-g2",
+              "keyPoint": "without costing anything beyond my monthly pass."
+            }
+          ],
+          "explanationJa": "記事に定期券保有者は追加料金なしとあり、チョー氏自身も月間定期券以外の追加費用がかからなかったと述べているため、Aが正解です。",
+          "translationJa": {
+            "text": "チョー氏は42X系統の乗車1回につきいくら追加で支払っていますか。",
+            "choices": {
+              "A": "無料（0円）",
+              "B": "1.50ドル",
+              "C": "3.00ドル",
+              "D": "4.50ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "月間定期券の保有者は追加料金なしで乗車できるため、Nothingが正解です。",
+            "B": "1.50ドルは1回乗車券の急行と普通の差額（4.50ドル−3.00ドル）で、定期券保有者には不要です。",
+            "C": "3.00ドルは普通路線（42系統）の1回乗車券の運賃であり、急行の追加料金ではありません。",
+            "D": "4.50ドルは42X系統の1回乗車券の運賃で、定期券保有者は支払いません。"
+          },
+          "vocabulary": [
+            {
+              "term": "monthly pass",
+              "meaningJa": "月間定期券"
+            },
+            {
+              "term": "at no extra charge",
+              "meaningJa": "追加料金なしで"
+            },
+            {
+              "term": "single-ride ticket",
+              "meaningJa": "1回乗車券・片道切符"
+            }
+          ]
+        },
+        {
+          "id": "m02-q198",
+          "number": 198,
+          "stem": "Which trip is the latest one Mr. Cho can take to arrive on time for his shift?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "42X-A"
+            },
+            {
+              "id": "B",
+              "text": "42X-B"
+            },
+            {
+              "id": "C",
+              "text": "42X-D"
+            },
+            {
+              "id": "D",
+              "text": "42X-C"
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s15-d3-g2",
+              "keyPoint": "ダウンタウンの午前8時30分からのシフトに間に合うように乗車。"
+            },
+            {
+              "ref": "m02-p7-s15-d2-r3",
+              "keyPoint": "42X-Cはダウンタウンに午前8時25分着。"
+            }
+          ],
+          "explanationJa": "チョー氏のシフトは午前8時30分開始です。時刻表で8時30分より前にダウンタウンへ到着する最も遅い便は午前8時25分着の42X-Cであるため、Dが正解です。",
+          "translationJa": {
+            "text": "チョー氏がシフトに間に合うように乗車できる最も遅い便はどれですか。",
+            "choices": {
+              "A": "42X-A",
+              "B": "42X-B",
+              "C": "42X-D",
+              "D": "42X-C"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "42X-Aは午前7時25分着で間に合いますが、最も遅い便ではありません。",
+            "B": "42X-Bは午前7時55分着で間に合いますが、その後にまだ間に合う便があります。",
+            "C": "42X-Dは午前8時55分着となり、午前8時30分のシフト開始に遅刻してしまいます。",
+            "D": "42X-Cは午前8時25分着で、8時30分のシフトに間に合う最も遅い便であり正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "shift",
+              "meaningJa": "勤務シフト・勤務時間"
+            },
+            {
+              "term": "on time",
+              "meaningJa": "定刻通りに・時間通りに"
+            },
+            {
+              "term": "latest",
+              "meaningJa": "最も遅い"
+            }
+          ]
+        },
+        {
+          "id": "m02-q199",
+          "number": 199,
+          "stem": "What time does the bus that was full on Wednesday stop at Riverbend Park & Ride?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "At 7:02 A.M."
+            },
+            {
+              "id": "B",
+              "text": "At 7:32 A.M."
+            },
+            {
+              "id": "C",
+              "text": "At 8:02 A.M."
+            },
+            {
+              "id": "D",
+              "text": "At 8:32 A.M."
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s15-d3-g3",
+              "keyPoint": "水曜日の朝に満員だったのはウェストベール午前7時45分発の便。"
+            },
+            {
+              "ref": "m02-p7-s15-d2-r3",
+              "keyPoint": "ウェストベール7:45発の42X-Cはリバーベンド・パーク＆ライドに8:02 A.M.着。"
+            }
+          ],
+          "explanationJa": "メールで水曜朝に満員だったのはウェストベール7時45分発の便（42X-C）であり、時刻表によるとリバーベンド・パーク＆ライドの停車時刻は午前8時02分なので、Cが正解です。",
+          "translationJa": {
+            "text": "水曜日に満員だったバスは、リバーベンド・パーク＆ライドに何時に停車しますか。",
+            "choices": {
+              "A": "午前7時02分",
+              "B": "午前7時32分",
+              "C": "午前8時02分",
+              "D": "午前8時32分"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "午前7時02分は42X-A（ウェストベール6時45分発）の停車時刻です。",
+            "B": "午前7時32分は42X-B（ウェストベール7時15分発）の停車時刻です。",
+            "C": "ウェストベール7時45分発の42X-Cはリバーベンドに午前8時02分停車のため正解です。",
+            "D": "午前8時32分は42X-D（ウェストベール8時15分発）の停車時刻です。"
+          },
+          "vocabulary": [
+            {
+              "term": "departure",
+              "meaningJa": "出発便・出発"
+            },
+            {
+              "term": "commuter",
+              "meaningJa": "通勤客・通学客"
+            },
+            {
+              "term": "bay",
+              "meaningJa": "（バスの）乗り場・発着所"
+            }
+          ]
+        },
+        {
+          "id": "m02-q200",
+          "number": 200,
+          "stem": "What does Mr. Cho recommend?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Adding another intermediate stop"
+            },
+            {
+              "id": "B",
+              "text": "Using a higher-capacity bus on a busy trip"
+            },
+            {
+              "id": "C",
+              "text": "Lowering the single-ride ticket price"
+            },
+            {
+              "id": "D",
+              "text": "Updating the mobile app's arrival alerts"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s15-d3-g3",
+              "keyPoint": "I recommend assigning a larger articulated bus to that trip."
+            }
+          ],
+          "explanationJa": "チョー氏は満員になった便に対し「より大型の連節バスを割り当てることをお勧めする」と述べているため、B（higher-capacity bus＝定員の多いバス）が正解です。",
+          "translationJa": {
+            "text": "チョー氏は何を提案していますか。",
+            "choices": {
+              "A": "途中停留所をもう1か所追加すること",
+              "B": "混雑する便により定員の多いバスを使うこと",
+              "C": "1回乗車券の運賃を引き下げること",
+              "D": "モバイルアプリの到着通知を更新すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "途中停留所の追加についてはメール内で提案されていません。",
+            "B": "larger articulated bus（大型連節バス）の割り当て提案の言い換えであり、正解です。",
+            "C": "1回乗車券の運賃の引き下げについては、メール内で一切言及されていません。",
+            "D": "モバイルアプリの到着通知は時刻表の注記にある情報で、チョー氏の提案ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "articulated bus",
+              "meaningJa": "連節バス（車体が連結された大型バス）"
+            },
+            {
+              "term": "higher-capacity",
+              "meaningJa": "より定員の多い・大容量の"
+            },
+            {
+              "term": "assign",
+              "meaningJa": "割り当てる・配属する"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

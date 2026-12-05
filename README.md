@@ -1,6 +1,6 @@
 # TOEIC L&R 模擬試験制作
 
-Claude Code、Codex、Antigravity、Museがそれぞれ担当した回を設計から公開まで完結させるための [執筆・検品ガイド](AGENTS.md)（画像生成のみCodex）と、Cloudflare Pages向け静的サイトです。リスニング模試2回分（第1回はPart 1〜4の100問、第2回はPart 2〜4の94問）と、Part 5のミニ模試3問を収録しています。
+Claude Code、Codex、Antigravity、Museがそれぞれ担当した回を設計から公開まで完結させるための [執筆・検品ガイド](AGENTS.md) と、Cloudflare Pages向け静的サイトです。リスニング模試2回分（第1回・第2回ともPart 1〜4の各100問）、リーディング模試2回分（第1回・第2回ともPart 5〜7の各100問）、セクション別演習（Part 5–6 200問・Part 7 200問）、分野学習（696問）、およびPart 5のミニ模試3問を収録しています。
 
 ## リスニング模試
 
@@ -8,7 +8,7 @@ Claude Code、Codex、Antigravity、Museがそれぞれ担当した回を設計�
 
 試験IDは `listening-01`、版は1です。配信データは [exam.json](dist/listening/r1/exam.json)、編集原稿と音声生成手順は [listening-src](listening-src/README.md) にあります。音声は米語・英語の4話者を使っています。リスニングの利用には配信先への接続が必要です。
 
-第2回は試験ID `listening-02`、版は1で、`/listening/?exam=l02` で開きます。写真を使うPart 1を含まず、第7問から第100問までの94問です。配信データは [exam.json](dist/listening/l02/r1/exam.json)、原稿は [listening-src/l02](listening-src/l02/) にあります。ページ上部のボタンで回を切り替えられます。
+第2回は試験ID `listening-02`、版は1で、`/listening/?exam=l02` で開きます。Part 1〜4の全100問を収録しています。配信データは [exam.json](dist/listening/l02/r1/exam.json)、原稿は [listening-src/l02](listening-src/l02/) にあります。ページ上部のボタンで回を切り替えられます。
 
 ## Wranglerで開発・公開
 

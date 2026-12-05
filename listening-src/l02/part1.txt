@@ -1,0 +1,36 @@
+@1|図書館|写真描写・動作|easy|男性が本棚の上の段に本を置いている。|A man in a casual gray sweater stands beside a wooden library bookshelf and reaches up with both hands to place a single hardcover book onto an upper shelf above his shoulder height. Rows of books sit neatly on the shelves. Clear side-angle view in a bright quiet library. No ladder, no cart, no seated readers, no laptop.
++ A man is placing a book on a high shelf.|男性が高い棚に本を置いている。|男性が肩より高い段に両手で本を差し込んでいます。
+- A man is climbing a wooden ladder.|男性が木製のはしごを登っている。|男性は床に立っており、はしごは写っていません。
+- A man is reading a book at a desk.|男性が机で本を読んでいる。|男性は本棚の横に立っていて、机に座っていません。
+- A man is pushing a book cart.|男性が本の台車を押している。|本棚に向かって本を置いており、台車は写っていません。
+% place=置く|high shelf=高い棚|ladder=はしご|cart=台車
+@2|カフェ|写真描写・動作|easy|女性がカウンターの上のカップにコーヒーを注いでいる。|A woman barista wearing a dark green apron stands behind a clean wooden cafe counter, pouring dark coffee from a glass carafe into a white ceramic mug sitting on the counter. A clear stream of coffee enters the mug. Neutral daylight, side view showing her hands, carafe, and mug clearly. No customers, no broom, no wiping cloth, no pastries being eaten.
++ A woman is pouring a beverage into a cup.|女性がカップに飲み物を注いでいる。|ガラスのポットからカウンター上のマグカップへコーヒーが注がれています。
+- A woman is wiping down a counter.|女性がカウンターを拭いている。|手にあるのはポットで、布巾でカウンターを拭く動作はありません。
+- A woman is handing a cup to a customer.|女性が客にカップを手渡している。|カップはカウンター上に置かれており、客も写っていません。
+- A woman is sweeping the floor.|女性が床を掃いている。|カウンターの後ろで飲み物を注いでおり、ほうきは持っていません。
+% pour=注ぐ|beverage=飲み物|wipe down=拭き取る|sweep=掃く
+@3|遊歩道|写真描写・配置|easy|舗装された歩道に沿ってベンチが並んでいる。|An empty riverside park walkway in clear morning daylight. Three wooden park benches with dark metal armrests are lined up in a neat row along one side of a wide paved walkway, facing a calm river. Trees and grass border the path. Completely empty of people, no bicycles, no umbrellas, no construction cones.
++ Several benches are lined up along a walkway.|歩道に沿って何脚かのベンチが並んでいる。|舗装された道の片側に木製のベンチが等間隔に並んでいます。
+- Some people are sitting on park benches.|何人かの人が公園のベンチに座っている。|ベンチはすべて空いており、人は写っていません。
+- Bicycles are chained to the benches.|自転車がベンチに鎖でつながれている。|ベンチの周りに自転車は見当たりません。
+- Construction cones are blocking a path.|工事用のコーンが道をふさいでいる。|歩道は開けており、工事用コーンはありません。
+% line up=並ぶ|walkway=歩道・遊歩道|chain=鎖でつなぐ|block=ふさぐ
+@4|オフィス|写真描写・人物間の動作|medium|2人の同僚がテーブルに広げた地図を見ている。|Two office colleagues, a man and a woman in smart casual attire, stand side by side leaning slightly over a rectangular wooden conference table looking down at a large unfolded paper map spread flat across the table. One of them points at a spot on the map with one finger. Bright modern office, clear view of their faces, hands, and the map. No laptops, no projector screen, no coffee cups, no shaking hands.
++ Two people are examining a map on a table.|2人の人がテーブルの上の地図を調べている。|男女2人がテーブルに広げた紙の地図をのぞき込んでいます。
+- Two people are shaking hands across a table.|2人の人がテーブル越しに握手している。|2人は横に並んで地図を見ており、握手はしていません。
+- Two people are typing on laptop computers.|2人の人がノートパソコンを打っている。|テーブルの上にあるのは地図で、パソコンは写っていません。
+- Two people are folding a piece of paper.|2人の人が紙を折りたたんでいる。|地図はテーブルの上に平らに広げられた状態です。
+% examine=調べる・詳しく見る|shake hands=握手する|fold=折りたたむ
+@5|歩道|写真描写・動作|medium|作業員がほうきで歩道の落ち葉を掃いている。|A maintenance worker wearing a high-visibility yellow vest and work gloves stands on a brick-paved sidewalk sweeping dry autumn leaves into a neat small pile using a long-handled push broom. Both hands hold the broom handle. Clear full-body view in natural daylight. No ladder, no lawn mower, no painting brush, no trash truck.
++ A worker is sweeping leaves off a sidewalk.|作業員が歩道の落ち葉を掃いている。|長い柄のほうきを両手で持ち、歩道の落ち葉を集めています。
+- A worker is painting a brick wall.|作業員がれんがの壁を塗っている。|手にしているのはほうきで、塗装作業はしていません。
+- A worker is trimming branches from a tree.|作業員が木の枝を刈り込んでいる。|歩道の上で落ち葉を掃いており、枝を切る道具はありません。
+- A worker is loading bags into a truck.|作業員が袋をトラックに積み込んでいる。|落ち葉を掃いている途中で、トラックは写っていません。
+% sweep=掃く|sidewalk=歩道|trim=刈り込む|load=積み込む
+@6|桟橋|写真描写・状態|medium|木製の桟橋に沿って小さなボートが係留されている。|A calm harbor morning scene. Four small white and blue wooden rowboats are tied with ropes in a neat line along a weathered wooden dock extending into still water. All boats float upright in the water with no people aboard. Clear daylight, gentle reflections on the water. No large cargo ship, no people fishing, no boats pulled onto dry land, no bridge overhead.
++ Some small boats are tied along a wooden dock.|小さなボートが何艘か木製の桟橋につながれている。|静かな水面に浮かぶ小型ボートが木製の桟橋に沿って係留されています。
+- People are fishing from a wooden pier.|人々が木製の桟橋から釣りをしている。|桟橋にもボートにも人の姿は見られません。
+- Several boats have been pulled onto the grass.|何艘かのボートが芝生の上に引き上げられている。|ボートはすべて水面に浮かんでおり、陸には上がっていません。
+- A large cargo ship is passing under a bridge.|大型の貨物船が橋の下を通過している。|写っているのは小型ボートのみで、貨物船も橋もありません。
+% tie=結ぶ・係留する|dock=桟橋・波止場|pull onto=～の上に引き上げる|cargo ship=貨物船

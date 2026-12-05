@@ -1,0 +1,635 @@
+{
+  "part": 6,
+  "sets": [
+    {
+      "setId": "m02-p6-s1",
+      "part": 6,
+      "setting": "顧客向けメール。陶器オンラインショップのカスタマーサポート担当者が、注文商品の発送遅延とお詫び・送料返金について顧客に連絡する。",
+      "factSheet": [
+        {"type": "company", "value": "Briarwood Ceramics"},
+        {"type": "person", "value": "Hannah Sato (Customer Support Lead) / Daniel Ortiz (customer)"},
+        {"type": "date", "value": "October 14（送信日）/ October 18（新しい発送予定日）"},
+        {"type": "number", "value": "Order #BC-4821 / 3 to 5 business days"}
+      ],
+      "passages": [
+        {
+          "id": "m02-p6-s1-d1",
+          "type": "email",
+          "header": {"to": "Daniel Ortiz", "from": "Hannah Sato, Customer Support Lead", "date": "October 14", "subject": "Update on Order #BC-4821"},
+          "headerTranslationJa": "宛先：ダニエル・オルティス／差出人：ハンナ・サトウ（カスタマーサポート責任者）／日付：10月14日／件名：注文番号 #BC-4821 に関するお知らせ",
+          "segments": [
+            {"id": "m02-p6-s1-d1-g1", "text": "Dear Mr. Ortiz,", "translationJa": "オルティス様"},
+            {"id": "m02-p6-s1-d1-g2", "text": "Thank you for your recent order of a six-piece stoneware dinner set from Briarwood Ceramics. We are writing to (131) _____ you that there has been a short delay in preparing your shipment due to unscheduled kiln maintenance at our workshop.", "translationJa": "このたびはブライアーウッド・セラミックスにてストーンウェアの食器6点セットをご注文いただき、誠にありがとうございます。工房での予定外の窯のメンテナンスにより、発送準備にわずかな遅れが生じていることをお知らせいたします。"},
+            {"id": "m02-p6-s1-d1-g3", "text": "Our artisans have now completed the firing process, and your order (132) _____ on Friday, October 18. Once the package leaves our facility, we will send you a tracking number by email. (133) _____", "translationJa": "職人はすでに焼成工程を完了しており、ご注文の品は10月18日（金）に発送される予定です。荷物が当施設を出荷され次第、追跡番号をメールでお送りします。また、ご迷惑をおかけしたお詫びとして、送料を全額返金いたしました。"},
+            {"id": "m02-p6-s1-d1-g4", "text": "The refunded amount should appear on your credit card statement within three to five business days. We sincerely apologize for any (134) _____ this delay may have caused. Please reply to this message if you would prefer to change your delivery address.", "translationJa": "返金額は3〜5営業日以内にクレジットカードの明細に反映される見込みです。このたびの遅延によりご不便をおかけしましたことを心よりお詫び申し上げます。配送先住所の変更をご希望の場合は、このメールにご返信ください。"},
+            {"id": "m02-p6-s1-d1-g5", "text": "Sincerely,\nHannah Sato", "translationJa": "敬具\nハンナ・サトウ"}
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q131",
+          "number": 131,
+          "stem": "Choose the best answer to complete blank (131).",
+          "blankRef": "m02-p6-s1-d1-g2",
+          "choices": [
+            {"id": "A", "text": "inform"},
+            {"id": "B", "text": "explain"},
+            {"id": "C", "text": "mention"},
+            {"id": "D", "text": "announce"}
+          ],
+          "answerId": "A",
+          "skill": "語彙・語法",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s1-d1-g2", "keyPoint": "We are writing to ___ you that there has been a short delay... 「人＋that節」をとる動詞 inform が必要。"}],
+          "explanationJa": "空所の後ろに you（人）と that 節が続いています。inform + 人 + that節で「人に〜と知らせる」という語法をとれるのは inform だけです。",
+          "translationJa": {"text": "空所131を含む文：工房での予定外の窯のメンテナンスにより、発送準備にわずかな遅れが生じていることをお知らせいたします。"},
+          "choiceExplanationsJa": {
+            "A": "inform は inform + 人 + that節の形で「人に〜と知らせる」を表せます。発送遅延を顧客に伝えるメールの定番表現です。",
+            "B": "explain は「説明する」という意味ですが、explain + 人 + that節の形はとれません。人を置く場合は explain to you that... のように to が必要です。",
+            "C": "mention は「言及する」という意味ですが、mention + 人 + that節の形はとれません。mention to you that... のように to が必要です。",
+            "D": "announce は「発表する」という意味ですが、announce + 人 + that節の形はとれません。announce to you that... のように to が必要です。"
+          },
+          "vocabulary": [
+            {"term": "inform A that ...", "meaningJa": "Aに〜ということを知らせる"},
+            {"term": "unscheduled", "meaningJa": "予定外の"},
+            {"term": "maintenance", "meaningJa": "メンテナンス・保守点検"},
+            {"term": "shipment", "meaningJa": "発送・出荷"}
+          ]
+        },
+        {
+          "id": "m02-q132",
+          "number": 132,
+          "stem": "Choose the best answer to complete blank (132).",
+          "blankRef": "m02-p6-s1-d1-g3",
+          "choices": [
+            {"id": "A", "text": "was shipped"},
+            {"id": "B", "text": "has been shipping"},
+            {"id": "C", "text": "will be shipped"},
+            {"id": "D", "text": "shipping"}
+          ],
+          "answerId": "C",
+          "skill": "態・時制",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m02-p6-s1-d1-g3", "keyPoint": "your order ___ on Friday, October 18. 送信日10月14日から見て未来の日付であり、主語 your order は「発送される」側。"}
+          ],
+          "explanationJa": "メール送信日は10月14日なので、10月18日は未来の予定を表します。また主語の your order（ご注文の品）は「発送される」側なので受け身が必要です。したがって未来の受け身 will be shipped を選びます。",
+          "translationJa": {"text": "空所132を含む文：職人はすでに焼成工程を完了しており、ご注文の品は10月18日（金）に発送される予定です。"},
+          "choiceExplanationsJa": {
+            "A": "was shipped は過去の受け身です。送信日の10月14日より後の10月18日に発送される予定なので、過去時制は合いません。",
+            "B": "has been shipping は現在完了進行形で、過去から現在までずっと続いている動作を表します。未来の特定日（10月18日）には使えません。",
+            "C": "will be shipped は未来の受け身です。注文品が10月18日に発送される予定であることを正しく表せます。",
+            "D": "shipping は現在分詞・動名詞であり、単独では主語 your order に対する述語動詞になれません。"
+          },
+          "vocabulary": [
+            {"term": "artisan", "meaningJa": "職人"},
+            {"term": "firing process", "meaningJa": "焼成工程"},
+            {"term": "tracking number", "meaningJa": "追跡番号"}
+          ]
+        },
+        {
+          "id": "m02-q133",
+          "number": 133,
+          "stem": "Choose the best sentence to complete blank (133).",
+          "blankRef": "m02-p6-s1-d1-g3",
+          "choices": [
+            {"id": "A", "text": "Our workshop will remain closed until next month."},
+            {"id": "B", "text": "As a courtesy, we have also refunded your shipping fee in full."},
+            {"id": "C", "text": "Please visit our showroom to select a replacement item."},
+            {"id": "D", "text": "We no longer carry stoneware dinner sets in that color."}
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m02-p6-s1-d1-g4", "keyPoint": "次段落の冒頭に The refunded amount should appear on your credit card statement... とあり、直前で返金について述べている必要がある。"}
+          ],
+          "explanationJa": "次の段落の冒頭に The refunded amount（返金額）とあるため、空所133では返金を行ったことに触れている必要があります。Bの「送料を全額返金いたしました」が後ろの文と自然につながります。",
+          "translationJa": {
+            "text": "空所133に入る文を選ぶ。",
+            "choices": {
+              "A": "当工房は来月まで閉鎖されたままになります。",
+              "B": "また、お詫びの印として、送料を全額返金いたしました。",
+              "C": "代替品をお選びいただくため、ショールームへお越しください。",
+              "D": "その色のストーンウェア食器セットは現在取り扱っておりません。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "来月まで工房が閉鎖されるという内容は、すでに焼成を終えて10月18日に発送するという前の文と矛盾します。",
+            "B": "送料を全額返金したと述べることで、次段落の The refunded amount（その返金額）を無理なく受けることができます。",
+            "C": "代替品を選ぶために来店を求める内容は、注文品が10月18日に発送されるという文脈や次段落の返金の話とかみ合いません。",
+            "D": "該当色の食器セットをもう扱っていないという内容は、すでに焼成が完了して発送予定であるという説明と矛盾します。"
+          },
+          "vocabulary": [
+            {"term": "as a courtesy", "meaningJa": "お詫びの印として・厚意として"},
+            {"term": "refund", "meaningJa": "返金する"},
+            {"term": "in full", "meaningJa": "全額で・完全に"},
+            {"term": "statement", "meaningJa": "利用明細書"}
+          ]
+        },
+        {
+          "id": "m02-q134",
+          "number": 134,
+          "stem": "Choose the best answer to complete blank (134).",
+          "blankRef": "m02-p6-s1-d1-g4",
+          "choices": [
+            {"id": "A", "text": "inconvenient"},
+            {"id": "B", "text": "inconveniently"},
+            {"id": "C", "text": "convenience"},
+            {"id": "D", "text": "inconvenience"}
+          ],
+          "answerId": "D",
+          "skill": "品詞・語彙",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s1-d1-g4", "keyPoint": "We sincerely apologize for any ___ this delay may have caused. any の後ろに置く名詞で、謝罪の対象である「不便・迷惑」。"}],
+          "explanationJa": "前置詞 for の目的語として any の後ろに名詞が必要です。また apologize（お詫びする）の対象なので、肯定的な convenience（便利）ではなく否定の接頭辞がついた inconvenience（不便・迷惑）を選びます。",
+          "translationJa": {"text": "空所134を含む文：このたびの遅延によりご不便をおかけしましたことを心よりお詫び申し上げます。"},
+          "choiceExplanationsJa": {
+            "A": "inconvenient は「不便な」という形容詞です。any の後ろで名詞の代わりにはなれません。",
+            "B": "inconveniently は「不便にも」という副詞です。for any の後ろに置いて目的語になることはできません。",
+            "C": "convenience は「便利さ・都合」という名詞です。遅延によって生じた迷惑を詫びる文脈とは意味が逆になります。",
+            "D": "inconvenience は「不便・迷惑」という名詞です。apologize for any inconvenience はビジネスメールの定番の謝罪表現です。"
+          },
+          "vocabulary": [
+            {"term": "sincerely", "meaningJa": "心より・誠実に"},
+            {"term": "inconvenience", "meaningJa": "不便・迷惑"},
+            {"term": "delivery address", "meaningJa": "配送先住所"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p6-s2",
+      "part": 6,
+      "setting": "社内告知。物流会社の本社で東駐車場の舗装工事が行われるため、代替駐車場とシャトルバスの利用方法を社員に案内する。",
+      "factSheet": [
+        {"type": "company", "value": "Alderbrook Logistics"},
+        {"type": "place", "value": "East Parking Lot / West Garage / main lobby entrance"},
+        {"type": "date", "value": "Monday, November 3 through Friday, November 7"},
+        {"type": "number", "value": "every 15 minutes / 7:00 A.M. to 7:00 P.M."}
+      ],
+      "passages": [
+        {
+          "id": "m02-p6-s2-d1",
+          "type": "notice",
+          "title": "Notice: East Parking Lot Resurfacing",
+          "titleTranslationJa": "お知らせ：東駐車場の舗装工事について",
+          "segments": [
+            {"id": "m02-p6-s2-d1-g1", "text": "To improve drainage and repaint lane markings, the East Parking Lot at Alderbrook Logistics headquarters will (135) _____ full resurfacing from Monday, November 3, through Friday, November 7. No vehicles will be permitted to enter or remain in the lot over this five-day period.", "translationJa": "排水設備の改善と区画線の塗り直しのため、アルダーブルック・ロジスティクス本社の東駐車場は11月3日（月）から11月7日（金）まで全面舗装工事を行います。この5日間、車両の進入および駐車は一切できません。"},
+            {"id": "m02-p6-s2-d1-g2", "text": "(136) _____ the closure, employees who normally park in the east lot may use levels three and four of the West Garage at no charge. A complimentary shuttle bus will run between the West Garage and the main lobby entrance every 15 minutes from 7:00 A.M. to 7:00 P.M. (137) _____", "translationJa": "閉鎖期間中、普段東駐車場を利用している社員は、西立体駐車場の3階と4階を無料で利用できます。無料のシャトルバスが午前7時から午後7時まで15分おきに西立体駐車場とメインロビー入口の間を運行します。乗車の際は、運転手に社員証をご提示ください。"},
+            {"id": "m02-p6-s2-d1-g3", "text": "Drivers using the West Garage should ensure that their parking permits are clearly (138) _____ on the dashboard. We appreciate your cooperation as we complete these facility upgrades.", "translationJa": "西立体駐車場を利用する運転者は、駐車許可証がダッシュボード上ではっきり見えるようにしてください。施設改修の完了に向けて、皆様のご協力に感謝いたします。"}
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q135",
+          "number": 135,
+          "stem": "Choose the best answer to complete blank (135).",
+          "blankRef": "m02-p6-s2-d1-g1",
+          "choices": [
+            {"id": "A", "text": "overlook"},
+            {"id": "B", "text": "undergo"},
+            {"id": "C", "text": "overtake"},
+            {"id": "D", "text": "underestimate"}
+          ],
+          "answerId": "B",
+          "skill": "語彙",
+          "difficulty": "medium",
+          "evidence": [{"ref": "m02-p6-s2-d1-g1", "keyPoint": "the East Parking Lot ... will ___ full resurfacing. 施設が工事・改修を「受ける・経る」ことを表す undergo が適切。"}],
+          "explanationJa": "主語は East Parking Lot（東駐車場）で、目的語は full resurfacing（全面舗装工事）です。建物や施設が改修・工事・検査などを「受ける」と言うときは undergo を使います。",
+          "translationJa": {"text": "空所135を含む文：排水設備の改善と区画線の塗り直しのため、アルダーブルック・ロジスティクス本社の東駐車場は11月3日（月）から11月7日（金）まで全面舗装工事を行います。"},
+          "choiceExplanationsJa": {
+            "A": "overlook は「見落とす」「見下ろす」という意味で、舗装工事を目的語にとって工事の実施を表すことはできません。",
+            "B": "undergo は「（工事・改修・検査などを）受ける・経る」という意味で、undergo resurfacing / renovation の形でよく使われます。",
+            "C": "overtake は「追い越す」「不意に襲う」という意味で、駐車場の舗装工事の文脈には合いません。",
+            "D": "underestimate は「過小評価する」という意味で、無生物の駐車場が主語になる文には不自然です。"
+          },
+          "vocabulary": [
+            {"term": "drainage", "meaningJa": "排水設備・排水"},
+            {"term": "undergo", "meaningJa": "（工事・変化などを）受ける、経る"},
+            {"term": "resurfacing", "meaningJa": "再舗装・舗装工事"},
+            {"term": "permit", "meaningJa": "許可する（名詞では「許可証」）"}
+          ]
+        },
+        {
+          "id": "m02-q136",
+          "number": 136,
+          "stem": "Choose the best answer to complete blank (136).",
+          "blankRef": "m02-p6-s2-d1-g2",
+          "choices": [
+            {"id": "A", "text": "During"},
+            {"id": "B", "text": "While"},
+            {"id": "C", "text": "Until"},
+            {"id": "D", "text": "Between"}
+          ],
+          "answerId": "A",
+          "skill": "前置詞・接続詞",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s2-d1-g2", "keyPoint": "___ the closure, employees ... may use levels three and four of the West Garage. 名詞句 the closure の前に置いて「〜の間中」を表す前置詞 During。"}],
+          "explanationJa": "空所の直後は the closure という名詞句です。名詞句を後ろにとって「閉鎖の間」を表す前置詞 During を選びます。",
+          "translationJa": {"text": "空所136を含む文：閉鎖期間中、普段東駐車場を利用している社員は、西立体駐車場の3階と4階を無料で利用できます。"},
+          "choiceExplanationsJa": {
+            "A": "During は前置詞で、後ろに名詞句（the closure）を置いて「閉鎖期間中」という意味を作れます。",
+            "B": "While は接続詞であり、原則として後ろに「主語＋動詞」の節をとります。名詞句 the closure の直前には置けません。",
+            "C": "Until は「〜までずっと」という意味ですが、閉鎖されるまで代替駐車場を使うのではなく、閉鎖中に使うという文脈なので意味が合いません。",
+            "D": "Between は「2つのものの間」を表す前置詞で、between A and B のように2点や複数をとるため、単数名詞 the closure には使えません。"
+          },
+          "vocabulary": [
+            {"term": "closure", "meaningJa": "閉鎖・休業"},
+            {"term": "at no charge", "meaningJa": "無料で"},
+            {"term": "complimentary", "meaningJa": "無料の"}
+          ]
+        },
+        {
+          "id": "m02-q137",
+          "number": 137,
+          "stem": "Choose the best sentence to complete blank (137).",
+          "blankRef": "m02-p6-s2-d1-g2",
+          "choices": [
+            {"id": "A", "text": "The cafeteria will offer an expanded breakfast menu next week."},
+            {"id": "B", "text": "Tickets for the shuttle can be purchased at the reception desk."},
+            {"id": "C", "text": "Construction on the West Garage will begin later this winter."},
+            {"id": "D", "text": "Please show your employee badge to the driver when boarding."}
+          ],
+          "answerId": "D",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m02-p6-s2-d1-g2", "keyPoint": "直前の文が A complimentary shuttle bus will run... とシャトルバスの運行を案内しており、乗車時の手順を補足する文が自然。"}
+          ],
+          "explanationJa": "直前の文で無料シャトルバスの運行間隔と時間帯を案内しています。その続きとして乗車時の注意点（運転手に社員証を提示する）を述べるDが最も自然につながります。",
+          "translationJa": {
+            "text": "空所137に入る文を選ぶ。",
+            "choices": {
+              "A": "社員食堂では来週から朝食メニューを拡充します。",
+              "B": "シャトルバスの乗車券は受付で購入できます。",
+              "C": "西立体駐車場の工事は今冬の後半に始まります。",
+              "D": "乗車の際は、運転手に社員証をご提示ください。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "社員食堂の朝食メニューの話題は、駐車場工事やシャトルバスの案内とは無関係です。",
+            "B": "直前の文で A complimentary shuttle bus（無料のシャトルバス）と明記されているため、乗車券を購入するという内容と矛盾します。",
+            "C": "西立体駐車場の工事予定は、直前のシャトルバス利用の案内から話題がそれてしまいます。",
+            "D": "直前のシャトルバス運行の案内を受け、乗車時に社員証を提示するという具体的な利用手順を補足しており、文脈にぴったり合います。"
+          },
+          "vocabulary": [
+            {"term": "employee badge", "meaningJa": "社員証"},
+            {"term": "board", "meaningJa": "乗車する・搭乗する"},
+            {"term": "reception desk", "meaningJa": "受付カウンター"}
+          ]
+        },
+        {
+          "id": "m02-q138",
+          "number": 138,
+          "stem": "Choose the best answer to complete blank (138).",
+          "blankRef": "m02-p6-s2-d1-g3",
+          "choices": [
+            {"id": "A", "text": "visibly"},
+            {"id": "B", "text": "visibility"},
+            {"id": "C", "text": "visible"},
+            {"id": "D", "text": "vision"}
+          ],
+          "answerId": "C",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s2-d1-g3", "keyPoint": "ensure that their parking permits are clearly ___ on the dashboard. be 動詞 are の補語になる形容詞 visible が必要。"}],
+          "explanationJa": "空所は be 動詞 are と副詞 clearly の後ろにあり、主語 their parking permits（駐車許可証）の状態を説明する補語の位置です。形容詞の visible を選びます。",
+          "translationJa": {"text": "空所138を含む文：西立体駐車場を利用する運転者は、駐車許可証がダッシュボード上ではっきり見えるようにしてください。"},
+          "choiceExplanationsJa": {
+            "A": "visibly は「目に見えて」という副詞です。副詞 clearly の後ろに置いて be 動詞の補語になることはできません。",
+            "B": "visibility は「視界・視認性」という名詞です。許可証＝視認性という意味になってしまい、文意が通りません。",
+            "C": "visible は「目に見える」という形容詞です。be clearly visible で「はっきり見える状態である」となり、文法・意味ともに適切です。",
+            "D": "vision は「視力・構想」という名詞であり、be 動詞の補語として許可証の状態を表すことはできません。"
+          },
+          "vocabulary": [
+            {"term": "ensure", "meaningJa": "確実にする"},
+            {"term": "parking permit", "meaningJa": "駐車許可証"},
+            {"term": "visible", "meaningJa": "目に見える"},
+            {"term": "cooperation", "meaningJa": "協力"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p6-s3",
+      "part": 6,
+      "setting": "地域ニュース記事。公立図書館に新しく開設されたコミュニティ・メディアスタジオの設備と利用方法を紹介する。",
+      "factSheet": [
+        {"type": "organization", "value": "Maplewood Public Library / Cedar Valley Foundation"},
+        {"type": "person", "value": "Marcus Lin (Library Director)"},
+        {"type": "date", "value": "March 12（開設日）"},
+        {"type": "number", "value": "two soundproof recording booths / four video-editing stations / 30-minute orientation"}
+      ],
+      "passages": [
+        {
+          "id": "m02-p6-s3-d1",
+          "type": "article",
+          "title": "Maplewood Public Library Opens Community Media Studio",
+          "titleTranslationJa": "メープルウッド公立図書館、コミュニティ・メディアスタジオを開設",
+          "segments": [
+            {"id": "m02-p6-s3-d1-g1", "text": "MAPLEWOOD—On March 12, the Maplewood Public Library officially opened its new Community Media Studio, a dedicated space (139) _____ residents can record podcasts, edit short films, and digitize family photographs. The facility includes two soundproof recording booths and four video-editing stations equipped with professional software.", "translationJa": "メープルウッド発—3月12日、メープルウッド公立図書館は新しいコミュニティ・メディアスタジオを正式に開設しました。ここは住民がポッドキャストを録音したり、短編映画を編集したり、家族の写真をデジタル化したりできる専用スペースです。施設には防音録音ブース2室と、プロ仕様のソフトウェアを備えた動画編集ステーション4台があります。"},
+            {"id": "m02-p6-s3-d1-g2", "text": "The project was made possible through a (140) _____ grant from the Cedar Valley Foundation. \"Many local entrepreneurs and students need media tools but cannot afford to buy them,\" said Library Director Marcus Lin. (141) _____", "translationJa": "このプロジェクトは、シダーバレー財団からの寛大な助成金によって実現しました。「地元の多くの起業家や学生がメディア制作ツールを必要としていますが、自分で購入する余裕がありません」と図書館長のマーカス・リン氏は述べました。このスタジオを開設することで、すべての人に創作の機会を広げたいと考えているとのことです。"},
+            {"id": "m02-p6-s3-d1-g3", "text": "Use of the studio is free for anyone with a valid Maplewood library card. Before booking a room for the first time, visitors must (142) _____ a brief 30-minute orientation session to learn how to operate the equipment safely.", "translationJa": "スタジオの利用は、有効なメープルウッド図書館カードを持つ人なら誰でも無料です。初めて部屋を予約する前に、利用者は機材を安全に操作する方法を学ぶため、30分間の短いオリエンテーションに参加する必要があります。"}
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q139",
+          "number": 139,
+          "stem": "Choose the best answer to complete blank (139).",
+          "blankRef": "m02-p6-s3-d1-g1",
+          "choices": [
+            {"id": "A", "text": "which"},
+            {"id": "B", "text": "who"},
+            {"id": "C", "text": "where"},
+            {"id": "D", "text": "what"}
+          ],
+          "answerId": "C",
+          "skill": "関係詞",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s3-d1-g1", "keyPoint": "a dedicated space ___ residents can record podcasts... 先行詞が場所（a dedicated space）で、後ろに完全な文が続くため関係副詞 where。"}],
+          "explanationJa": "先行詞は a dedicated space（専用スペース）という場所を表す名詞で、空所の後ろには residents can record podcasts... という主語・動詞・目的語がそろった完全な文が続いています。したがって関係副詞 where を選びます。",
+          "translationJa": {"text": "空所139を含む文：3月12日、メープルウッド公立図書館は新しいコミュニティ・メディアスタジオを正式に開設しました。ここは住民がポッドキャストを録音したり、短編映画を編集したり、家族の写真をデジタル化したりできる専用スペースです。"},
+          "choiceExplanationsJa": {
+            "A": "which は関係代名詞なので、後ろの節に主語や目的語などの欠落が必要です。完全な文の前には in which の形でないと置けません。",
+            "B": "who は人を先行詞にとる関係代名詞です。場所を表す a dedicated space には使えません。",
+            "C": "where は場所を先行詞にとる関係副詞で、後ろに完全な文を続けることができます。",
+            "D": "what は先行詞を含む関係代名詞なので、直前に a dedicated space のような先行詞がある位置には置けません。"
+          },
+          "vocabulary": [
+            {"term": "dedicated", "meaningJa": "専用の"},
+            {"term": "digitize", "meaningJa": "デジタル化する"},
+            {"term": "soundproof", "meaningJa": "防音の"}
+          ]
+        },
+        {
+          "id": "m02-q140",
+          "number": 140,
+          "stem": "Choose the best answer to complete blank (140).",
+          "blankRef": "m02-p6-s3-d1-g2",
+          "choices": [
+            {"id": "A", "text": "generous"},
+            {"id": "B", "text": "generously"},
+            {"id": "C", "text": "generosity"},
+            {"id": "D", "text": "generate"}
+          ],
+          "answerId": "A",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s3-d1-g2", "keyPoint": "through a ___ grant from the Cedar Valley Foundation. 冠詞 a と名詞 grant の間に入り、名詞を修飾する形容詞 generous。"}],
+          "explanationJa": "空所は不定冠詞 a と名詞 grant（助成金）の間にあります。名詞を前から修飾できる形容詞 generous（気前のよい・多額の）を選びます。",
+          "translationJa": {"text": "空所140を含む文：このプロジェクトは、シダーバレー財団からの寛大な助成金によって実現しました。"},
+          "choiceExplanationsJa": {
+            "A": "generous は「寛大な・多額の」という形容詞で、後ろの名詞 grant を修飾できます。a generous grant は頻出の組み合わせです。",
+            "B": "generously は「寛大に」という副詞です。名詞 grant を直接修飾することはできません。",
+            "C": "generosity は「寛大さ」という名詞です。a generosity grant では名詞が重なり不自然です。",
+            "D": "generate は「生み出す・発生させる」という動詞で、冠詞 a と名詞 grant の間には置けません。"
+          },
+          "vocabulary": [
+            {"term": "grant", "meaningJa": "助成金・補助金"},
+            {"term": "entrepreneur", "meaningJa": "起業家"},
+            {"term": "afford", "meaningJa": "〜を買う余裕がある"}
+          ]
+        },
+        {
+          "id": "m02-q141",
+          "number": 141,
+          "stem": "Choose the best sentence to complete blank (141).",
+          "blankRef": "m02-p6-s3-d1-g2",
+          "choices": [
+            {"id": "A", "text": "The library will soon reduce its weekend operating hours."},
+            {"id": "B", "text": "By opening this studio, he hopes to make creative resources accessible to everyone."},
+            {"id": "C", "text": "Mr. Lin previously worked as a journalist for a national newspaper."},
+            {"id": "D", "text": "Construction was delayed for several months due to severe weather."}
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m02-p6-s3-d1-g2", "keyPoint": "直前のリン館長の発言「起業家や学生がツールを必要としているが買えない」を受けて、スタジオ開設の目的を説明する文が自然。"}
+          ],
+          "explanationJa": "直前で図書館長のリン氏が「地元の起業家や学生はメディア制作ツールを必要としているが購入する余裕がない」と述べています。その発言を受けて、スタジオ開設によって誰にでも創作ツールを利用できるようにしたいという狙いを説明するBが最も自然です。",
+          "translationJa": {
+            "text": "空所141に入る文を選ぶ。",
+            "choices": {
+              "A": "図書館はまもなく週末の開館時間を短縮する予定です。",
+              "B": "このスタジオを開設することで、すべての人が創作資源を利用できるようにしたいと同氏は願っています。",
+              "C": "リン氏は以前、全国紙の記者として働いていました。",
+              "D": "建設は悪天候のため数か月間遅れました。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "週末の開館時間短縮の話題は、メディアスタジオの開設目的を語る段落の流れと無関係です。",
+            "B": "直前のリン氏の発言（ツールを買えない人が多い）を he で受け、スタジオ開設の狙い（すべての人に利用可能にする）を補う自然な展開です。",
+            "C": "リン氏の過去の経歴は、直前の「ツールを買えない人が多い」という発言とのつながりが弱く、文脈から浮きます。",
+            "D": "建設遅延の話題は、直前のリン氏のコメントとも次段落の利用方法ともつながりません。"
+          },
+          "vocabulary": [
+            {"term": "accessible", "meaningJa": "利用しやすい・手に入る"},
+            {"term": "creative resources", "meaningJa": "創作資源・制作ツール"},
+            {"term": "operating hours", "meaningJa": "営業時間・開館時間"}
+          ]
+        },
+        {
+          "id": "m02-q142",
+          "number": 142,
+          "stem": "Choose the best answer to complete blank (142).",
+          "blankRef": "m02-p6-s3-d1-g3",
+          "choices": [
+            {"id": "A", "text": "enroll"},
+            {"id": "B", "text": "submit"},
+            {"id": "C", "text": "participate"},
+            {"id": "D", "text": "attend"}
+          ],
+          "answerId": "D",
+          "skill": "語彙・語法",
+          "difficulty": "medium",
+          "evidence": [{"ref": "m02-p6-s3-d1-g3", "keyPoint": "visitors must ___ a brief 30-minute orientation session. 前置詞なしで直接目的語（session）をとれる他動詞 attend。"}],
+          "explanationJa": "空所の直後に前置詞を伴わず a brief 30-minute orientation session（30分間の短いオリエンテーション）という目的語が続いています。「〜に出席・参加する」を他動詞で表せる attend を選びます。",
+          "translationJa": {"text": "空所142を含む文：初めて部屋を予約する前に、利用者は機材を安全に操作する方法を学ぶため、30分間の短いオリエンテーションに参加する必要があります。"},
+          "choiceExplanationsJa": {
+            "A": "enroll は「登録する・入会する」という意味で、通常 enroll in a session のように前置詞 in が必要です。",
+            "B": "submit は「提出する」という意味で、申込書などには使えますが、オリエンテーションという行事には合いません。",
+            "C": "participate は「参加する」という意味の自動詞なので、後ろに目的語を置く場合は participate in a session のように in が必要です。",
+            "D": "attend は他動詞で、前置詞なしで attend an orientation session（オリエンテーションに参加する）と表せます。"
+          },
+          "vocabulary": [
+            {"term": "valid", "meaningJa": "有効な"},
+            {"term": "orientation session", "meaningJa": "オリエンテーション・説明会"},
+            {"term": "operate", "meaningJa": "操作する・運用する"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p6-s4",
+      "part": 6,
+      "setting": "案内状。植物園の会員担当者が、会員向けに毎年恒例の「秋のランタンウォーク」特別イベントを案内する。",
+      "factSheet": [
+        {"type": "organization", "value": "Crestview Botanical Gardens"},
+        {"type": "person", "value": "Naomi Takahashi (Membership Coordinator)"},
+        {"type": "place", "value": "Glasshouse Pavilion"},
+        {"type": "date", "value": "September 5（発行日）/ Saturday, September 28（開催日）/ September 20（申込締切）"},
+        {"type": "number", "value": "5:30 P.M.（会員先行入場）/ 6:00 P.M. to 9:00 P.M.（一般開催）/ up to two guests"}
+      ],
+      "passages": [
+        {
+          "id": "m02-p6-s4-d1",
+          "type": "letter",
+          "header": {"date": "September 5", "to": "Dear Member", "from": "Naomi Takahashi, Membership Coordinator, Crestview Botanical Gardens"},
+          "headerTranslationJa": "日付：9月5日／宛先：会員の皆様／差出人：ナオミ・タカハシ（クレストビュー植物園 会員担当コーディネーター）",
+          "segments": [
+            {"id": "m02-p6-s4-d1-g1", "text": "We are delighted to invite you to our (143) _____ Autumn Lantern Walk at Crestview Botanical Gardens on Saturday, September 28. Although general admission begins at 6:00 P.M., garden members are welcome to enter early at 5:30 P.M. to enjoy a quiet stroll along the illuminated trails.", "translationJa": "9月28日（土）にクレストビュー植物園で開催される毎年恒例の「秋のランタンウォーク」へ皆様をご招待できることを大変嬉しく思います。一般入場は午後6時開始ですが、植物園会員の皆様は午後5時30分から先行入場して、ライトアップされた散策路を静かに歩いていただけます。"},
+            {"id": "m02-p6-s4-d1-g2", "text": "This year's event (144) _____ live acoustic music, guided night-blooming plant tours, and complimentary spiced cider at the Glasshouse Pavilion. As a member benefit, you may bring up to two guests at half the regular ticket price.", "translationJa": "今年のイベントでは、アコースティックの生演奏、夜咲き植物のガイドツアー、そしてグラスハウス・パビリオンでの無料スパイスサイダーの提供を予定しています。会員特典として、同伴者2名様まで通常チケットの半額でご招待いただけます。"},
+            {"id": "m02-p6-s4-d1-g3", "text": "Because space in the pavilion is limited, we kindly ask that you send your (145) _____ by September 20 through our website or by calling the membership office. (146) _____ We look forward to celebrating the start of autumn with you.", "translationJa": "パビリオンの収容人数には限りがあるため、9月20日までに当園のウェブサイトまたは会員事務局へのお電話にて出席のご確認をお送りくださいますようお願い申し上げます。悪天候の場合、イベントは翌日の日曜日に延期されます。皆様と秋の訪れをお祝いできるのを楽しみにしております。"},
+            {"id": "m02-p6-s4-d1-g4", "text": "Warm regards,\nNaomi Takahashi\nMembership Coordinator", "translationJa": "敬具\nナオミ・タカハシ\n会員担当コーディネーター"}
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q143",
+          "number": 143,
+          "stem": "Choose the best answer to complete blank (143).",
+          "blankRef": "m02-p6-s4-d1-g1",
+          "choices": [
+            {"id": "A", "text": "previous"},
+            {"id": "B", "text": "temporary"},
+            {"id": "C", "text": "occasional"},
+            {"id": "D", "text": "annual"}
+          ],
+          "answerId": "D",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m02-p6-s4-d1-g1", "keyPoint": "our ___ Autumn Lantern Walk..."},
+            {"ref": "m02-p6-s4-d1-g2", "keyPoint": "This year's event... とあることから、毎年開催されている恒例イベントであることが分かる。"}
+          ],
+          "explanationJa": "次の段落に This year's event（今年のイベント）とあるため、毎年行われている催しであることが分かります。「年例の・毎年恒例の」を意味する annual を選びます。",
+          "translationJa": {"text": "空所143を含む文：9月28日（土）にクレストビュー植物園で開催される毎年恒例の「秋のランタンウォーク」へ皆様をご招待できることを大変嬉しく思います。"},
+          "choiceExplanationsJa": {
+            "A": "previous は「以前の」という意味で、これから開催される9月28日のイベントへの招待文には合いません。",
+            "B": "temporary は「一時的な」という意味で、季節の恒例イベントを形容する語としては不自然です。",
+            "C": "occasional は「時折の・不定期の」という意味で、This year's event と呼ばれる毎年の催しには合いません。",
+            "D": "annual は「毎年の・年例の」という意味です。our annual Autumn Lantern Walk で「毎年恒例の秋のランタンウォーク」となり、文脈にぴったり合います。"
+          },
+          "vocabulary": [
+            {"term": "delighted", "meaningJa": "大変嬉しい"},
+            {"term": "annual", "meaningJa": "毎年の・年例の"},
+            {"term": "general admission", "meaningJa": "一般入場"},
+            {"term": "illuminated", "meaningJa": "ライトアップされた"}
+          ]
+        },
+        {
+          "id": "m02-q144",
+          "number": 144,
+          "stem": "Choose the best answer to complete blank (144).",
+          "blankRef": "m02-p6-s4-d1-g2",
+          "choices": [
+            {"id": "A", "text": "will feature"},
+            {"id": "B", "text": "featured"},
+            {"id": "C", "text": "has featured"},
+            {"id": "D", "text": "featuring"}
+          ],
+          "answerId": "A",
+          "skill": "時制",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m02-p6-s4-d1-g1", "keyPoint": "発行日9月5日に対し、開催日は9月28日で未来のイベント。"},
+            {"ref": "m02-p6-s4-d1-g2", "keyPoint": "This year's event ___ live acoustic music..."}
+          ],
+          "explanationJa": "案内状の日付は9月5日で、イベントは9月28日に開催される予定です。未来の催しの内容を紹介するため、未来時制の will feature を選びます。",
+          "translationJa": {"text": "空所144を含む文：今年のイベントでは、アコースティックの生演奏、夜咲き植物のガイドツアー、そしてグラスハウス・パビリオンでの無料スパイスサイダーの提供を予定しています。"},
+          "choiceExplanationsJa": {
+            "A": "will feature は未来時制で、これから開催される今年のイベントの目玉や企画を案内するのに適切です。",
+            "B": "featured は過去形なので、すでに終わったイベントの報告になってしまい、招待状の文脈と矛盾します。",
+            "C": "has featured は現在完了形で、これから行われる9月28日の単発イベントの予告には合いません。",
+            "D": "featuring は現在分詞であり、単独では主語 This year's event に対する述語動詞になれません。"
+          },
+          "vocabulary": [
+            {"term": "feature", "meaningJa": "〜を目玉とする・呼び物にする"},
+            {"term": "member benefit", "meaningJa": "会員特典"},
+            {"term": "up to", "meaningJa": "最大〜まで"}
+          ]
+        },
+        {
+          "id": "m02-q145",
+          "number": 145,
+          "stem": "Choose the best answer to complete blank (145).",
+          "blankRef": "m02-p6-s4-d1-g3",
+          "choices": [
+            {"id": "A", "text": "confirm"},
+            {"id": "B", "text": "confirmation"},
+            {"id": "C", "text": "confirmed"},
+            {"id": "D", "text": "confirming"}
+          ],
+          "answerId": "B",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [{"ref": "m02-p6-s4-d1-g3", "keyPoint": "send your ___ by September 20. 所有格 your の後ろに置く名詞 confirmation が必要。"}],
+          "explanationJa": "所有格 your の後ろで動詞 send の目的語になる位置なので、名詞が必要です。名詞形の confirmation（確認・出席の返事）を選びます。",
+          "translationJa": {"text": "空所145を含む文：パビリオンの収容人数には限りがあるため、9月20日までに当園のウェブサイトまたは会員事務局へのお電話にて出席のご確認をお送りくださいますようお願い申し上げます。"},
+          "choiceExplanationsJa": {
+            "A": "confirm は「確認する」という動詞です。所有格 your の後ろに動詞の原形は置けません。",
+            "B": "confirmation は「確認・確約」という名詞です。send your confirmation で「出席確認を送る」となり、文脈に合います。",
+            "C": "confirmed は過去形・過去分詞（形容詞的用法）です。後ろに名詞がないため、your の後ろで目的語になれません。",
+            "D": "confirming は現在分詞・動名詞ですが、send your confirming は自然な英語表現ではなく、名詞の confirmation を使います。"
+          },
+          "vocabulary": [
+            {"term": "limited", "meaningJa": "限られた"},
+            {"term": "confirmation", "meaningJa": "確認・出席の返事"},
+            {"term": "membership office", "meaningJa": "会員事務局"}
+          ]
+        },
+        {
+          "id": "m02-q146",
+          "number": 146,
+          "stem": "Choose the best sentence to complete blank (146).",
+          "blankRef": "m02-p6-s4-d1-g3",
+          "choices": [
+            {"id": "A", "text": "Your annual membership renewal fee has already been processed."},
+            {"id": "B", "text": "The gift shop will be closed for inventory on Monday morning."},
+            {"id": "C", "text": "In the event of heavy rain, the walk will be postponed to the following Sunday."},
+            {"id": "D", "text": "Spring workshops on indoor gardening are now open for registration."}
+          ],
+          "answerId": "C",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m02-p6-s4-d1-g1", "keyPoint": "屋外の散策路を歩くイベント（Autumn Lantern Walk on Saturday, September 28）。"},
+            {"ref": "m02-p6-s4-d1-g3", "keyPoint": "参加申し込みの案内と結びの挨拶の間に置く補足案内として、雨天時の延期案内が最も自然。"}
+          ],
+          "explanationJa": "屋外の散策路を歩くイベントの申込案内に続けて、結びの挨拶の前に置く補足情報として最も適切なのは、雨天時の対応（翌日の日曜日に延期）を伝えるCです。開催日が土曜日（Saturday, September 28）であることとも一致します。",
+          "translationJa": {
+            "text": "空所146に入る文を選ぶ。",
+            "choices": {
+              "A": "年会費の更新手続きはすでに完了しております。",
+              "B": "ギフトショップは月曜日の午前中、棚卸しのため休業いたします。",
+              "C": "大雨の場合、ランタンウォークは翌日の日曜日に延期されます。",
+              "D": "室内ガーデニングに関する春のワークショップの受付を開始しました。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "年会費の更新処理は、イベントの招待や参加確認の案内とは別の話題であり、文脈に合いません。",
+            "B": "月曜午前のギフトショップ休業は、土曜夜に開催されるランタンウォークの案内とは関連が薄いです。",
+            "C": "屋外イベントである the walk について雨天時の延期先（翌日の日曜日）を案内しており、土曜開催という事実とも一致します。",
+            "D": "春のワークショップの案内は、秋のイベント（9月開催）の招待状の締めくくりとしては話題が唐突です。"
+          },
+          "vocabulary": [
+            {"term": "in the event of", "meaningJa": "〜の場合には"},
+            {"term": "postpone", "meaningJa": "延期する"},
+            {"term": "the following Sunday", "meaningJa": "翌日の日曜日"}
+          ]
+        }
+      ]
+    }
+  ]
+}

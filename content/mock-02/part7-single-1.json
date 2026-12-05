@@ -1,0 +1,1263 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m02-p7-s01",
+      "part": 7,
+      "setting": "テキストメッセージのやり取り。四半期報告会の直前に会議室のプロジェクターが映らなくなり、予備機の手配を相談する。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Naomi Sato / Evan Delgado / Mr. Kowalski（IT担当、昼まで外出）"
+        },
+        {
+          "type": "place",
+          "value": "Room 4B（報告会会場）/ Room 3A（予備の小型プロジェクター保管先）"
+        },
+        {
+          "type": "time",
+          "value": "10:15–10:21 A.M. / 報告会開始 10:30 A.M."
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s01-d1",
+          "type": "text-message-chain",
+          "segments": [
+            {
+              "id": "m02-p7-s01-d1-t1",
+              "speaker": "Naomi Sato",
+              "time": "10:15 A.M.",
+              "text": "Evan, the ceiling projector in Room 4B won't turn on, and our quarterly review starts at 10:30.",
+              "translationJa": "エヴァン、4B会議室の天井プロジェクターの電源が入らないの。四半期報告会は10時半から始まるのに。"
+            },
+            {
+              "id": "m02-p7-s01-d1-t2",
+              "speaker": "Evan Delgado",
+              "time": "10:17 A.M.",
+              "text": "Did you call Mr. Kowalski in IT?",
+              "translationJa": "IT部門のコワルスキーさんに電話した？"
+            },
+            {
+              "id": "m02-p7-s01-d1-t3",
+              "speaker": "Naomi Sato",
+              "time": "10:18 A.M.",
+              "text": "Yes, but he's at the annex building until noon fixing their network.",
+              "translationJa": "ええ、でも彼はネットワークの修理で正午まで別館にいるの。"
+            },
+            {
+              "id": "m02-p7-s01-d1-t4",
+              "speaker": "Evan Delgado",
+              "time": "10:19 A.M.",
+              "text": "We have a portable projector in the supply cabinet in Room 3A. It comes with an HDMI cable.",
+              "translationJa": "3A会議室の備品棚に携帯用プロジェクターがあるよ。HDMIケーブルも付いている。"
+            },
+            {
+              "id": "m02-p7-s01-d1-t5",
+              "speaker": "Naomi Sato",
+              "time": "10:21 A.M.",
+              "text": "I'll grab it right now. Could you bring a spare power strip from your desk?",
+              "translationJa": "今すぐ取ってくるね。あなたの机から予備の電源タップを持ってきてくれる？"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q147",
+          "number": 147,
+          "stem": "Why is Ms. Sato messaging Mr. Delgado?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To postpone the quarterly review"
+            },
+            {
+              "id": "B",
+              "text": "To report an equipment malfunction"
+            },
+            {
+              "id": "C",
+              "text": "To reserve a larger conference room"
+            },
+            {
+              "id": "D",
+              "text": "To confirm Mr. Kowalski's schedule"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s01-d1-t1",
+              "keyPoint": "the ceiling projector in Room 4B won't turn on（4B会議室の天井プロジェクターの電源が入らない）。"
+            }
+          ],
+          "explanationJa": "サトウさんは最初のメッセージで、4B会議室の天井プロジェクターの電源が入らないと報告しています。機器の不具合を伝える選択肢Bが正解です。",
+          "translationJa": {
+            "text": "サトウさんはなぜデルガドさんにメッセージを送っていますか。",
+            "choices": {
+              "A": "四半期報告会を延期するため",
+              "B": "機器の不具合を報告するため",
+              "C": "より大きな会議室を予約するため",
+              "D": "コワルスキーさんの予定を確認するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "報告会が10時30分に始まることは述べていますが、延期するとは言っていません。代替機器で対応しようとしています。",
+            "B": "天井プロジェクターの電源が入らない（won't turn on）という状況を、機器の不具合（equipment malfunction）と言い換えています。",
+            "C": "別の会議室を予約する話ではなく、3A会議室の棚から携帯用プロジェクターを借りて4B会議室で使う流れです。",
+            "D": "コワルスキーさんの予定はサトウさん自身がすでに把握しており、デルガドさんに確認するために連絡したわけではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "malfunction",
+              "meaningJa": "不具合・故障"
+            },
+            {
+              "term": "quarterly review",
+              "meaningJa": "四半期報告会"
+            },
+            {
+              "term": "portable",
+              "meaningJa": "携帯用の・持ち運びできる"
+            },
+            {
+              "term": "power strip",
+              "meaningJa": "電源タップ"
+            }
+          ]
+        },
+        {
+          "id": "m02-q148",
+          "number": 148,
+          "stem": "At 10:21 A.M., what does Ms. Sato mean when she writes, \"I'll grab it right now\"?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "She will pick up a network cable from the annex."
+            },
+            {
+              "id": "B",
+              "text": "She will buy a new power strip."
+            },
+            {
+              "id": "C",
+              "text": "She will collect the handouts from Mr. Delgado's desk."
+            },
+            {
+              "id": "D",
+              "text": "She will get the portable projector from Room 3A."
+            }
+          ],
+          "answerId": "D",
+          "skill": "意図",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s01-d1-t4",
+              "keyPoint": "We have a portable projector in the supply cabinet in Room 3A."
+            },
+            {
+              "ref": "m02-p7-s01-d1-t5",
+              "keyPoint": "I'll grab it right now."
+            }
+          ],
+          "explanationJa": "直前の10時19分にデルガドさんが「3A会議室の備品棚に携帯用プロジェクターがある」と伝えており、サトウさんの it はその携帯用プロジェクターを指します。",
+          "translationJa": {
+            "text": "午前10時21分にサトウさんが「今すぐ取ってくるね」と書いているのはどういう意味ですか。",
+            "choices": {
+              "A": "別館からネットワークケーブルを取ってくる。",
+              "B": "新しい電源タップを購入する。",
+              "C": "デルガドさんの机から配布資料を取ってくる。",
+              "D": "3A会議室から携帯用プロジェクターを取ってくる。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "別館にいるのはIT担当のコワルスキーさんであり、サトウさんが別館へケーブルを取りに行くという記述はありません。",
+            "B": "電源タップはデルガドさんの机にある予備を持ってきてほしいと頼んでおり、新しく購入する予定ではありません。",
+            "C": "配布資料（handouts）についての言及はなく、デルガドさんの机から持ってくるよう頼んだのは予備の電源タップです。",
+            "D": "直前のメッセージで提案された3A会議室の携帯用プロジェクターを、自分が今すぐ取りに行くという意味で一致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "grab",
+              "meaningJa": "（さっと）取ってくる・つかむ"
+            },
+            {
+              "term": "supply cabinet",
+              "meaningJa": "備品棚"
+            },
+            {
+              "term": "annex",
+              "meaningJa": "別館"
+            },
+            {
+              "term": "spare",
+              "meaningJa": "予備の"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s02",
+      "part": 7,
+      "setting": "オフィスビルの掲示。エレベーターの年次点検に伴う停止時間と、荷物用エレベーターおよび階段の案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Maplewood Plaza Management"
+        },
+        {
+          "type": "date",
+          "value": "Saturday, May 16"
+        },
+        {
+          "type": "time",
+          "value": "8:00 A.M. to 1:00 P.M."
+        },
+        {
+          "type": "detail",
+          "value": "North elevators closed; South elevators remain in service; freight elevator requires security desk check-in"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s02-d1",
+          "type": "notice",
+          "title": "Elevator Inspection Notice — Maplewood Plaza",
+          "titleTranslationJa": "エレベーター点検のお知らせ — メープルウッド・プラザ",
+          "segments": [
+            {
+              "id": "m02-p7-s02-d1-p1",
+              "text": "Please be advised that the annual safety inspection of the north bank of passenger elevators will take place on Saturday, May 16, from 8:00 A.M. to 1:00 P.M. During this period, all four north elevators will be out of service.",
+              "translationJa": "5月16日（土）午前8時から午後1時まで、北側乗用エレベーター群の年次安全点検を実施いたします。この間、北側エレベーター4基はすべて運転を停止いたします。"
+            },
+            {
+              "id": "m02-p7-s02-d1-p2",
+              "text": "Tenants and visitors may use the south bank of elevators or the central stairwells to reach upper floors. Those moving large carts or deliveries should check in at the lobby security desk to request access to the freight elevator.",
+              "translationJa": "テナントおよび来館者の皆様は、上層階への移動に南側エレベーター群または中央階段をご利用いただけます。大きな台車や配送物を運ぶ方は、ロビーの警備受付で手続きのうえ、貨物用エレベーターの利用を申請してください。"
+            },
+            {
+              "id": "m02-p7-s02-d1-p3",
+              "text": "We apologize for the inconvenience. For questions, contact Maplewood Plaza Management at ext. 410.",
+              "translationJa": "ご不便をおかけいたしますが、ご理解のほどよろしくお願いいたします。ご不明な点はメープルウッド・プラザ管理事務所（内線410）までお問い合わせください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q149",
+          "number": 149,
+          "stem": "What is the purpose of the notice?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To inform building occupants of temporary elevator closures"
+            },
+            {
+              "id": "B",
+              "text": "To announce a change in lobby security hours"
+            },
+            {
+              "id": "C",
+              "text": "To explain new rules for weekend deliveries"
+            },
+            {
+              "id": "D",
+              "text": "To invite tenants to a building safety seminar"
+            }
+          ],
+          "answerId": "A",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s02-d1-p1",
+              "keyPoint": "all four north elevators will be out of service（北側エレベーター4基はすべて運転を停止）。"
+            }
+          ],
+          "explanationJa": "掲示の主題は、5月16日の午前8時から午後1時まで北側エレベーターが点検のため一時停止することをビル利用者に知らせる点にあります。",
+          "translationJa": {
+            "text": "この掲示の目的は何ですか。",
+            "choices": {
+              "A": "ビルの利用者にエレベーターの一時停止を知らせること",
+              "B": "ロビー警備の対応時間の変更を発表すること",
+              "C": "週末の配送に関する新しい規則を説明すること",
+              "D": "テナントをビル安全セミナーに招待すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "年次安全点検により北側エレベーター4基が5時間停止することを周知しており、掲示の目的と正確に一致します。",
+            "B": "ロビーの警備受付は貨物用エレベーターの利用手続き先として触れられていますが、対応時間の変更は書かれていません。",
+            "C": "配送物を運ぶ際の当日の案内はありますが、週末の配送全般に関する新規則の導入ではありません。",
+            "D": "年次安全点検（annual safety inspection）の案内であり、テナント向けのセミナー開催ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "out of service",
+              "meaningJa": "運転停止中で・使用不可で"
+            },
+            {
+              "term": "occupant",
+              "meaningJa": "（建物の）利用者・入居者"
+            },
+            {
+              "term": "stairwell",
+              "meaningJa": "階段室"
+            },
+            {
+              "term": "freight elevator",
+              "meaningJa": "貨物用エレベーター"
+            }
+          ]
+        },
+        {
+          "id": "m02-q150",
+          "number": 150,
+          "stem": "What are people transporting large carts instructed to do?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Wait until after 1:00 P.M."
+            },
+            {
+              "id": "B",
+              "text": "Call Maplewood Plaza Management at ext. 410"
+            },
+            {
+              "id": "C",
+              "text": "Register at the lobby security desk"
+            },
+            {
+              "id": "D",
+              "text": "Use the south bank of passenger elevators"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s02-d1-p2",
+              "keyPoint": "Those moving large carts or deliveries should check in at the lobby security desk to request access to the freight elevator."
+            }
+          ],
+          "explanationJa": "第2段落で、大きな台車や配送物を運ぶ人は「ロビーの警備受付で手続きをする（check in at the lobby security desk）」よう指示されています。check in を register と言い換えたCが正解です。",
+          "translationJa": {
+            "text": "大きな台車を運ぶ人は何をするよう指示されていますか。",
+            "choices": {
+              "A": "午後1時以降まで待つこと",
+              "B": "メープルウッド・プラザ管理事務所（内線410）に電話すること",
+              "C": "ロビーの警備受付で手続きをすること",
+              "D": "南側の乗用エレベーター群を使うこと"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "午後1時は点検終了時刻ですが、台車を運ぶ人にそれまで待つよう求める記述はありません。",
+            "B": "内線410は一般的な問い合わせ先であり、貨物用エレベーターの利用申請先ではありません。",
+            "C": "ロビーの警備受付でチェックインして貨物用エレベーターの利用を申請するよう明記されており、内容が一致します。",
+            "D": "南側エレベーターは一般のテナントや来館者向けとして案内されており、大きな台車向けには貨物用が指定されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "check in",
+              "meaningJa": "受付手続きをする"
+            },
+            {
+              "term": "request access to",
+              "meaningJa": "〜の利用許可を求める"
+            },
+            {
+              "term": "inconvenience",
+              "meaningJa": "不便・迷惑"
+            },
+            {
+              "term": "be advised that",
+              "meaningJa": "〜をご承知おきください"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s03",
+      "part": 7,
+      "setting": "法人向けランチボックス定期配達サービスの広告。注文締切、最低注文数、初回割引の条件を案内。",
+      "factSheet": [
+        {
+          "type": "company",
+          "value": "Brightleaf Catering"
+        },
+        {
+          "type": "price",
+          "value": "$12 per box（10箱以上注文で配達無料）/ 初回注文20%オフ（コード LEAF20）"
+        },
+        {
+          "type": "deadline",
+          "value": "Orders must be placed by 3:00 P.M. the previous business day"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s03-d1",
+          "type": "advertisement",
+          "title": "Fresh Office Lunches, Delivered on Time — Brightleaf Catering",
+          "titleTranslationJa": "新鮮なオフィスランチを時間どおりにお届け — ブライトリーフ・ケータリング",
+          "segments": [
+            {
+              "id": "m02-p7-s03-d1-p1",
+              "text": "Planning a team workshop or client meeting? Brightleaf Catering prepares seasonal lunch boxes made with locally grown produce, including vegetarian and gluten-free selections, for just $12 per box.",
+              "translationJa": "チームのワークショップや顧客との会議をご予定ですか？ブライトリーフ・ケータリングでは、地元産の野菜を使った季節のランチボックスを、ベジタリアンおよびグルテンフリー対応メニューも含め、1箱わずか12ドルでご用意しています。"
+            },
+            {
+              "id": "m02-p7-s03-d1-p2",
+              "text": "Delivery is free for orders of ten or more boxes within the downtown area. All orders must be submitted online by 3:00 P.M. the business day before your event.",
+              "translationJa": "中心街エリア内では、10箱以上のご注文で配達料が無料になります。すべての注文は、イベント前営業日の午後3時までにオンラインで送信してください。"
+            },
+            {
+              "id": "m02-p7-s03-d1-p3",
+              "text": "First-time corporate clients receive 20 percent off their initial order when entering code LEAF20 at checkout. Visit www.brightleafcatering.example to view this month's menu.",
+              "translationJa": "初めてご利用の法人顧客の方は、決済時にコード「LEAF20」を入力すると初回注文が20%割引になります。今月のメニューは www.brightleafcatering.example でご覧ください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q151",
+          "number": 151,
+          "stem": "What is required to receive free delivery?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Using a promotional code at checkout"
+            },
+            {
+              "id": "B",
+              "text": "Signing up for a monthly subscription"
+            },
+            {
+              "id": "C",
+              "text": "Ordering at least ten lunch boxes in the downtown area"
+            },
+            {
+              "id": "D",
+              "text": "Placing an order two weeks in advance"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s03-d1-p2",
+              "keyPoint": "Delivery is free for orders of ten or more boxes within the downtown area."
+            }
+          ],
+          "explanationJa": "第2段落に「中心街エリア内で10箱以上の注文なら配達無料」と明記されています。ten or more を at least ten と言い換えたCが正解です。",
+          "translationJa": {
+            "text": "無料配達を受けるには何が必要ですか。",
+            "choices": {
+              "A": "決済時にプロモーションコードを使うこと",
+              "B": "月間定期プランに申し込むこと",
+              "C": "中心街エリアで10箱以上のランチボックスを注文すること",
+              "D": "2週間前までに注文すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "コード「LEAF20」は初回法人注文の20%割引に使うもので、配達無料化の条件ではありません。",
+            "B": "月間定期契約（monthly subscription）については広告内に一切記載がありません。",
+            "C": "中心街エリア内での10箱以上（ten or more boxes）の注文という無料配達の条件と完全に一致します。",
+            "D": "注文締切は前営業日の午後3時までであり、2週間前という条件ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "produce",
+              "meaningJa": "農産物・青果"
+            },
+            {
+              "term": "business day",
+              "meaningJa": "営業日"
+            },
+            {
+              "term": "at checkout",
+              "meaningJa": "決済時に・会計時に"
+            },
+            {
+              "term": "initial",
+              "meaningJa": "最初の・初回の"
+            }
+          ]
+        },
+        {
+          "id": "m02-q152",
+          "number": 152,
+          "stem": "Who is eligible for the 20 percent discount?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "New business customers"
+            },
+            {
+              "id": "B",
+              "text": "Customers who order vegetarian boxes"
+            },
+            {
+              "id": "C",
+              "text": "Local farmers who supply produce"
+            },
+            {
+              "id": "D",
+              "text": "Clients who place orders by telephone"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s03-d1-p3",
+              "keyPoint": "First-time corporate clients receive 20 percent off their initial order"
+            }
+          ],
+          "explanationJa": "第3段落に「初めての法人顧客（First-time corporate clients）は初回注文が20%オフ」とあります。New business customers に言い換えたAが正解です。",
+          "translationJa": {
+            "text": "20%割引の対象となるのは誰ですか。",
+            "choices": {
+              "A": "新規の法人顧客",
+              "B": "ベジタリアン向けボックスを注文する顧客",
+              "C": "農産物を納入する地元農家",
+              "D": "電話で注文する顧客"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "First-time corporate clients（初めて利用する法人顧客）を New business customers と言い換えており正解です。",
+            "B": "ベジタリアン向けメニューは選択肢の一つとして紹介されているだけで、割引の対象条件ではありません。",
+            "C": "地元産の農産物を使っているという記述はありますが、農家向けの割引ではありません。",
+            "D": "すべての注文はオンラインで送信する必要があり、電話注文の顧客を対象とした割引ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "eligible for",
+              "meaningJa": "〜の対象となる・資格がある"
+            },
+            {
+              "term": "corporate client",
+              "meaningJa": "法人顧客"
+            },
+            {
+              "term": "submit",
+              "meaningJa": "送信する・提出する"
+            },
+            {
+              "term": "seasonal",
+              "meaningJa": "季節限定の・旬の"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s04",
+      "part": 7,
+      "setting": "スーツケース修理センターから顧客へのメール。部品入荷の遅れによる修理完了予定日の延期と、代替品貸出・割引券の案内。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Clara Jensen（顧客）/ Marcus Reid（Repair Center Coordinator）"
+        },
+        {
+          "type": "company",
+          "value": "Northwind Luggage"
+        },
+        {
+          "type": "date",
+          "value": "元の予定 May 22 → 新しい予定 May 29"
+        },
+        {
+          "type": "detail",
+          "value": "モデル Trailblazer Carry-On（キャスター交換）、$25割引券、無料の代替スーツケース貸出あり"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s04-d1",
+          "type": "email",
+          "header": "To: Clara Jensen <c.jensen@redwoodmail.example>\nFrom: Marcus Reid <repairs@northwindluggage.example>\nDate: May 19\nSubject: Update on Repair Order #NW-4821",
+          "headerTranslationJa": "宛先：クララ・ジェンセン <c.jensen@redwoodmail.example>\n差出人：マーカス・リード <repairs@northwindluggage.example>\n日付：5月19日\n件名：修理注文 #NW-4821 の進捗について",
+          "segments": [
+            {
+              "id": "m02-p7-s04-d1-p1",
+              "text": "Dear Ms. Jensen,",
+              "translationJa": "ジェンセン様"
+            },
+            {
+              "id": "m02-p7-s04-d1-p2",
+              "text": "I am writing regarding the Trailblazer Carry-On suitcase you dropped off for wheel replacement. Unfortunately, the replacement caster assembly we ordered from our supplier has been delayed in transit, so we will not be able to finish the repair by our original May 22 estimate.",
+              "translationJa": "キャスター交換のためにお預かりしておりますトレイルブレイザー機内持ち込み用スーツケースの件でご連絡いたしました。あいにく、仕入先に発注した交換用キャスター部品が輸送中に遅延しており、当初予定していた5月22日までに修理を完了できない見込みです。"
+            },
+            {
+              "id": "m02-p7-s04-d1-p3",
+              "text": "We now expect your suitcase to be ready for pickup on Friday, May 29. If you have a trip scheduled before then, please reply to this e-mail and we will gladly lend you a comparable carry-on bag at no charge.",
+              "translationJa": "現在、お渡し可能日は5月29日（金）を見込んでおります。それ以前にご旅行の予定がある場合は、本メールにご返信いただければ、同等クラスの機内持ち込み用バッグを無料で貸し出しいたします。"
+            },
+            {
+              "id": "m02-p7-s04-d1-p4",
+              "text": "As an apology for the delay, we have also applied a $25 credit to your Northwind Luggage account, valid toward any future purchase or service. Thank you for your patience.",
+              "translationJa": "遅延のお詫びとして、今後のご購入やサービスにご利用いただける25ドル分のクレジットをお客様のノースウィンド・ラゲージ口座に付与いたしました。お待ちいただきありがとうございます。"
+            },
+            {
+              "id": "m02-p7-s04-d1-p5",
+              "text": "Sincerely,\nMarcus Reid\nRepair Center Coordinator",
+              "translationJa": "敬具\nマーカス・リード\n修理センターコーディネーター"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q153",
+          "number": 153,
+          "stem": "Why did Mr. Reid send the e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To confirm that a suitcase is ready for pickup"
+            },
+            {
+              "id": "B",
+              "text": "To request payment for a wheel replacement"
+            },
+            {
+              "id": "C",
+              "text": "To ask Ms. Jensen to bring in her receipt"
+            },
+            {
+              "id": "D",
+              "text": "To notify a customer of a repair delay"
+            }
+          ],
+          "answerId": "D",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s04-d1-p2",
+              "keyPoint": "we will not be able to finish the repair by our original May 22 estimate."
+            }
+          ],
+          "explanationJa": "リードさんは、部品の輸送遅延により当初の5月22日までに修理が終わらず、5月29日に延びることを顧客に伝えるためにメールを送っています。",
+          "translationJa": {
+            "text": "リードさんはなぜこのメールを送りましたか。",
+            "choices": {
+              "A": "スーツケースの受け取り準備が整ったことを確認するため",
+              "B": "キャスター交換の支払いを請求するため",
+              "C": "ジェンセンさんに領収書を持参するよう頼むため",
+              "D": "顧客に修理の遅れを知らせるため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "受け取り可能になるのは5月29日の見込みであり、現時点で準備が整ったわけではありません。",
+            "B": "修理代金の請求ではなく、逆に遅延のお詫びとして25ドル分のクレジットを付与しています。",
+            "C": "領収書の持参を求める記述はメール内のどこにもありません。",
+            "D": "部品の輸送遅延により修理完了予定日が当初の5月22日から遅れることを通知しており、Dが正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "drop off",
+              "meaningJa": "（品物を）預ける・届ける"
+            },
+            {
+              "term": "in transit",
+              "meaningJa": "輸送中で"
+            },
+            {
+              "term": "comparable",
+              "meaningJa": "同等の・同クラスの"
+            },
+            {
+              "term": "at no charge",
+              "meaningJa": "無料で"
+            }
+          ]
+        },
+        {
+          "id": "m02-q154",
+          "number": 154,
+          "stem": "What should Ms. Jensen do if she needs a suitcase before May 29?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Visit the supplier's warehouse"
+            },
+            {
+              "id": "B",
+              "text": "Respond to Mr. Reid's e-mail"
+            },
+            {
+              "id": "C",
+              "text": "Pay a $25 rental deposit"
+            },
+            {
+              "id": "D",
+              "text": "Cancel her repair order online"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s04-d1-p3",
+              "keyPoint": "If you have a trip scheduled before then, please reply to this e-mail and we will gladly lend you a comparable carry-on bag at no charge."
+            }
+          ],
+          "explanationJa": "第3段落で、5月29日より前に旅行の予定がある場合は「このメールに返信してください（please reply to this e-mail）」と案内されています。reply を respond と言い換えたBが正解です。",
+          "translationJa": {
+            "text": "ジェンセンさんは5月29日より前にスーツケースが必要な場合、何をすべきですか。",
+            "choices": {
+              "A": "仕入先の倉庫を訪問すること",
+              "B": "リードさんのメールに返信すること",
+              "C": "25ドルのレンタル保証金を支払うこと",
+              "D": "修理注文をオンラインでキャンセルすること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "仕入先は交換部品の発送元として触れられているだけで、顧客が訪問する場所ではありません。",
+            "B": "5月29日より前に旅行予定がある場合はメールに返信すれば無料で代替品を貸し出すと明記されており、正解です。",
+            "C": "代替バッグの貸出は無料（at no charge）であり、25ドルはお詫びとして付与されたクレジットの金額です。",
+            "D": "修理注文のキャンセルを勧める記述はなく、修理完了までの代替手段を提供しています。"
+          },
+          "vocabulary": [
+            {
+              "term": "estimate",
+              "meaningJa": "見積もり・予定日"
+            },
+            {
+              "term": "apply a credit",
+              "meaningJa": "クレジット（割引残高）を付与する"
+            },
+            {
+              "term": "valid toward",
+              "meaningJa": "〜に利用可能な"
+            },
+            {
+              "term": "patience",
+              "meaningJa": "忍耐・お待ちいただくこと"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s05",
+      "part": 7,
+      "setting": "物流会社の社内メモ。自転車通勤者向けの補助金制度と、屋内駐輪ラックの登録手続きを案内。文挿入問題を含む。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Hannah Okafor（Operations Director）"
+        },
+        {
+          "type": "company",
+          "value": "Crestline Logistics"
+        },
+        {
+          "type": "date",
+          "value": "制度開始 June 1 / 登録締切 May 27"
+        },
+        {
+          "type": "price",
+          "value": "月額 $40 の自転車メンテナンス・装備補助（月8日以上の自転車通勤が条件）"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s05-d1",
+          "type": "memo",
+          "header": "MEMORANDUM\nTo: All Crestline Logistics Staff\nFrom: Hannah Okafor, Operations Director\nDate: May 14\nSubject: New Commuter Bicycle Program",
+          "headerTranslationJa": "社内メモ\n宛先：クレストライン・ロジスティクス全社員\n差出人：ハンナ・オカフォー（業務部長）\n日付：5月14日\n件名：新・自転車通勤支援プログラムについて",
+          "segments": [
+            {
+              "id": "m02-p7-s05-d1-p1",
+              "text": "Starting June 1, Crestline Logistics will launch a commuter bicycle program to encourage sustainable transportation and ease demand on our main parking garage. — [1] —.",
+              "translationJa": "6月1日より、クレストライン・ロジスティクスは持続可能な通勤手段を奨励し、メイン駐車場の混雑を緩和するため、自転車通勤支援プログラムを開始します。— [1] —。"
+            },
+            {
+              "id": "m02-p7-s05-d1-p2",
+              "text": "Employees who bike to work at least eight days per month will receive a $40 monthly stipend to help cover bicycle maintenance, helmets, or lights. — [2] —. In addition, we have installed 30 covered racks on the ground level of the west wing, accessible only with a company ID badge.",
+              "translationJa": "月に8日以上自転車で通勤する社員には、自転車の整備費やヘルメット、ライト代に充てられる月額40ドルの手当を支給します。— [2] —。さらに、西棟1階に社員証でのみ入室できる屋根付き駐輪ラックを30台分設置しました。"
+            },
+            {
+              "id": "m02-p7-s05-d1-p3",
+              "text": "To join the program, please complete the registration form on the employee portal by Wednesday, May 27. — [3] —. Once approved, your ID badge will be activated for the west wing bike room, and your stipend will appear on your June paycheck.",
+              "translationJa": "プログラムに参加するには、5月27日（水）までに社員ポータル上の登録フォームをご記入ください。— [3] —。承認されると、西棟駐輪室用の社員証アクセスが有効化され、6月の給与から手当が支給されます。"
+            },
+            {
+              "id": "m02-p7-s05-d1-p4",
+              "text": "Please note that employees enrolled in the bicycle program are not eligible for a reserved monthly parking pass during the same billing cycle. — [4] —. If you have questions about eligibility, contact Human Resources.",
+              "translationJa": "なお、自転車プログラムに登録している社員は、同じ請求期間中に月極の指定駐車パスを利用する資格はありませんのでご注意ください。— [4] —。対象条件についてご不明な点は人事部までお問い合わせください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q155",
+          "number": 155,
+          "stem": "What is one reason Crestline Logistics is starting the program?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To reduce crowding in the company parking garage"
+            },
+            {
+              "id": "B",
+              "text": "To comply with a new city transportation law"
+            },
+            {
+              "id": "C",
+              "text": "To lower delivery fuel expenses"
+            },
+            {
+              "id": "D",
+              "text": "To renovate the west wing lobby"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s05-d1-p1",
+              "keyPoint": "to encourage sustainable transportation and ease demand on our main parking garage."
+            }
+          ],
+          "explanationJa": "第1段落で、プログラム開始の理由として「持続可能な交通手段の奨励」と「メイン駐車場の需要（混雑）の緩和」が挙げられています。ease demand on our main parking garage を言い換えたAが正解です。",
+          "translationJa": {
+            "text": "クレストライン・ロジスティクスがこのプログラムを開始する理由の一つは何ですか。",
+            "choices": {
+              "A": "社用駐車場の混雑を減らすこと",
+              "B": "市の新しい交通法規に従うこと",
+              "C": "配送用の燃料費を削減すること",
+              "D": "西棟ロビーを改装すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ease demand on our main parking garage（メイン駐車場の需要を緩和する）を、混雑を減らすと言い換えており正解です。",
+            "B": "市の新しい法律への対応についてはメモ内に一切記載がありません。",
+            "C": "対象は社員の通勤（commuter）であり、配送車両の燃料費削減ではありません。",
+            "D": "西棟1階に駐輪ラックを設置したことは述べられていますが、ロビー改装が目的ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "ease demand on",
+              "meaningJa": "〜への負担・混雑を和らげる"
+            },
+            {
+              "term": "stipend",
+              "meaningJa": "手当・給付金"
+            },
+            {
+              "term": "billing cycle",
+              "meaningJa": "請求期間・精算サイクル"
+            },
+            {
+              "term": "enroll in",
+              "meaningJa": "〜に登録する・加入する"
+            }
+          ]
+        },
+        {
+          "id": "m02-q156",
+          "number": 156,
+          "stem": "What is stated about the $40 monthly stipend?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It is available only to west wing employees."
+            },
+            {
+              "id": "B",
+              "text": "It must be spent at a designated bike shop."
+            },
+            {
+              "id": "C",
+              "text": "It requires biking to work at least eight days a month."
+            },
+            {
+              "id": "D",
+              "text": "It can be combined with a reserved monthly parking pass."
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s05-d1-p2",
+              "keyPoint": "Employees who bike to work at least eight days per month will receive a $40 monthly stipend"
+            }
+          ],
+          "explanationJa": "第2段落に「月に8日以上自転車通勤する社員は月額40ドルの手当を受け取れる」と明記されています。",
+          "translationJa": {
+            "text": "月額40ドルの手当について何が述べられていますか。",
+            "choices": {
+              "A": "西棟の社員のみが利用できる。",
+              "B": "指定された自転車店で使わなければならない。",
+              "C": "月に8日以上自転車で通勤することが条件である。",
+              "D": "月極の指定駐車パスと併用できる。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "西棟1階にあるのは駐輪ラックであり、プログラム自体は全社員（All Crestline Logistics Staff）が対象です。",
+            "B": "整備費やヘルメット、ライト代に充てられるとありますが、指定店舗での購入義務は書かれていません。",
+            "C": "月に8日以上自転車で通勤する社員に支給されるという第2段落の記述と正確に一致します。",
+            "D": "第4段落で、同じ請求期間中に指定駐車パスとは併用できない（not eligible）と明記されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "designated",
+              "meaningJa": "指定された"
+            },
+            {
+              "term": "combine with",
+              "meaningJa": "〜と併用する・組み合わせる"
+            },
+            {
+              "term": "activate",
+              "meaningJa": "有効化する"
+            },
+            {
+              "term": "paycheck",
+              "meaningJa": "給与・給料支払い"
+            }
+          ]
+        },
+        {
+          "id": "m02-q157",
+          "number": 157,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Receipts are not required, as the amount is paid automatically through payroll.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s05-d1-p2",
+              "keyPoint": "will receive a $40 monthly stipend to help cover bicycle maintenance, helmets, or lights. — [2] —."
+            }
+          ],
+          "explanationJa": "挿入文の the amount（その金額）と Receipts are not required（領収書は不要）は、直前で月額40ドルの手当が整備費やヘルメット代に充てられると説明している第2段落の [2] に続けるのが最も自然です。",
+          "translationJa": {
+            "text": "次の文は [1]〜[4] のどの位置に入れるのが最も適切ですか。\n「金額は給与を通じて自動的に支払われるため、領収書は不要です。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1] の直前ではまだ手当や金額についての言及がないため、the amount が指す対象が存在しません。",
+            "B": "[2] の直前で月額40ドルの手当と用途（整備費・ヘルメット等）が紹介されており、領収書不要で給与から自動支給されるという補足が自然につながります。",
+            "C": "[3] の前後は社員ポータルでの登録手順と承認後の流れを述べており、領収書の有無を挟むと話題が途切れます。",
+            "D": "[4] の直前は月極駐車パスとの併用不可という注意事項であり、手当の領収書に関する説明とはつながりません。"
+          },
+          "vocabulary": [
+            {
+              "term": "payroll",
+              "meaningJa": "給与計算・給与支払いシステム"
+            },
+            {
+              "term": "automatically",
+              "meaningJa": "自動的に"
+            },
+            {
+              "term": "receipt",
+              "meaningJa": "領収書"
+            },
+            {
+              "term": "covered rack",
+              "meaningJa": "屋根付き駐輪ラック"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s06",
+      "part": 7,
+      "setting": "植物園のWebページ。秋季限定の夜間ランタンウォークイベントの開催概要、チケット料金、ボランティア募集を案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Silverbrook Botanical Conservatory"
+        },
+        {
+          "type": "date",
+          "value": "Fridays and Saturdays from October 9 through October 31"
+        },
+        {
+          "type": "time",
+          "value": "6:30 P.M. to 9:30 P.M.（最終入場 8:45 P.M.）"
+        },
+        {
+          "type": "price",
+          "value": "一般 $18 / 会員 $12 / 12歳以下無料（当日券は+$3）"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s06-d1",
+          "type": "webpage",
+          "title": "Autumn Lantern Walk — Silverbrook Botanical Conservatory",
+          "titleTranslationJa": "秋のランタンウォーク — シルバーブルック植物園",
+          "segments": [
+            {
+              "id": "m02-p7-s06-d1-p1",
+              "text": "Experience the conservatory after dark during our annual Autumn Lantern Walk! Every Friday and Saturday evening from October 9 through October 31, our glasshouse pathways and outdoor Japanese maple grove will be illuminated by over 400 handcrafted paper lanterns.",
+              "translationJa": "毎年恒例の「秋のランタンウォーク」で、日没後の植物園をお楽しみください！10月9日から10月31日までの毎週金・土曜日の夜、温室内の散策路と屋外のイロハモミジ林が400個以上の手作り紙ランタンで照らされます。"
+            },
+            {
+              "id": "m02-p7-s06-d1-p2",
+              "text": "Hours: 6:30 P.M. – 9:30 P.M. (Last entry at 8:45 P.M.). Local acoustic musicians will perform near the fountain courtyard at 7:00 P.M. and 8:00 P.M., and warm cider and pastries will be available at the Terrace Café.",
+              "translationJa": "開催時間：午後6時30分〜午後9時30分（最終入場は午後8時45分）。地元のアコースティック音楽家が午後7時と8時に噴水中庭付近で演奏するほか、テラス・カフェでは温かいサイダーや焼き菓子を販売します。"
+            },
+            {
+              "id": "m02-p7-s06-d1-p3",
+              "text": "Admission: $18 for general visitors, $12 for conservatory members, and free for children aged 12 and under. Advance online tickets are strongly recommended, as tickets purchased at the gate incur an additional $3 fee and nightly capacity is limited.",
+              "translationJa": "入場料：一般18ドル、植物園会員12ドル、12歳以下の子どもは無料。当日ゲートで購入されるチケットには3ドルの追加手数料がかかり、毎晩の定員にも限りがあるため、オンラインでの事前購入を強くおすすめします。"
+            },
+            {
+              "id": "m02-p7-s06-d1-p4",
+              "text": "Interested in helping out? Volunteers who greet guests and guide foot traffic along the trails receive two complimentary passes for another evening. Sign up by October 2 to attend the mandatory orientation session.",
+              "translationJa": "お手伝いに興味はありませんか？来場者の案内や散策路の誘導を行うボランティアの方には、別日の無料入場パスを2枚差し上げます。必須のオリエンテーションに参加するため、10月2日までにお申し込みください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q158",
+          "number": 158,
+          "stem": "When will the Autumn Lantern Walk take place?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Every evening in October"
+            },
+            {
+              "id": "B",
+              "text": "On October 2 only"
+            },
+            {
+              "id": "C",
+              "text": "On Sundays in late October"
+            },
+            {
+              "id": "D",
+              "text": "Friday and Saturday nights, Oct. 9–31"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s06-d1-p1",
+              "keyPoint": "Every Friday and Saturday evening from October 9 through October 31"
+            }
+          ],
+          "explanationJa": "第1段落に「10月9日から10月31日までの毎週金曜日と土曜日の夜（Every Friday and Saturday evening from October 9 through October 31）」と明記されています。",
+          "translationJa": {
+            "text": "秋のランタンウォークはいつ開催されますか。",
+            "choices": {
+              "A": "10月の毎晩",
+              "B": "10月2日のみ",
+              "C": "10月下旬の日曜日",
+              "D": "10月9日から31日までの金曜日と土曜日の夜"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "毎日ではなく、10月9日〜31日の金曜日と土曜日のみの開催です。",
+            "B": "10月2日はボランティアの申込締切日であり、イベントの開催日ではありません。",
+            "C": "日曜日の開催については記載がなく、対象曜日は金曜日と土曜日です。",
+            "D": "第1段落の「10月9日から31日までの毎週金・土曜日の夜」という開催日程と完全に一致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "conservatory",
+              "meaningJa": "植物園・温室"
+            },
+            {
+              "term": "illuminate",
+              "meaningJa": "照らす・ライトアップする"
+            },
+            {
+              "term": "handcrafted",
+              "meaningJa": "手作りの"
+            },
+            {
+              "term": "courtyard",
+              "meaningJa": "中庭"
+            }
+          ]
+        },
+        {
+          "id": "m02-q159",
+          "number": 159,
+          "stem": "What is mentioned as an advantage of buying tickets online in advance?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Avoiding an extra $3 charge"
+            },
+            {
+              "id": "B",
+              "text": "Receiving a free pastry at the Terrace Café"
+            },
+            {
+              "id": "C",
+              "text": "Gaining entry after 8:45 P.M."
+            },
+            {
+              "id": "D",
+              "text": "Getting reserved seating near the fountain"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s06-d1-p3",
+              "keyPoint": "Advance online tickets are strongly recommended, as tickets purchased at the gate incur an additional $3 fee"
+            }
+          ],
+          "explanationJa": "第3段落で、当日ゲートで購入すると3ドルの追加手数料（an additional $3 fee）がかかるため、オンラインでの事前購入が推奨されています。",
+          "translationJa": {
+            "text": "チケットをオンラインで事前購入する利点として何が挙げられていますか。",
+            "choices": {
+              "A": "3ドルの追加料金を避けられること",
+              "B": "テラス・カフェで無料の焼き菓子をもらえること",
+              "C": "午後8時45分以降に入場できること",
+              "D": "噴水付近の指定席を確保できること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ゲートでの当日購入には3ドルの追加手数料がかかるため、オンライン事前購入ならそれを避けられます。",
+            "B": "テラス・カフェで焼き菓子が販売されることは書かれていますが、事前購入者への無料提供はありません。",
+            "C": "最終入場は一律で午後8時45分であり、事前購入による時間延長の記載はありません。",
+            "D": "噴水中庭付近で音楽演奏が行われることは述べられていますが、指定席の特典はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "incur a fee",
+              "meaningJa": "手数料が発生する"
+            },
+            {
+              "term": "capacity",
+              "meaningJa": "収容人数・定員"
+            },
+            {
+              "term": "admission",
+              "meaningJa": "入場料・入場"
+            },
+            {
+              "term": "at the gate",
+              "meaningJa": "当日入口で・ゲートで"
+            }
+          ]
+        },
+        {
+          "id": "m02-q160",
+          "number": 160,
+          "stem": "What will volunteers receive in return for their help?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A handcrafted paper lantern"
+            },
+            {
+              "id": "B",
+              "text": "Two free tickets for a different night"
+            },
+            {
+              "id": "C",
+              "text": "A discounted annual conservatory membership"
+            },
+            {
+              "id": "D",
+              "text": "Complimentary refreshments at the café"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s06-d1-p4",
+              "keyPoint": "Volunteers who greet guests and guide foot traffic along the trails receive two complimentary passes for another evening."
+            }
+          ],
+          "explanationJa": "第4段落に、ボランティアは「別日の無料入場パスを2枚受け取れる（receive two complimentary passes for another evening）」とあります。complimentary を free、another evening を a different night と言い換えたBが正解です。",
+          "translationJa": {
+            "text": "ボランティアは手伝いの見返りに何を受け取れますか。",
+            "choices": {
+              "A": "手作りの紙ランタン",
+              "B": "別日の無料チケット2枚",
+              "C": "植物園の年間会員資格の割引",
+              "D": "カフェでの無料軽食"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "紙ランタンは園内の照明装飾として使われるものであり、ボランティアへの謝礼ではありません。",
+            "B": "two complimentary passes for another evening（別日の無料パス2枚）を言い換えており、正解です。",
+            "C": "会員向けの割引入場料（12ドル）はありますが、ボランティアに会員資格の割引を付与する記述はありません。",
+            "D": "テラス・カフェの飲食物がボランティアに無料で提供されるという記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "complimentary",
+              "meaningJa": "無料の・優待の"
+            },
+            {
+              "term": "mandatory",
+              "meaningJa": "必須の・義務的な"
+            },
+            {
+              "term": "foot traffic",
+              "meaningJa": "歩行者の流れ"
+            },
+            {
+              "term": "orientation session",
+              "meaningJa": "事前説明会・オリエンテーション"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

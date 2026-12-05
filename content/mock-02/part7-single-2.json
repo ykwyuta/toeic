@@ -1,0 +1,1176 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m02-p7-s07",
+      "part": 7,
+      "setting": "地方紙の記事。鉄道会社が通勤路線で静粛車両と自転車予約サービスの試行を始める。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Alderway Rail"
+        },
+        {
+          "type": "person",
+          "value": "Kendra Sato（運行部長）"
+        },
+        {
+          "type": "date",
+          "value": "September 8（記事）/ October 1（試行開始）/ December 31（試行終了）"
+        },
+        {
+          "type": "place",
+          "value": "Brookhaven–Millford 通勤路線"
+        },
+        {
+          "type": "amount",
+          "value": "自転車予約料 $3（定期券保有者は無料）"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s07-d1",
+          "type": "article",
+          "title": "Alderway Rail to Launch Quiet Car and Bike Reservations",
+          "titleTranslationJa": "アルダーウェイ鉄道、静粛車両と自転車予約サービスを開始へ",
+          "segments": [
+            {
+              "id": "m02-p7-s07-d1-g1",
+              "text": "BROOKHAVEN (September 8) — Alderway Rail announced today that it will introduce two new commuter services on its Brookhaven–Millford line starting October 1. During weekday peak hours, the front car of every train will be designated as a quiet car where phone calls and loud conversations are not permitted.",
+              "translationJa": "ブルックヘイブン（9月8日）— アルダーウェイ鉄道は本日、10月1日からブルックヘイブン〜ミルフォード線で2つの新しい通勤向けサービスを導入すると発表した。平日の混雑時間帯には、全列車の先頭車両が静粛車両に指定され、通話や大声での会話が禁止される。"
+            },
+            {
+              "id": "m02-p7-s07-d1-g2",
+              "text": "In addition, the operator will test an online reservation system for passengers who bring full-size bicycles on board. Riders can reserve one of twelve designated bike racks per train for a $3 fee, although monthly pass holders may book a space at no extra charge.",
+              "translationJa": "さらに同社は、通常の大きさの自転車を車内に持ち込む乗客向けのオンライン予約システムを試行する。乗客は1列車あたり12台分の専用自転車ラックを3ドルで予約できるが、月間定期券の保有者は追加料金なしで予約できる。"
+            },
+            {
+              "id": "m02-p7-s07-d1-g3",
+              "text": "Operations Director Kendra Sato said both initiatives were developed after commuters requested calmer morning rides and more predictable storage for bicycles. The pilot program will run through December 31, at which point Alderway Rail will review ridership data and passenger feedback to decide whether to make the services permanent.",
+              "translationJa": "運行部長のケンドラ・サトウ氏は、どちらの取り組みも、朝の乗車環境を静かにしてほしい、また自転車の置き場をより確実に確保したいという通勤客の要望を受けて企画されたと述べた。試行プログラムは12月31日まで実施され、その時点でアルダーウェイ鉄道は利用者データと乗客の意見を検討し、サービスを恒久化するかどうかを判断する。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q161",
+          "number": 161,
+          "stem": "What is the article mainly about?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "New commuter services on a rail line"
+            },
+            {
+              "id": "B",
+              "text": "A fare increase for monthly rail passes"
+            },
+            {
+              "id": "C",
+              "text": "The construction of a new train station"
+            },
+            {
+              "id": "D",
+              "text": "A schedule change for weekend trains"
+            }
+          ],
+          "answerId": "A",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s07-d1-g1",
+              "keyPoint": "Alderway Rail announced today that it will introduce two new commuter services on its Brookhaven–Millford line starting October 1."
+            }
+          ],
+          "explanationJa": "記事の見出しと第1段落で、アルダーウェイ鉄道がブルックヘイブン〜ミルフォード線で静粛車両と自転車予約という2つの新しい通勤向けサービスを導入することが中心的に報じられています。",
+          "translationJa": {
+            "text": "この記事は主に何について書かれていますか。",
+            "choices": {
+              "A": "鉄道路線における新しい通勤向けサービス",
+              "B": "月間鉄道定期券の値上げ",
+              "C": "新しい鉄道駅の建設",
+              "D": "週末列車の時刻変更"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "静粛車両の指定と自転車ラックのオンライン予約という新しい通勤サービスの導入が記事全体の主題です。",
+            "B": "月間定期券の保有者は自転車予約が無料になると書かれていますが、定期券の値上げについての記述はありません。",
+            "C": "ブルックヘイブンとミルフォードを結ぶ既存路線の話であり、新しい駅の建設については触れられていません。",
+            "D": "静粛車両は平日の混雑時間帯に導入されるとあり、週末列車の時刻変更についての記載はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "designate",
+              "meaningJa": "〜を指定する"
+            },
+            {
+              "term": "peak hours",
+              "meaningJa": "混雑時間帯、ラッシュアワー"
+            },
+            {
+              "term": "commuter",
+              "meaningJa": "通勤客"
+            },
+            {
+              "term": "pilot program",
+              "meaningJa": "試行プログラム、試験運用"
+            }
+          ]
+        },
+        {
+          "id": "m02-q162",
+          "number": 162,
+          "stem": "Who does not have to pay the bicycle reservation fee?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Passengers traveling on weekends"
+            },
+            {
+              "id": "B",
+              "text": "Riders who sit in the quiet car"
+            },
+            {
+              "id": "C",
+              "text": "Passengers with a monthly pass"
+            },
+            {
+              "id": "D",
+              "text": "Employees of Alderway Rail"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s07-d1-g2",
+              "keyPoint": "although monthly pass holders may book a space at no extra charge."
+            }
+          ],
+          "explanationJa": "第2段落に、自転車ラックの予約料は3ドルだが、月間定期券の保有者（monthly pass holders）は追加料金なしで予約できると明記されています。",
+          "translationJa": {
+            "text": "自転車の予約料を支払わなくてよいのは誰ですか。",
+            "choices": {
+              "A": "週末に利用する乗客",
+              "B": "静粛車両に乗車する乗客",
+              "C": "月間定期券を持つ乗客",
+              "D": "アルダーウェイ鉄道の従業員"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "週末利用による料金免除についての記述は本文になく、曜日ではなく定期券の有無で決まります。",
+            "B": "静粛車両は先頭車両のルールに関する施策であり、自転車予約料の免除条件とは無関係です。",
+            "C": "monthly pass holders may book a space at no extra charge の言い換えとして正確に一致します。",
+            "D": "鉄道会社の従業員に対する無料特典や割引については記事内で一切触れられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "on board",
+              "meaningJa": "車内に、乗車して"
+            },
+            {
+              "term": "at no extra charge",
+              "meaningJa": "追加料金なしで"
+            },
+            {
+              "term": "rack",
+              "meaningJa": "（自転車などの）置き台、ラック"
+            }
+          ]
+        },
+        {
+          "id": "m02-q163",
+          "number": 163,
+          "stem": "What will Alderway Rail do at the end of December?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Add more trains to the Brookhaven–Millford line"
+            },
+            {
+              "id": "B",
+              "text": "Purchase additional bicycle racks for all cars"
+            },
+            {
+              "id": "C",
+              "text": "Survey residents about new station locations"
+            },
+            {
+              "id": "D",
+              "text": "Decide whether to continue the services permanently"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s07-d1-g3",
+              "keyPoint": "The pilot program will run through December 31, at which point Alderway Rail will review ridership data and passenger feedback to decide whether to make the services permanent."
+            }
+          ],
+          "explanationJa": "第3段落に、試行プログラムは12月31日まで続き、その時点で利用者データと乗客の意見を検討してサービスを恒久化するかどうかを決めると書かれています。",
+          "translationJa": {
+            "text": "アルダーウェイ鉄道は12月末に何をする予定ですか。",
+            "choices": {
+              "A": "ブルックヘイブン〜ミルフォード線に列車を増発する",
+              "B": "全車両用に自転車ラックを追加購入する",
+              "C": "新しい駅の場所について住民にアンケートを行う",
+              "D": "サービスを恒久的に続けるかどうかを決定する"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "列車の増発に関する予定は述べられておらず、試行中の2サービスの継続可否を判断します。",
+            "B": "1列車あたり12台分のラックがあると書かれていますが、全車両への追加購入予定はありません。",
+            "C": "乗客の意見を確認するとはありますが、新しい駅の場所に関するアンケートではありません。",
+            "D": "decide whether to make the services permanent と意味が一致する正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "initiative",
+              "meaningJa": "新しい取り組み、施策"
+            },
+            {
+              "term": "ridership",
+              "meaningJa": "利用者数、乗客数"
+            },
+            {
+              "term": "permanent",
+              "meaningJa": "恒久的な、永続的な"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s08",
+      "part": 7,
+      "setting": "ケータリング会社の4人のスタッフによるオンラインチャット。屋外レセプション会場の電源トラブルとメニュー変更に対応する。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Bramble & Sage Catering"
+        },
+        {
+          "type": "person",
+          "value": "Nadia Okafor / Devon Park / Claire Morales / Hiroshi Tanabe"
+        },
+        {
+          "type": "place",
+          "value": "Harborview Terrace（屋外レセプション会場）"
+        },
+        {
+          "type": "time",
+          "value": "2:08 P.M.〜2:19 P.M.（チャット時刻）/ 5:00 P.M.（開宴）"
+        },
+        {
+          "type": "content",
+          "value": "東側の電源コンセントが故障→延長コードはTanabeが持参→温かいスープを冷製ガスパチョに変更→Parkが顧客に連絡"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s08-d1",
+          "type": "chat",
+          "header": "Bramble & Sage Catering — Event Ops Chat",
+          "headerTranslationJa": "ブランブル＆セージ・ケータリング — イベント運営チャット",
+          "segments": [
+            {
+              "id": "m02-p7-s08-d1-g1",
+              "text": "Nadia Okafor (2:08 P.M.): Hi team, I just arrived at Harborview Terrace to check the setup area for tonight's 5:00 P.M. reception. Two of the electrical outlets along the east patio wall aren't working.",
+              "translationJa": "ナディア・オカフォー（14:08）：皆さんこんにちは。今夜17時からのレセプションの設営場所を確認するため、ハーバービュー・テラスに到着しました。東側パティオの壁沿いにある電源コンセントのうち2つが使えません。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g2",
+              "text": "Devon Park (2:10 P.M.): That's a problem—we were planning to plug the soup warmers and coffee urns in over there. Did the venue manager say when an electrician can look at them?",
+              "translationJa": "デヴォン・パーク（14:10）：それは困りましたね。そこにスープウォーマーとコーヒーサーバーをつなぐ予定でした。会場の責任者は、電気工事士がいつ見に来られると言っていましたか。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g3",
+              "text": "Nadia Okafor (2:12 P.M.): Not until tomorrow morning. The outlets on the north side work fine, though, so we can run heavy-duty extension cords from there if we have enough.",
+              "translationJa": "ナディア・オカフォー（14:12）：明日の朝まで無理だそうです。ただ、北側のコンセントは問題なく使えるので、十分な数があればそこから業務用の延長コードを引けます。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g4",
+              "text": "Hiroshi Tanabe (2:14 P.M.): I'm still at our warehouse loading the van. I've got it covered. I'll pack four 50-foot outdoor cords before I head over.",
+              "translationJa": "ヒロシ・タナベ（14:14）：僕はまだ倉庫でバンに荷物を積んでいるところです。任せてください。そちらへ向かう前に、50フィートの屋外用延長コードを4本積んでいきます。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g5",
+              "text": "Claire Morales (2:16 P.M.): Thanks, Hiroshi! Even with the cords, running both the coffee urns and the soup warmers on one circuit might trip the breaker. Since it's warm outside today, what if we replace the hot tomato bisque with our chilled cucumber gazpacho?",
+              "translationJa": "クレア・モラレス（14:16）：ヒロシ、ありがとう！コードがあっても、コーヒーサーバーとスープウォーマーの両方を1つの回路につなぐとブレーカーが落ちるかもしれません。今日は外が暖かいので、温かいトマトビスクの代わりに冷製のきゅうりのガスパチョに変更するのはどうでしょう。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g6",
+              "text": "Devon Park (2:17 P.M.): Smart idea. Do we already have enough gazpacho prepared in the kitchen?",
+              "translationJa": "デヴォン・パーク（14:17）：いい考えですね。キッチンにガスパチョはすでに十分な量が用意してありますか。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g7",
+              "text": "Claire Morales (2:18 P.M.): Yes, we made an extra batch this morning. I can pack it in insulated coolers right now.",
+              "translationJa": "クレア・モラレス（14:18）：はい、今朝多めに作りました。今すぐ保冷クーラーに詰められます。"
+            },
+            {
+              "id": "m02-p7-s08-d1-g8",
+              "text": "Devon Park (2:19 P.M.): Great. I'll call the client right away to make sure they're okay with the swap.",
+              "translationJa": "デヴォン・パーク（14:19）：素晴らしい。クライアントに今すぐ電話して、メニューの差し替えで問題ないか確認します。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q164",
+          "number": 164,
+          "stem": "What problem does Ms. Okafor report?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The reception has been moved indoors."
+            },
+            {
+              "id": "B",
+              "text": "Some electrical outlets at the venue are not working."
+            },
+            {
+              "id": "C",
+              "text": "The delivery van has been delayed in traffic."
+            },
+            {
+              "id": "D",
+              "text": "The venue manager has not unlocked the patio."
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s08-d1-g1",
+              "keyPoint": "Two of the electrical outlets along the east patio wall aren't working."
+            }
+          ],
+          "explanationJa": "14:08の発言でオカフォー氏は、東側パティオの壁沿いにある電源コンセントのうち2つが使えないと報告しています。",
+          "translationJa": {
+            "text": "オカフォー氏はどのような問題を報告していますか。",
+            "choices": {
+              "A": "レセプションが屋内に変更されたこと",
+              "B": "会場の一部の電源コンセントが使えないこと",
+              "C": "配送バンが渋滞で遅れていること",
+              "D": "会場の責任者がパティオの鍵を開けていないこと"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "屋外が暖かいという発言もあり、レセプションを屋内に移すという記述はありません。",
+            "B": "東側パティオの壁沿いのコンセント2つが故障しているという最初の報告と一致します。",
+            "C": "タナベ氏はまだ倉庫で積み込み中であり、渋滞による遅延については書かれていません。",
+            "D": "オカフォー氏はすでにパティオの電源を確認できており、鍵が開いていないという事実はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "electrical outlet",
+              "meaningJa": "電源コンセント"
+            },
+            {
+              "term": "patio",
+              "meaningJa": "パティオ、中庭・テラス"
+            },
+            {
+              "term": "heavy-duty",
+              "meaningJa": "業務用の、耐久性の高い"
+            }
+          ]
+        },
+        {
+          "id": "m02-q165",
+          "number": 165,
+          "stem": "At 2:14 P.M., what does Mr. Tanabe mean when he writes, \"I've got it covered\"?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "He will bring the needed extension cords."
+            },
+            {
+              "id": "B",
+              "text": "He has already repaired the broken outlets."
+            },
+            {
+              "id": "C",
+              "text": "He will pay for an electrician to visit."
+            },
+            {
+              "id": "D",
+              "text": "He has covered the food tables for the reception."
+            }
+          ],
+          "answerId": "A",
+          "skill": "発言意図",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s08-d1-g3",
+              "keyPoint": "we can run heavy-duty extension cords from there if we have enough."
+            },
+            {
+              "ref": "m02-p7-s08-d1-g4",
+              "keyPoint": "I've got it covered. I'll pack four 50-foot outdoor cords before I head over."
+            }
+          ],
+          "explanationJa": "オカフォー氏が「十分な数があれば業務用の延長コードを引ける」と述べた直後に、タナベ氏が \"I've got it covered.\"（任せてください）と続け、50フィートの屋外用コードを4本積んでいくと答えています。",
+          "translationJa": {
+            "text": "14:14にタナベ氏が「I've got it covered」と書いたのはどういう意味ですか。",
+            "choices": {
+              "A": "必要な延長コードを自分が持参するということ",
+              "B": "故障したコンセントをすでに修理したということ",
+              "C": "電気工事士の出張費を自分が支払うということ",
+              "D": "レセプション用の料理テーブルにカバーをかけたということ"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "直前の延長コードが足りるかという話を受け、自分が4本積んで持っていくと引き受ける意図です。",
+            "B": "タナベ氏はまだ倉庫におり、コンセントの修理は翌朝までできないと述べられています。",
+            "C": "電気工事士の費用負担についての話題はチャット全体を通して出てきません。",
+            "D": "cover を文字通り「覆う」と誤解させるひっかけで、ここでは「手配・対応を引き受ける」の意味です。"
+          },
+          "vocabulary": [
+            {
+              "term": "have it covered",
+              "meaningJa": "（対応・手配を）引き受ける、任せておく"
+            },
+            {
+              "term": "extension cord",
+              "meaningJa": "延長コード"
+            },
+            {
+              "term": "head over",
+              "meaningJa": "（そちらへ）向かう"
+            }
+          ]
+        },
+        {
+          "id": "m02-q166",
+          "number": 166,
+          "stem": "What does Ms. Morales suggest doing?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Canceling the coffee service for the event"
+            },
+            {
+              "id": "B",
+              "text": "Postponing the reception until tomorrow"
+            },
+            {
+              "id": "C",
+              "text": "Serving a cold soup instead of a hot one"
+            },
+            {
+              "id": "D",
+              "text": "Renting a backup generator from the venue"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s08-d1-g5",
+              "keyPoint": "what if we replace the hot tomato bisque with our chilled cucumber gazpacho?"
+            }
+          ],
+          "explanationJa": "14:16の発言でモラレス氏は、ブレーカーが落ちるのを防ぐため、温かいトマトビスクの代わりに冷製のきゅうりのガスパチョを出してはどうかと提案しています。",
+          "translationJa": {
+            "text": "モラレス氏は何をすることを提案していますか。",
+            "choices": {
+              "A": "イベントでのコーヒー提供を取りやめること",
+              "B": "レセプションを明日まで延期すること",
+              "C": "温かいスープの代わりに冷たいスープを提供すること",
+              "D": "会場から予備の発電機を借りること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "コーヒーサーバーとスープウォーマーの両方をつなぐ懸念は述べていますが、コーヒーを中止する提案ではありません。",
+            "B": "電気工事士が来るのは翌朝ですが、レセプション自体を延期するという提案はありません。",
+            "C": "hot tomato bisque を chilled cucumber gazpacho に替えるという提案の言い換えとして一致します。",
+            "D": "予備の発電機を借りるという案は誰の発言にも登場しません。"
+          },
+          "vocabulary": [
+            {
+              "term": "trip the breaker",
+              "meaningJa": "ブレーカーを落とす"
+            },
+            {
+              "term": "chilled",
+              "meaningJa": "冷やした、冷製の"
+            },
+            {
+              "term": "insulated cooler",
+              "meaningJa": "保冷クーラーボックス"
+            }
+          ]
+        },
+        {
+          "id": "m02-q167",
+          "number": 167,
+          "stem": "What will Mr. Park most likely do next?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Pack the gazpacho into coolers"
+            },
+            {
+              "id": "B",
+              "text": "Drive to the warehouse to pick up cords"
+            },
+            {
+              "id": "C",
+              "text": "Check the north patio electrical outlets"
+            },
+            {
+              "id": "D",
+              "text": "Contact the client about the menu change"
+            }
+          ],
+          "answerId": "D",
+          "skill": "次の行動",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s08-d1-g8",
+              "keyPoint": "I'll call the client right away to make sure they're okay with the swap."
+            }
+          ],
+          "explanationJa": "最後の14:19の発言でパーク氏は「今すぐクライアントに電話して、メニューの差し替えで問題ないか確認する」と述べています。",
+          "translationJa": {
+            "text": "パーク氏は次に何をする可能性が最も高いですか。",
+            "choices": {
+              "A": "ガスパチョをクーラーに詰める",
+              "B": "コードを取りに倉庫へ車で行く",
+              "C": "北側パティオの電源コンセントを確認する",
+              "D": "メニュー変更についてクライアントに連絡する"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ガスパチョを保冷クーラーに詰めると言っているのはモラレス氏であり、パーク氏ではありません。",
+            "B": "倉庫で延長コードを積み込むのはタナベ氏であり、パーク氏の担当ではありません。",
+            "C": "北側のコンセントが使えることはすでにオカフォー氏が確認済みです。",
+            "D": "call the client right away to make sure they're okay with the swap と一致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "batch",
+              "meaningJa": "（料理などの）1回分のまとまり"
+            },
+            {
+              "term": "swap",
+              "meaningJa": "交換、差し替え"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s09",
+      "part": 7,
+      "setting": "家電・生活用品メーカーのプレスリリース。初の修理・再生工房の開設と下取りクレジット制度を発表。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Solara Home Goods"
+        },
+        {
+          "type": "person",
+          "value": "Marcus Lindqvist（最高サステナビリティ責任者）"
+        },
+        {
+          "type": "date",
+          "value": "May 14（発表日）/ June 2（開所日）"
+        },
+        {
+          "type": "place",
+          "value": "Cedarburg"
+        },
+        {
+          "type": "amount",
+          "value": "修理技術者15名採用 / 下取りで20%ストアクレジット"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s09-d1",
+          "type": "press_release",
+          "header": "FOR IMMEDIATE RELEASE — May 14",
+          "headerTranslationJa": "報道発表資料 — 5月14日",
+          "title": "Solara Home Goods to Open First Repair and Refurbish Workshop",
+          "titleTranslationJa": "ソララ・ホームグッズ、初の修理・再生工房を開設へ",
+          "segments": [
+            {
+              "id": "m02-p7-s09-d1-g1",
+              "text": "CEDARBURG — Solara Home Goods announced today that it will open its first dedicated repair and refurbish workshop in Cedarburg on June 2. The 6,000-square-foot facility will service small kitchen appliances such as blenders, espresso makers, and toaster ovens manufactured by the company. — [1] —.",
+              "translationJa": "シダーバーグ — ソララ・ホームグッズは本日、6月2日にシダーバーグで同社初となる専用の修理・再生工房を開設すると発表した。6,000平方フィートのこの施設では、同社製のブレンダー、エスプレッソメーカー、トースターオーブンなどの小型キッチン家電の修理を行う。— [1] —"
+            },
+            {
+              "id": "m02-p7-s09-d1-g2",
+              "text": "The company has hired fifteen certified technicians to staff the workshop and plans to stock replacement parts for models sold over the past ten years. — [2] —. Customers can schedule a drop-off appointment through the Solara Web site to receive a cost estimate within two business days. — [3] —.",
+              "translationJa": "同社は工房のスタッフとして認定技術者15名を採用しており、過去10年間に販売されたモデルの交換部品を常備する予定である。— [2] — 顧客はソララのウェブサイトから持ち込み予約をすれば、2営業日以内に見積もりを受け取ることができる。— [3] —"
+            },
+            {
+              "id": "m02-p7-s09-d1-g3",
+              "text": "\"Extending the life of everyday appliances reduces waste and saves our customers money,\" said Chief Sustainability Officer Marcus Lindqvist. \"When an item cannot be repaired economically, customers may trade it in for a 20 percent credit toward a replacement Solara product, and we will recycle the components responsibly.\" — [4] —.",
+              "translationJa": "「日常使いの家電の寿命を延ばすことは、廃棄物を減らし、お客様の費用節約にもつながります」と最高サステナビリティ責任者のマーカス・リンドクヴィスト氏は述べた。「経済的に修理が難しい場合は、対象製品を下取りに出していただければ、ソララの代替製品購入時に使える20％のストアクレジットをお渡しし、部品は責任を持ってリサイクルします。」— [4] —"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q168",
+          "number": 168,
+          "stem": "What is announced in the press release?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The launch of a new line of espresso makers"
+            },
+            {
+              "id": "B",
+              "text": "The opening of a new appliance repair facility"
+            },
+            {
+              "id": "C",
+              "text": "The relocation of the company's headquarters"
+            },
+            {
+              "id": "D",
+              "text": "A recall of kitchen appliances sold ten years ago"
+            }
+          ],
+          "answerId": "B",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s09-d1-g1",
+              "keyPoint": "Solara Home Goods announced today that it will open its first dedicated repair and refurbish workshop in Cedarburg on June 2."
+            }
+          ],
+          "explanationJa": "見出しと第1段落で、ソララ・ホームグッズが6月2日にシダーバーグで初の修理・再生工房を開設することが発表されています。",
+          "translationJa": {
+            "text": "このプレスリリースでは何が発表されていますか。",
+            "choices": {
+              "A": "新しいエスプレッソメーカーのシリーズ発売",
+              "B": "新しい家電修理施設の開設",
+              "C": "同社本社の移転",
+              "D": "10年前に販売されたキッチン家電のリコール"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "エスプレッソメーカーは修理対象の例として挙げられているだけで、新シリーズの発売ではありません。",
+            "B": "初の専用修理・再生工房を開設するという発表内容と正確に一致します。",
+            "C": "シダーバーグに工房を開くという内容であり、本社の移転については書かれていません。",
+            "D": "過去10年間に販売されたモデルの交換部品を常備するとあり、リコールの発表ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "dedicated",
+              "meaningJa": "専用の"
+            },
+            {
+              "term": "refurbish",
+              "meaningJa": "再生する、整備し直す"
+            },
+            {
+              "term": "appliance",
+              "meaningJa": "家電製品"
+            }
+          ]
+        },
+        {
+          "id": "m02-q169",
+          "number": 169,
+          "stem": "According to the press release, what can customers receive if their appliance cannot be repaired economically?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A credit toward a future Solara purchase"
+            },
+            {
+              "id": "B",
+              "text": "A full cash refund for the original item"
+            },
+            {
+              "id": "C",
+              "text": "A free loaner appliance for two weeks"
+            },
+            {
+              "id": "D",
+              "text": "A complimentary home delivery service"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s09-d1-g3",
+              "keyPoint": "When an item cannot be repaired economically, customers may trade it in for a 20 percent credit toward a replacement Solara product"
+            }
+          ],
+          "explanationJa": "第3段落に、経済的に修理できない場合は下取りに出すことで、ソララの代替製品購入に使える20％のクレジットを受け取れると明記されています。",
+          "translationJa": {
+            "text": "プレスリリースによると、家電が経済的に修理できない場合、顧客は何を受け取ることができますか。",
+            "choices": {
+              "A": "今後のソララ製品購入に使えるクレジット",
+              "B": "元の製品の全額現金払い戻し",
+              "C": "2週間の無料代替機の貸し出し",
+              "D": "無料の自宅配送サービス"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "20 percent credit toward a replacement Solara product の言い換えとして一致します。",
+            "B": "全額現金払い戻しではなく、代替製品購入時に使える20％のストアクレジットです。",
+            "C": "修理中の代替機貸し出しについての記載は本文にありません。",
+            "D": "無料の自宅配送サービスについての記述はプレスリリース内に見当たりません。"
+          },
+          "vocabulary": [
+            {
+              "term": "economically",
+              "meaningJa": "経済的に、採算が合う形で"
+            },
+            {
+              "term": "trade in",
+              "meaningJa": "〜を下取りに出す"
+            },
+            {
+              "term": "component",
+              "meaningJa": "部品、構成要素"
+            }
+          ]
+        },
+        {
+          "id": "m02-q170",
+          "number": 170,
+          "stem": "Which of the following is NOT mentioned about the Cedarburg workshop?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Its total floor area"
+            },
+            {
+              "id": "B",
+              "text": "The number of technicians hired"
+            },
+            {
+              "id": "C",
+              "text": "The turnaround time for repair estimates"
+            },
+            {
+              "id": "D",
+              "text": "A home pickup service for broken items"
+            }
+          ],
+          "answerId": "D",
+          "skill": "NOT問題",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s09-d1-g1",
+              "keyPoint": "The 6,000-square-foot facility"
+            },
+            {
+              "ref": "m02-p7-s09-d1-g2",
+              "keyPoint": "hired fifteen certified technicians ... receive a cost estimate within two business days."
+            }
+          ],
+          "explanationJa": "床面積（6,000平方フィート）、採用された技術者数（15名）、見積もりの所要日数（2営業日以内）はいずれも明記されていますが、自宅への引き取りサービスについては触れられていません。",
+          "translationJa": {
+            "text": "シダーバーグの工房について言及されていないのは次のうちどれですか。",
+            "choices": {
+              "A": "総床面積",
+              "B": "採用された技術者の人数",
+              "C": "修理見積もりの所要時間",
+              "D": "故障品の自宅引き取りサービス"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "第1段落に 6,000-square-foot facility と総床面積が明記されているため誤りです。",
+            "B": "第2段落に fifteen certified technicians と採用人数が明記されているため誤りです。",
+            "C": "第2段落に within two business days と見積もりの所要日数が書かれているため誤りです。",
+            "D": "持ち込み予約（drop-off appointment）のみが記載されており、自宅引き取りサービスは言及されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "turnaround time",
+              "meaningJa": "処理・対応にかかる所要時間"
+            },
+            {
+              "term": "drop-off appointment",
+              "meaningJa": "持ち込み予約"
+            },
+            {
+              "term": "cost estimate",
+              "meaningJa": "費用の見積もり"
+            }
+          ]
+        },
+        {
+          "id": "m02-q171",
+          "number": 171,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Walk-in customers are also welcome, though wait times may be longer on weekends.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "C",
+          "skill": "文挿入",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m02-p7-s09-d1-g2",
+              "keyPoint": "Customers can schedule a drop-off appointment through the Solara Web site to receive a cost estimate within two business days. — [3] —."
+            }
+          ],
+          "explanationJa": "挿入文は「予約なしの来店客も歓迎だが、週末は待ち時間が長くなる場合がある」という内容です。直前でウェブサイトからの持ち込み予約（drop-off appointment）について説明している [3] の位置に入れると、also の対比が自然につながります。",
+          "translationJa": {
+            "text": "次の文は、[1]〜[4] のうちどの位置に入れるのが最も適切ですか。\n「予約なしでお越しのお客様も歓迎ですが、週末は待ち時間が長くなる場合があります。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1] の前は工房の開設と対象家電の説明であり、予約の有無に触れていないため also が不自然です。",
+            "B": "[2] の前は技術者の採用と交換部品の在庫の話であり、来店方法の話題にはまだ入っていません。",
+            "C": "[3] の直前でウェブサイトでの持ち込み予約が説明されているため、予約なしの来店客を補足する位置として最適です。",
+            "D": "[4] は責任者の引用（下取りとリサイクル）の直後であり、予約と来店方法の話題から離れています。"
+          },
+          "vocabulary": [
+            {
+              "term": "walk-in customer",
+              "meaningJa": "予約なしで来店する客"
+            },
+            {
+              "term": "stock",
+              "meaningJa": "〜を在庫として備える"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m02-p7-s10",
+      "part": 7,
+      "setting": "バイオ研究所の施設管理者から全研究スタッフ宛ての社内メール。B棟の空調・空気ろ過設備の改修工事に伴うサンプル移動と入館制限の案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Crestline BioLabs"
+        },
+        {
+          "type": "person",
+          "value": "Elena Vasquez（施設管理者）/ Omar Haddad（安全管理担当）"
+        },
+        {
+          "type": "date",
+          "value": "July 18（送信日）/ July 23 5:00 P.M.（サンプル移動期限）/ July 25–27（工事期間）/ July 28 7:00 A.M.（通常再開）"
+        },
+        {
+          "type": "place",
+          "value": "Building B（工事対象）/ Building A, Room 104（仮設低温保管室）"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m02-p7-s10-d1",
+          "type": "email",
+          "header": "To: All Laboratory Staff\nFrom: Elena Vasquez, Facilities Manager\nDate: July 18\nSubject: Scheduled HVAC Upgrade in Building B",
+          "headerTranslationJa": "宛先：全研究スタッフ\n差出人：エレナ・バスケス（施設管理者）\n日付：7月18日\n件名：B棟における空調設備改修工事の予定",
+          "segments": [
+            {
+              "id": "m02-p7-s10-d1-g1",
+              "text": "Dear Colleagues,",
+              "translationJa": "同僚の皆さま"
+            },
+            {
+              "id": "m02-p7-s10-d1-g2",
+              "text": "As part of our annual infrastructure plan, contractors will upgrade the heating, ventilation, and air-filtration system in Building B from Friday, July 25, through Sunday, July 27. — [1] —. During this period, climate control in all Building B laboratories will be offline.",
+              "translationJa": "年次インフラ計画の一環として、7月25日（金）から7月27日（日）まで、施工業者がB棟の暖房・換気・空気ろ過システムの改修工事を行います。— [1] — この期間中、B棟内の全実験室の空調管理は停止します。"
+            },
+            {
+              "id": "m02-p7-s10-d1-g3",
+              "text": "Because room temperatures may fluctuate significantly, staff members must label and transfer any temperature-sensitive samples to the temporary cold-storage units in Building A, Room 104, no later than 5:00 P.M. on Wednesday, July 23. — [2] —. Carts and thermal containers are available at the Building B supply desk.",
+              "translationJa": "室温が大きく変動する可能性があるため、スタッフの皆さまは温度変化に敏感なサンプルにラベルを貼り、7月23日（水）午後5時までにA棟104号室の仮設低温保管庫へ移動してください。— [2] — 台車と保冷容器はB棟の備品受付で利用できます。"
+            },
+            {
+              "id": "m02-p7-s10-d1-g4",
+              "text": "For safety reasons, standard employee badges will not unlock Building B doors while the contractors are working. — [3] —. If you require brief escorted entry to retrieve essential equipment during the weekend, please contact Safety Coordinator Omar Haddad at extension 4120 before July 24. — [4] —.",
+              "translationJa": "安全上の理由から、施工業者の作業中は通常の社員証でB棟のドアを解錠できません。— [3] — 週末にどうしても必要な機器を取り出すため、付き添い付きで短時間の入館が必要な場合は、7月24日までに安全管理担当のオマル・ハダッド（内線4120）へご連絡ください。— [4] —"
+            },
+            {
+              "id": "m02-p7-s10-d1-g5",
+              "text": "Thank you for your cooperation,\nElena Vasquez\nFacilities Manager, Crestline BioLabs",
+              "translationJa": "ご協力ありがとうございます。\nエレナ・バスケス\nクレストライン・バイオラボ 施設管理者"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m02-q172",
+          "number": 172,
+          "stem": "Why did Ms. Vasquez send the e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To announce the hiring of a new safety coordinator"
+            },
+            {
+              "id": "B",
+              "text": "To request feedback on the annual infrastructure plan"
+            },
+            {
+              "id": "C",
+              "text": "To inform staff about upcoming maintenance work"
+            },
+            {
+              "id": "D",
+              "text": "To report an unexpected power outage in Building A"
+            }
+          ],
+          "answerId": "C",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s10-d1-g2",
+              "keyPoint": "contractors will upgrade the heating, ventilation, and air-filtration system in Building B from Friday, July 25, through Sunday, July 27."
+            }
+          ],
+          "explanationJa": "件名と第1段落で、7月25日〜27日にB棟で予定されている空調・空気ろ過システムの改修工事と、それに伴う注意点（サンプル移動・入館制限）を全研究スタッフに知らせるためのメールであることが分かります。",
+          "translationJa": {
+            "text": "バスケス氏はなぜこのメールを送りましたか。",
+            "choices": {
+              "A": "新しい安全管理担当者の採用を発表するため",
+              "B": "年次インフラ計画への意見を求めるため",
+              "C": "予定されている保守改修工事についてスタッフに知らせるため",
+              "D": "A棟での予期せぬ停電を報告するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "オマル・ハダッド氏は既存の安全管理担当者として連絡先に挙がっているだけで、新採用の発表ではありません。",
+            "B": "年次インフラ計画の一環であることは述べられていますが、意見募集が目的ではありません。",
+            "C": "B棟の空調設備改修工事の予定と準備事項を周知するというメールの目的と一致します。",
+            "D": "予定されたB棟の改修工事の案内であり、A棟での予期せぬ停電ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "ventilation",
+              "meaningJa": "換気"
+            },
+            {
+              "term": "climate control",
+              "meaningJa": "空調管理、温度・湿度管理"
+            },
+            {
+              "term": "fluctuate",
+              "meaningJa": "変動する"
+            }
+          ]
+        },
+        {
+          "id": "m02-q173",
+          "number": 173,
+          "stem": "What are staff members asked to do by July 23?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Return borrowed carts to the supply desk"
+            },
+            {
+              "id": "B",
+              "text": "Move temperature-sensitive materials to another building"
+            },
+            {
+              "id": "C",
+              "text": "Update their employee badges at the security office"
+            },
+            {
+              "id": "D",
+              "text": "Submit a list of equipment stored in Building B"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s10-d1-g3",
+              "keyPoint": "staff members must label and transfer any temperature-sensitive samples to the temporary cold-storage units in Building A, Room 104, no later than 5:00 P.M. on Wednesday, July 23."
+            }
+          ],
+          "explanationJa": "第2段落に、温度変化に敏感なサンプルにラベルを貼り、7月23日（水）午後5時までにA棟104号室の仮設低温保管庫へ移動するよう指示されています。",
+          "translationJa": {
+            "text": "スタッフは7月23日までに何をするよう求められていますか。",
+            "choices": {
+              "A": "借りた台車を備品受付に返却すること",
+              "B": "温度に敏感な試料を別の建物へ移動すること",
+              "C": "警備室で社員証を更新すること",
+              "D": "B棟に保管されている機器のリストを提出すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "台車はB棟の備品受付で利用できると書いてありますが、7月23日までの返却指示はありません。",
+            "B": "temperature-sensitive samples を Building A へ移すという指示の言い換えとして一致します。",
+            "C": "工事中は通常の社員証で解錠できないという説明であり、社員証の更新手続きではありません。",
+            "D": "機器リストの提出についてはメール内で一切求められていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "temperature-sensitive",
+              "meaningJa": "温度変化に敏感な"
+            },
+            {
+              "term": "cold-storage unit",
+              "meaningJa": "低温保管庫"
+            },
+            {
+              "term": "thermal container",
+              "meaningJa": "保冷容器"
+            }
+          ]
+        },
+        {
+          "id": "m02-q174",
+          "number": 174,
+          "stem": "Who should employees contact if they need to enter Building B during the upgrade?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Mr. Haddad"
+            },
+            {
+              "id": "B",
+              "text": "Ms. Vasquez"
+            },
+            {
+              "id": "C",
+              "text": "The Building B supply desk"
+            },
+            {
+              "id": "D",
+              "text": "The HVAC contractors"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m02-p7-s10-d1-g4",
+              "keyPoint": "If you require brief escorted entry to retrieve essential equipment during the weekend, please contact Safety Coordinator Omar Haddad at extension 4120 before July 24."
+            }
+          ],
+          "explanationJa": "第3段落に、週末の工事期間中に付き添い付きで短時間の入館が必要な場合は、7月24日までに安全管理担当のオマル・ハダッド氏（内線4120）へ連絡するよう書かれています。",
+          "translationJa": {
+            "text": "改修工事中にB棟へ入る必要がある場合、従業員は誰に連絡すべきですか。",
+            "choices": {
+              "A": "ハダッド氏",
+              "B": "バスケス氏",
+              "C": "B棟の備品受付",
+              "D": "空調の施工業者"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "安全管理担当のオマル・ハダッド氏へ連絡するよう明記されているため正解です。",
+            "B": "バスケス氏はメールの差出人（施設管理者）ですが、入館申請の連絡先には指定されていません。",
+            "C": "B棟の備品受付は台車や保冷容器を借りる場所であり、入館の連絡先ではありません。",
+            "D": "施工業者が作業を行うことは書かれていますが、従業員が直接連絡する先ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "escorted entry",
+              "meaningJa": "付き添い付きの入館"
+            },
+            {
+              "term": "retrieve",
+              "meaningJa": "〜を取り出す、回収する"
+            },
+            {
+              "term": "extension",
+              "meaningJa": "内線番号"
+            }
+          ]
+        },
+        {
+          "id": "m02-q175",
+          "number": 175,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Normal ventilation and badge access will resume at 7:00 A.M. on Monday, July 28.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "D",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m02-p7-s10-d1-g4",
+              "keyPoint": "please contact Safety Coordinator Omar Haddad at extension 4120 before July 24. — [4] —."
+            }
+          ],
+          "explanationJa": "挿入文は「通常の換気と社員証による入館は7月28日（月）午前7時に再開される」という内容です。換気（空調停止）と社員証による入館制限の両方が説明された後の [4] に置くと、工事完了後の再開日時を締めくくる文として最も自然です。",
+          "translationJa": {
+            "text": "次の文は、[1]〜[4] のうちどの位置に入れるのが最も適切ですか。\n「通常の換気および社員証による入館は、7月28日（月）午前7時に再開されます。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1] の時点では社員証による入館制限（badge access）についてまだ何も述べられていません。",
+            "B": "[2] はサンプル移動の段落内であり、社員証による入館制限の話題が出る前なので不適切です。",
+            "C": "[3] の直後に週末の特例入館の手順が続くため、ここで月曜日の再開を挟むと流れが途切れます。",
+            "D": "[4] は換気停止と入館制限・特例対応の説明がすべて終わった位置であり、再開日時の締めくくりとして最適です。"
+          },
+          "vocabulary": [
+            {
+              "term": "resume",
+              "meaningJa": "再開する"
+            },
+            {
+              "term": "badge access",
+              "meaningJa": "社員証（IDバッジ）による入館"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
