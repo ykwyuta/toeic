@@ -1,0 +1,1694 @@
+{
+  "part": 5,
+  "sets": [
+    {
+      "setId": "m03-p5",
+      "part": 5,
+      "setting": "独立した1文の空所補充30問。品詞・語法・時制・態・接続詞・前置詞・関係詞・代名詞・語彙をバランスよく分散。",
+      "passages": [],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q101",
+          "number": 101,
+          "stem": "Solis Solar Systems received widespread _____ for its affordable rooftop battery program.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "recognize"
+            },
+            {
+              "id": "B",
+              "text": "recognizable"
+            },
+            {
+              "id": "C",
+              "text": "recognition"
+            },
+            {
+              "id": "D",
+              "text": "recognizably"
+            }
+          ],
+          "answerId": "C",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q101:stem",
+              "keyPoint": "動詞 received の目的語として、形容詞 widespread の後ろに置く名詞 recognition が必要。"
+            }
+          ],
+          "explanationJa": "他動詞 received の目的語の位置にあり、直前に形容詞 widespread（幅広い）があるため、名詞が必要です。widespread recognition（幅広い評価・認知）を作る recognition が正解です。",
+          "translationJa": {
+            "text": "ソリス・ソーラー・システムズは、手頃な価格の屋根用バッテリー・プログラムで幅広い評価を受けました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "recognize は「認識する・評価する」という動詞の原形です。形容詞 widespread の後ろで received の目的語にはなれません。",
+            "B": "recognizable は「認識できる・見覚えのある」という形容詞です。形容詞 widespread の後ろに名詞を置かずに続けることはできません。",
+            "C": "recognition は「評価・認知・表彰」という不可算名詞です。widespread recognition で「幅広い評価」となり文意・構文に合います。",
+            "D": "recognizably は「はっきりと分かるほど」という副詞です。他動詞 received の目的語の位置には入らないため不適です。"
+          },
+          "vocabulary": [
+            {
+              "term": "widespread",
+              "meaningJa": "幅広い・広く行き渡った"
+            },
+            {
+              "term": "recognition",
+              "meaningJa": "評価・認知・表彰"
+            },
+            {
+              "term": "affordable",
+              "meaningJa": "手頃な価格の"
+            }
+          ]
+        },
+        {
+          "id": "m03-q102",
+          "number": 102,
+          "stem": "The shuttle bus to the convention center departs _____ the north entrance every fifteen minutes.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "from"
+            },
+            {
+              "id": "B",
+              "text": "until"
+            },
+            {
+              "id": "C",
+              "text": "during"
+            },
+            {
+              "id": "D",
+              "text": "without"
+            }
+          ],
+          "answerId": "A",
+          "skill": "前置詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q102:stem",
+              "keyPoint": "動詞 departs（出発する）と出発地点 the north entrance を結ぶ前置詞 from が適合。"
+            }
+          ],
+          "explanationJa": "動詞 departs（出発する）の後ろに出発地点を表す the north entrance（北口）が続いています。出発の起点を表す前置詞 from を選びます。",
+          "translationJa": {
+            "text": "コンベンションセンター行きのシャトルバスは、15分ごとに北口から出発します。"
+          },
+          "choiceExplanationsJa": {
+            "A": "from は「〜から」という起点を表す前置詞です。depart from ~ で「〜から出発する」という自然な表現になります。",
+            "B": "until は「〜までずっと」という期限を表す前置詞・接続詞です。場所を表す the north entrance の前には置けません。",
+            "C": "during は「〜の間に」という期間を表す前置詞です。場所の名詞句である the north entrance とは結び付きません。",
+            "D": "without は「〜なしで」という前置詞です。「北口なしで出発する」では文意が成立しません。"
+          },
+          "vocabulary": [
+            {
+              "term": "convention center",
+              "meaningJa": "コンベンションセンター・会議場"
+            },
+            {
+              "term": "depart",
+              "meaningJa": "出発する"
+            },
+            {
+              "term": "north entrance",
+              "meaningJa": "北口・北側入口"
+            }
+          ]
+        },
+        {
+          "id": "m03-q103",
+          "number": 103,
+          "stem": "Before submitting the expense report, employees should _____ that all receipts are attached.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "persuade"
+            },
+            {
+              "id": "B",
+              "text": "construct"
+            },
+            {
+              "id": "C",
+              "text": "occupy"
+            },
+            {
+              "id": "D",
+              "text": "verify"
+            }
+          ],
+          "answerId": "D",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q103:stem",
+              "keyPoint": "that節（すべての領収書が添付されていること）を目的語に取り、経費精算書提出前の確認を表す verify が適合。"
+            }
+          ],
+          "explanationJa": "経費精算書を提出する前に「すべての領収書が添付されていることを確認する」という文脈です。that節を目的語に取れる「確認する・確かめる」の意味の verify が正解です。",
+          "translationJa": {
+            "text": "経費精算書を提出する前に、従業員はすべての領収書が添付されていることを確認する必要があります。"
+          },
+          "choiceExplanationsJa": {
+            "A": "persuade は「説得する」という他動詞で、通常 persuade + 人 + to do / that節 の形を取ります。人なしで that節を直接続けることはできません。",
+            "B": "construct は「建設する・組み立てる」という動詞です。that節を目的語に取れず、領収書の確認という文脈にも合いません。",
+            "C": "occupy は「占める・占有する」という動詞です。that節を目的語に取る用法はなく、意味も通りません。",
+            "D": "verify は「〜を確かめる・確認する」という動詞で、verify that ~ の形で「〜であることを確認する」を表します。"
+          },
+          "vocabulary": [
+            {
+              "term": "expense report",
+              "meaningJa": "経費精算書"
+            },
+            {
+              "term": "verify",
+              "meaningJa": "確認する・検証する"
+            },
+            {
+              "term": "attach",
+              "meaningJa": "添付する・取り付ける"
+            }
+          ]
+        },
+        {
+          "id": "m03-q104",
+          "number": 104,
+          "stem": "Last Friday, Ms. Kowalski _____ a revised floor plan to the architectural review board.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "submits"
+            },
+            {
+              "id": "B",
+              "text": "submitted"
+            },
+            {
+              "id": "C",
+              "text": "will submit"
+            },
+            {
+              "id": "D",
+              "text": "submitting"
+            }
+          ],
+          "answerId": "B",
+          "skill": "時制・態",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q104:stem",
+              "keyPoint": "文頭に明確な過去を表す Last Friday があるため、過去形の submitted が必要。"
+            }
+          ],
+          "explanationJa": "文頭に Last Friday（先週の金曜日）という明確な過去の時点を表す語句があるため、動詞は過去形にします。したがって submitted が正解です。",
+          "translationJa": {
+            "text": "先週の金曜日、コワルスキー氏は改訂版の間取り図を建築審査委員会に提出しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "submits は現在形です。Last Friday という過去の特定の時点を表す副詞句とは時制が一致しません。",
+            "B": "submitted は過去形です。Last Friday に行われた過去の出来事を述べる本問の述語動詞として適切です。",
+            "C": "will submit は未来形です。過去の時点を示す Last Friday と矛盾します。",
+            "D": "submitting は現在分詞・動名詞であり、be動詞なしでは主語 Ms. Kowalski の述語動詞になれません。"
+          },
+          "vocabulary": [
+            {
+              "term": "revised",
+              "meaningJa": "改訂された・修正された"
+            },
+            {
+              "term": "floor plan",
+              "meaningJa": "間取り図・平面図"
+            },
+            {
+              "term": "review board",
+              "meaningJa": "審査委員会"
+            }
+          ]
+        },
+        {
+          "id": "m03-q105",
+          "number": 105,
+          "stem": "The new accounting software calculates quarterly tax deductions _____ than the previous version.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "more accurately"
+            },
+            {
+              "id": "B",
+              "text": "more accurate"
+            },
+            {
+              "id": "C",
+              "text": "accuracy"
+            },
+            {
+              "id": "D",
+              "text": "most accurately"
+            }
+          ],
+          "answerId": "A",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q105:stem",
+              "keyPoint": "動詞 calculates を修飾する副詞が必要で、後ろに than があるため比較級の more accurately を選ぶ。"
+            }
+          ],
+          "explanationJa": "空所は動詞 calculates（計算する）を修飾し、後ろに比較対象を導く than があります。そのため副詞の比較級である more accurately が正解です。",
+          "translationJa": {
+            "text": "新しい会計ソフトは、以前のバージョンよりも正確に四半期の税控除を計算します。"
+          },
+          "choiceExplanationsJa": {
+            "A": "more accurately は副詞 accurately の比較級です。動詞 calculates を修飾し、後ろの than と呼応します。",
+            "B": "more accurate は形容詞の比較級です。名詞を修飾する形であり、一般動詞 calculates を修飾できません。",
+            "C": "accuracy は「正確さ」という名詞です。calculates の目的語はすでに quarterly tax deductions があるため名詞は置けません。",
+            "D": "most accurately は最上級です。後ろに than があるため最上級ではなく比較級を使う必要があります。"
+          },
+          "vocabulary": [
+            {
+              "term": "quarterly",
+              "meaningJa": "四半期ごとの"
+            },
+            {
+              "term": "tax deduction",
+              "meaningJa": "税控除"
+            },
+            {
+              "term": "accurately",
+              "meaningJa": "正確に"
+            }
+          ]
+        },
+        {
+          "id": "m03-q106",
+          "number": 106,
+          "stem": "_____ the warehouse expansion is behind schedule, customer deliveries have not been delayed.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Despite"
+            },
+            {
+              "id": "B",
+              "text": "Because of"
+            },
+            {
+              "id": "C",
+              "text": "Although"
+            },
+            {
+              "id": "D",
+              "text": "Otherwise"
+            }
+          ],
+          "answerId": "C",
+          "skill": "接続詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q106:stem",
+              "keyPoint": "後ろに主語＋動詞（the warehouse expansion is ...）が続き、主節と逆接関係にあるため接続詞 Although が必要。"
+            }
+          ],
+          "explanationJa": "空所の後ろに the warehouse expansion is behind schedule という節（S+V）が続いています。「倉庫の拡張は予定より遅れているが、顧客への配送は遅れていない」という逆接関係なので、接続詞 Although が正解です。",
+          "translationJa": {
+            "text": "倉庫の拡張は予定より遅れていますが、顧客への配送は遅れていません。"
+          },
+          "choiceExplanationsJa": {
+            "A": "Despite は「〜にもかかわらず」という前置詞です。後ろには名詞句しか置けず、主語＋動詞の節は続けられません。",
+            "B": "Because of は「〜のために」という群前置詞です。節を導くことはできず、理由を表す意味も逆接の文脈に合いません。",
+            "C": "Although は「〜にもかかわらず」という従属接続詞です。後ろに節を取り、主節との逆接関係を正しく表します。",
+            "D": "Otherwise は「そうでなければ」という副詞です。2つの節を接続する働きを持たないため文頭に置いて節をつなげられません。"
+          },
+          "vocabulary": [
+            {
+              "term": "behind schedule",
+              "meaningJa": "予定より遅れて"
+            },
+            {
+              "term": "warehouse",
+              "meaningJa": "倉庫"
+            },
+            {
+              "term": "delay",
+              "meaningJa": "遅らせる・遅延させる"
+            }
+          ]
+        },
+        {
+          "id": "m03-q107",
+          "number": 107,
+          "stem": "Mr. Mansour asked the interns to organize the archive folders by _____ rather than waiting for assistance.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "they"
+            },
+            {
+              "id": "B",
+              "text": "themselves"
+            },
+            {
+              "id": "C",
+              "text": "their"
+            },
+            {
+              "id": "D",
+              "text": "them"
+            }
+          ],
+          "answerId": "B",
+          "skill": "代名詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q107:stem",
+              "keyPoint": "by + 再帰代名詞で「自力で・自分たちだけで」を表す慣用表現 by themselves が成立。"
+            }
+          ],
+          "explanationJa": "後ろに rather than waiting for assistance（助けを待つのではなく）とあることから、「自分たちだけで」という意味の by themselves を作る再帰代名詞 themselves が正解です。",
+          "translationJa": {
+            "text": "マンスール氏はインターンたちに、助けを待つのではなく自分たちだけでアーカイブ用フォルダを整理するよう頼みました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "they は主格の代名詞です。前置詞 by の目的語の位置には置けません。",
+            "B": "themselves は再帰代名詞です。by themselves で「自分たちだけで・独力で」という意味になり、the interns を正しく受けます。",
+            "C": "their は所有格です。後ろに修飾する名詞がないため単独では置けません。",
+            "D": "them は目的格ですが、by them とすると「彼らによって」という行為者を表してしまい、「自力で」という意味になりません。"
+          },
+          "vocabulary": [
+            {
+              "term": "by oneself",
+              "meaningJa": "自力で・ひとりで"
+            },
+            {
+              "term": "archive",
+              "meaningJa": "アーカイブ・保管記録"
+            },
+            {
+              "term": "assistance",
+              "meaningJa": "支援・手助け"
+            }
+          ]
+        },
+        {
+          "id": "m03-q108",
+          "number": 108,
+          "stem": "Crestline Marine issued a full _____ to every passenger whose ferry crossing was canceled due to high winds.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "departure"
+            },
+            {
+              "id": "B",
+              "text": "margin"
+            },
+            {
+              "id": "C",
+              "text": "vacancy"
+            },
+            {
+              "id": "D",
+              "text": "refund"
+            }
+          ],
+          "answerId": "D",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q108:stem",
+              "keyPoint": "強風でフェリーが欠航した乗客に対して issue a full ~（全額〜を発行する）と続くため refund が適合。"
+            }
+          ],
+          "explanationJa": "強風でフェリーの運航が中止になった乗客に対し、全額返金を行ったという文脈です。issue a full refund（全額返金する）という定番のコロケーションを作る refund が正解です。",
+          "translationJa": {
+            "text": "クレストライン・マリンは、強風によりフェリーの運航が欠航となったすべての乗客に全額返金を行いました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "departure は「出発」という意味の名詞です。issue a full departure という表現はなく、欠航時の対応に合いません。",
+            "B": "margin は「利ざや・余白」という名詞です。乗客に対して発行するものとして不自然です。",
+            "C": "vacancy は「空室・欠員」という名詞です。フェリー欠航の補償として発行する対象ではありません。",
+            "D": "refund は「返金・払い戻し」という名詞です。issue a full refund で「全額返金する」となり文意に合致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "issue a refund",
+              "meaningJa": "返金する"
+            },
+            {
+              "term": "ferry crossing",
+              "meaningJa": "フェリーの航行・渡航"
+            },
+            {
+              "term": "high winds",
+              "meaningJa": "強風"
+            }
+          ]
+        },
+        {
+          "id": "m03-q109",
+          "number": 109,
+          "stem": "Bramblewood Bakery sources its flour exclusively from _____ grain mills within fifty miles of the city.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "region"
+            },
+            {
+              "id": "B",
+              "text": "regionally"
+            },
+            {
+              "id": "C",
+              "text": "regional"
+            },
+            {
+              "id": "D",
+              "text": "regions"
+            }
+          ],
+          "answerId": "C",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q109:stem",
+              "keyPoint": "名詞句 grain mills（製粉所）を前から修飾する形容詞 regional が必要。"
+            }
+          ],
+          "explanationJa": "前置詞 from の後ろにある名詞句 grain mills（製粉所）を修飾する位置なので、形容詞が必要です。regional grain mills（地域の製粉所）を作る regional が正解です。",
+          "translationJa": {
+            "text": "ブランブルウッド・ベーカリーは、市から50マイル以内の地域の製粉所からのみ小麦粉を調達しています。"
+          },
+          "choiceExplanationsJa": {
+            "A": "region は「地域」という名詞です。region grain mills ではなく形容詞 regional を使って修飾するのが自然です。",
+            "B": "regionally は「地域的に」という副詞です。副詞は名詞 grain mills を直接修飾できません。",
+            "C": "regional は「地域の・地方の」という形容詞です。grain mills を修飾して「地域の製粉所」という自然な句を作ります。",
+            "D": "regions は複数形の名詞であり、別の名詞句 grain mills の前に置いて修飾語にすることはできません。"
+          },
+          "vocabulary": [
+            {
+              "term": "source",
+              "meaningJa": "（原材料などを）調達する"
+            },
+            {
+              "term": "exclusively",
+              "meaningJa": "専ら・〜だけから"
+            },
+            {
+              "term": "grain mill",
+              "meaningJa": "製粉所"
+            }
+          ]
+        },
+        {
+          "id": "m03-q110",
+          "number": 110,
+          "stem": "Dr. Horiuchi will remain on the advisory panel _____ the end of the clinical trial in November.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "through"
+            },
+            {
+              "id": "B",
+              "text": "upon"
+            },
+            {
+              "id": "C",
+              "text": "beside"
+            },
+            {
+              "id": "D",
+              "text": "against"
+            }
+          ],
+          "answerId": "A",
+          "skill": "前置詞",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-q110:stem",
+              "keyPoint": "動詞 remain（とどまる）と期限 the end of the clinical trial を結び、「〜の終わりまでずっと」を表す through が適合。"
+            }
+          ],
+          "explanationJa": "動詞 remain（とどまる・留任する）とともに使い、「11月の臨床試験の終わりまでずっと」という意味を表す前置詞 through が正解です。",
+          "translationJa": {
+            "text": "堀内博士は、11月の臨床試験の終了までずっと諮問委員会に留任します。"
+          },
+          "choiceExplanationsJa": {
+            "A": "through は時間に対して「〜の終わりまでずっと（〜を含めて）」を表す前置詞で、remain on the panel と自然に結び付きます。",
+            "B": "upon は「〜するとすぐに」を表す前置詞です。remain のような継続状態の終点を示す用途には合いません。",
+            "C": "beside は「〜のそばに」という位置を表す前置詞であり、時間を表す the end of the clinical trial には使えません。",
+            "D": "against は「〜に反対して・〜に対抗して」という前置詞で、留任期間を示す文脈に合いません。"
+          },
+          "vocabulary": [
+            {
+              "term": "advisory panel",
+              "meaningJa": "諮問委員会"
+            },
+            {
+              "term": "clinical trial",
+              "meaningJa": "臨床試験"
+            },
+            {
+              "term": "remain",
+              "meaningJa": "とどまる・留任する"
+            }
+          ]
+        },
+        {
+          "id": "m03-q111",
+          "number": 111,
+          "stem": "Halcyon Publishing is seeking an editor _____ experience includes managing technical manuals.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "who"
+            },
+            {
+              "id": "B",
+              "text": "whose"
+            },
+            {
+              "id": "C",
+              "text": "whom"
+            },
+            {
+              "id": "D",
+              "text": "which"
+            }
+          ],
+          "answerId": "B",
+          "skill": "関係詞",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q111:stem",
+              "keyPoint": "先行詞 an editor と後ろの名詞 experience を所有関係（その編集者の経験）で結ぶ所有格関係代名詞 whose が必要。"
+            }
+          ],
+          "explanationJa": "先行詞 an editor の後ろに名詞 experience（経験）が直接続いています。「技術マニュアルの管理を経験に含む（＝その経験に〜が含まれる）編集者」という意味にするため、所有格の関係代名詞 whose を選びます。",
+          "translationJa": {
+            "text": "ハルシオン出版は、技術マニュアルの管理経験を持つ編集者を探しています。"
+          },
+          "choiceExplanationsJa": {
+            "A": "who は主格の関係代名詞で、直後に動詞が続く必要があります。名詞 experience を直接修飾することはできません。",
+            "B": "whose は所有格の関係代名詞で、後ろに名詞 experience を伴い「その編集者の経験が〜」という関係を作ります。",
+            "C": "whom は目的格の関係代名詞です。後ろの節 includes managing technical manuals には目的語が揃っており、所有格が必要です。",
+            "D": "which は物を先行詞とする関係代名詞であり、人である an editor には使えず、所有格の働きもありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "seek",
+              "meaningJa": "探す・募集する"
+            },
+            {
+              "term": "technical manual",
+              "meaningJa": "技術マニュアル"
+            },
+            {
+              "term": "include",
+              "meaningJa": "含む"
+            }
+          ]
+        },
+        {
+          "id": "m03-q112",
+          "number": 112,
+          "stem": "Because the projector bulb failed unexpectedly, the presentation had to be postponed to a _____ date.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "dense"
+            },
+            {
+              "id": "B",
+              "text": "fluent"
+            },
+            {
+              "id": "C",
+              "text": "fragile"
+            },
+            {
+              "id": "D",
+              "text": "subsequent"
+            }
+          ],
+          "answerId": "D",
+          "skill": "語彙",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q112:stem",
+              "keyPoint": "postponed to a ~ date（後日に延期された）という文脈に合う「その後の・後日の」を表す subsequent が適合。"
+            }
+          ],
+          "explanationJa": "プロジェクターの電球が突然切れたため、プレゼンテーションを「後日に」延期せざるを得なかったという文脈です。a subsequent date（後日・その後の日程）を作る subsequent が正解です。",
+          "translationJa": {
+            "text": "プロジェクターの電球が予期せず切れてしまったため、プレゼンテーションは後日に延期せざるを得ませんでした。"
+          },
+          "choiceExplanationsJa": {
+            "A": "dense は「密集した・濃い」という形容詞です。日程（date）を修飾する語としては意味が合いません。",
+            "B": "fluent は「流暢な」という形容詞で、通常は言語能力に対して使います。date を修飾できません。",
+            "C": "fragile は「壊れやすい・もろい」という形容詞です。物理的な壊れやすさを表し、date には不適です。",
+            "D": "subsequent は「その後の・次の」という形容詞で、postponed to a subsequent date で「後日に延期された」となります。"
+          },
+          "vocabulary": [
+            {
+              "term": "unexpectedly",
+              "meaningJa": "予期せず・突然"
+            },
+            {
+              "term": "postpone",
+              "meaningJa": "延期する"
+            },
+            {
+              "term": "subsequent",
+              "meaningJa": "その後の・後日の"
+            }
+          ]
+        },
+        {
+          "id": "m03-q113",
+          "number": 113,
+          "stem": "Regular _____ of the heating ducts helps reduce energy costs during the winter months.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "maintenance"
+            },
+            {
+              "id": "B",
+              "text": "maintain"
+            },
+            {
+              "id": "C",
+              "text": "maintained"
+            },
+            {
+              "id": "D",
+              "text": "maintainable"
+            }
+          ],
+          "answerId": "A",
+          "skill": "品詞",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q113:stem",
+              "keyPoint": "形容詞 Regular の後ろで文の主語の中核となる名詞 maintenance が必要。"
+            }
+          ],
+          "explanationJa": "形容詞 Regular（定期的な）の後ろにあり、of the heating ducts の修飾を受けて主語を作る位置です。名詞形の maintenance（保守・点検）が正解です。",
+          "translationJa": {
+            "text": "暖房ダクトの定期的な保守点検は、冬場のエネルギーコスト削減に役立ちます。"
+          },
+          "choiceExplanationsJa": {
+            "A": "maintenance は「保守・整備」という不可算名詞です。Regular maintenance で「定期的な保守点検」となり主語として成立します。",
+            "B": "maintain は「維持する・整備する」という動詞の原形です。形容詞 Regular の後ろに置いて主語にはできません。",
+            "C": "maintained は過去形・過去分詞です。形容詞 Regular と前置詞 of の間に挟んで主語の名詞にする用法はありません。",
+            "D": "maintainable は「維持可能な」という形容詞です。形容詞 Regular の後ろに名詞を置かずに続けることはできません。"
+          },
+          "vocabulary": [
+            {
+              "term": "maintenance",
+              "meaningJa": "保守・点検・維持"
+            },
+            {
+              "term": "heating duct",
+              "meaningJa": "暖房ダクト"
+            },
+            {
+              "term": "energy cost",
+              "meaningJa": "エネルギーコスト・光熱費"
+            }
+          ]
+        },
+        {
+          "id": "m03-q114",
+          "number": 114,
+          "stem": "By the time the trade show opens on Thursday, all display booths _____ by the event crew.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "assemble"
+            },
+            {
+              "id": "B",
+              "text": "were assembled"
+            },
+            {
+              "id": "C",
+              "text": "will have been assembled"
+            },
+            {
+              "id": "D",
+              "text": "have been assembling"
+            }
+          ],
+          "answerId": "C",
+          "skill": "時制・態",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q114:stem",
+              "keyPoint": "By the time + 現在形（未来の期限）と by the event crew（受動態）から、未来完了受動態 will have been assembled が必要。"
+            }
+          ],
+          "explanationJa": "By the time the trade show opens（木曜日に展示会が開幕するまでには）と未来の完了時点が示されており、主語 all display booths は「組み立てられる」側（受動態）です。したがって未来完了の受動態 will have been assembled が正解です。",
+          "translationJa": {
+            "text": "木曜日に展示会が開幕するまでには、すべての展示ブースがイベントスタッフによって組み立てられているでしょう。"
+          },
+          "choiceExplanationsJa": {
+            "A": "assemble は能動態の現在形です。展示ブースが自ら組み立てることはなく、未来の完了も表せません。",
+            "B": "were assembled は過去形の受動態です。opens という現在形が示す未来の時点と時制が合いません。",
+            "C": "will have been assembled は未来完了の受動態です。「木曜の開幕までに組み立てが完了している」という時制と態に完全に一致します。",
+            "D": "have been assembling は現在完了進行形の能動態です。主語がブースであり受動態にする必要があるため不適です。"
+          },
+          "vocabulary": [
+            {
+              "term": "trade show",
+              "meaningJa": "展示会・見本市"
+            },
+            {
+              "term": "display booth",
+              "meaningJa": "展示ブース"
+            },
+            {
+              "term": "assemble",
+              "meaningJa": "組み立てる"
+            }
+          ]
+        },
+        {
+          "id": "m03-q115",
+          "number": 115,
+          "stem": "Subscribers may cancel their digital membership at any time, _____ they notify customer support at least five days before the billing date.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "whereas"
+            },
+            {
+              "id": "B",
+              "text": "unless"
+            },
+            {
+              "id": "C",
+              "text": "even though"
+            },
+            {
+              "id": "D",
+              "text": "provided that"
+            }
+          ],
+          "answerId": "D",
+          "skill": "接続詞",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q115:stem",
+              "keyPoint": "いつでも解約できるという内容に「請求日の少なくとも5日前までに通知することを条件として」を続ける provided that が適合。"
+            }
+          ],
+          "explanationJa": "「請求日の少なくとも5日前までにカスタマーサポートへ通知することを条件に、いつでもデジタル会員を解約できる」という条件関係です。「〜という条件で」を表す接続詞句 provided that が正解です。",
+          "translationJa": {
+            "text": "購読者は、請求日の少なくとも5日前までにカスタマーサポートへ通知することを条件に、いつでもデジタル会員を解約できます。"
+          },
+          "choiceExplanationsJa": {
+            "A": "whereas は「〜である一方で」という対比を表す接続詞です。解約の条件を述べる文脈には合いません。",
+            "B": "unless は「〜でない限り」という否定条件を表します。「5日前までに通知しない限り解約できる」では意味が逆になります。",
+            "C": "even though は「たとえ〜であっても」という譲歩を表します。条件を課す文脈には不適です。",
+            "D": "provided that は「〜という条件で・〜ならば」を表す接続詞句で、解約の前提条件を自然に導きます。"
+          },
+          "vocabulary": [
+            {
+              "term": "subscriber",
+              "meaningJa": "購読者・定期利用者"
+            },
+            {
+              "term": "billing date",
+              "meaningJa": "請求日"
+            },
+            {
+              "term": "provided that",
+              "meaningJa": "〜という条件で"
+            }
+          ]
+        },
+        {
+          "id": "m03-q116",
+          "number": 116,
+          "stem": "Verve Acoustics will _____ its flagship headphones at the autumn electronics expo in Osaka.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "inquire"
+            },
+            {
+              "id": "B",
+              "text": "unveil"
+            },
+            {
+              "id": "C",
+              "text": "comply"
+            },
+            {
+              "id": "D",
+              "text": "reside"
+            }
+          ],
+          "answerId": "B",
+          "skill": "語彙",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q116:stem",
+              "keyPoint": "展示会で主力ヘッドホン（its flagship headphones）を「初公開する・発表する」という他動詞 unveil が適合。"
+            }
+          ],
+          "explanationJa": "大阪の秋の家電見本市で主力モデルのヘッドホンを「初公開する・お披露目する」という文脈です。他動詞として直接目的語を取れる unveil が正解です。",
+          "translationJa": {
+            "text": "ヴァーブ・アコースティクスは、大阪で開催される秋の家電見本市で主力ヘッドホンを初公開します。"
+          },
+          "choiceExplanationsJa": {
+            "A": "inquire は「問い合わせる」という自動詞で、inquire about ~ のように前置詞が必要です。直接名詞を目的語にできません。",
+            "B": "unveil は「（新製品などを）初公開する・発表する」という他動詞で、unveil its flagship headphones が自然に成立します。",
+            "C": "comply は「従う・順守する」という自動詞で、comply with ~ の形を取ります。直接目的語は取れません。",
+            "D": "reside は「居住する」という自動詞で、reside in ~ の形で使います。新製品の発表という文脈にも合いません。"
+          },
+          "vocabulary": [
+            {
+              "term": "unveil",
+              "meaningJa": "初公開する・発表する"
+            },
+            {
+              "term": "flagship",
+              "meaningJa": "主力の・最上位の"
+            },
+            {
+              "term": "electronics expo",
+              "meaningJa": "家電見本市"
+            }
+          ]
+        },
+        {
+          "id": "m03-q117",
+          "number": 117,
+          "stem": "The newly hired logistics coordinator handled the customs clearance delay _____.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "competence"
+            },
+            {
+              "id": "B",
+              "text": "competent"
+            },
+            {
+              "id": "C",
+              "text": "compete"
+            },
+            {
+              "id": "D",
+              "text": "competently"
+            }
+          ],
+          "answerId": "D",
+          "skill": "品詞",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q117:stem",
+              "keyPoint": "主語・動詞・目的語が揃った文末で動詞 handled の様態を修飾する副詞 competently が必要。"
+            }
+          ],
+          "explanationJa": "文は主語・動詞（handled）・目的語（the customs clearance delay）までで完結しており、空所は「どのように対処したか」を表す副詞の位置です。副詞の competently（有能に・手際よく）が正解です。",
+          "translationJa": {
+            "text": "新しく採用された物流コーディネーターは、通関手続きの遅延に手際よく対処しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "competence は「能力・適性」という名詞です。すでに目的語があるため、前置詞なしで文末に名詞は置けません。",
+            "B": "competent は「有能な・適任の」という形容詞です。動詞 handled の動作の仕方を修飾することはできません。",
+            "C": "compete は「競争する」という動詞の原形です。文末の修飾語の位置には入りません。",
+            "D": "competently は「有能に・手際よく」という副詞です。動詞 handled を修飾して文を完成させます。"
+          },
+          "vocabulary": [
+            {
+              "term": "customs clearance",
+              "meaningJa": "通関手続き"
+            },
+            {
+              "term": "handle",
+              "meaningJa": "対処する・処理する"
+            },
+            {
+              "term": "competently",
+              "meaningJa": "手際よく・有能に"
+            }
+          ]
+        },
+        {
+          "id": "m03-q118",
+          "number": 118,
+          "stem": "_____ the revised safety guidelines, all laboratory samples must be labeled with both a date and a batch code.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "In accordance with"
+            },
+            {
+              "id": "B",
+              "text": "In addition to"
+            },
+            {
+              "id": "C",
+              "text": "On behalf of"
+            },
+            {
+              "id": "D",
+              "text": "In spite of"
+            }
+          ],
+          "answerId": "A",
+          "skill": "前置詞",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q118:stem",
+              "keyPoint": "the revised safety guidelines（改訂された安全指針）に従うことを示す群前置詞 In accordance with が適合。"
+            }
+          ],
+          "explanationJa": "「改訂された安全指針に従って、すべての検査サンプルに日付とバッチコードの両方を記載しなければならない」という文脈です。「〜に従って」を表す In accordance with が正解です。",
+          "translationJa": {
+            "text": "改訂された安全指針に従い、すべての検査サンプルには日付とバッチコードの両方をラベル記載しなければなりません。"
+          },
+          "choiceExplanationsJa": {
+            "A": "In accordance with は「〜に従って・〜に準拠して」という群前置詞で、指針や規則を根拠にする文脈に最適です。",
+            "B": "In addition to は「〜に加えて」という追加を表す表現です。指針に加えてラベル記載をするという意味は不自然です。",
+            "C": "On behalf of は「〜を代表して」という表現で、通常は人・組織を後ろに取ります。ガイドラインには使えません。",
+            "D": "In spite of は「〜にもかかわらず」という逆接を表します。指針に反してラベル記載をするわけではないため不適です。"
+          },
+          "vocabulary": [
+            {
+              "term": "in accordance with",
+              "meaningJa": "〜に従って・〜に準拠して"
+            },
+            {
+              "term": "safety guideline",
+              "meaningJa": "安全指針"
+            },
+            {
+              "term": "batch code",
+              "meaningJa": "バッチコード・製造ロット番号"
+            }
+          ]
+        },
+        {
+          "id": "m03-q119",
+          "number": 119,
+          "stem": "Management encourages department heads _____ cross-functional workshops at least twice a year.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "hosting"
+            },
+            {
+              "id": "B",
+              "text": "to host"
+            },
+            {
+              "id": "C",
+              "text": "hosted"
+            },
+            {
+              "id": "D",
+              "text": "host"
+            }
+          ],
+          "answerId": "B",
+          "skill": "語法・構文",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q119:stem",
+              "keyPoint": "動詞 encourage は encourage + 目的語 + to不定詞 の語法を取るため to host が必要。"
+            }
+          ],
+          "explanationJa": "動詞 encourage は encourage + 人 + to do（人に〜するよう奨励する）の形を取ります。目的語 department heads の後ろに to不定詞を置くため、to host が正解です。",
+          "translationJa": {
+            "text": "経営陣は、部門長に対して少なくとも年2回は部門横断ワークショップを開催するよう奨励しています。"
+          },
+          "choiceExplanationsJa": {
+            "A": "hosting は動名詞・現在分詞です。encourage + 動名詞 は目的語（人）を取らない場合に使われ、department heads の後ろには置けません。",
+            "B": "to host は to不定詞です。encourage + 人 + to do の語法に合致し、「開催するよう奨励する」となります。",
+            "C": "hosted は過去形・過去分詞です。encourage + 目的語 の後ろに過去分詞を置いて目的格補語にする用法はありません。",
+            "D": "host は原形不定詞です。encourage は使役動詞ではないため、to を省いた原形不定詞は取れません。"
+          },
+          "vocabulary": [
+            {
+              "term": "encourage",
+              "meaningJa": "奨励する・促す"
+            },
+            {
+              "term": "department head",
+              "meaningJa": "部門長"
+            },
+            {
+              "term": "cross-functional",
+              "meaningJa": "部門横断の・複数部門にまたがる"
+            }
+          ]
+        },
+        {
+          "id": "m03-q120",
+          "number": 120,
+          "stem": "Sales of the compact espresso maker rose _____ after the product was featured in a popular culinary magazine.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "barely"
+            },
+            {
+              "id": "B",
+              "text": "formerly"
+            },
+            {
+              "id": "C",
+              "text": "sharply"
+            },
+            {
+              "id": "D",
+              "text": "mutually"
+            }
+          ],
+          "answerId": "C",
+          "skill": "語彙",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q120:stem",
+              "keyPoint": "人気料理雑誌に掲載された後に売上が rise（増加した）という文脈から、「急激に」を表す sharply が適合。"
+            }
+          ],
+          "explanationJa": "人気の料理雑誌で紹介された後に小型エスプレッソメーカーの売上が「急激に伸びた」という文脈です。rise sharply（急増する）という定番表現を作る sharply が正解です。",
+          "translationJa": {
+            "text": "その小型エスプレッソメーカーの売上は、人気の料理雑誌で紹介された後に急激に伸びました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "barely は「かろうじて・ほとんど〜ない」という準否定の副詞で、人気雑誌掲載後の売上増加という文脈に反します。",
+            "B": "formerly は「以前は」という時を表す副詞です。after 節で示された掲載後の売上変化の程度を表せません。",
+            "C": "sharply は「急激に・大幅に」という副詞です。rise sharply で「急増する」という自然な表現になります。",
+            "D": "mutually は「互いに・相互に」という副詞です。売上の増減の度合いを修飾する語としては不適です。"
+          },
+          "vocabulary": [
+            {
+              "term": "rise sharply",
+              "meaningJa": "急増する・急上昇する"
+            },
+            {
+              "term": "feature",
+              "meaningJa": "（記事などで）取り上げる・特集する"
+            },
+            {
+              "term": "culinary",
+              "meaningJa": "料理の・調理の"
+            }
+          ]
+        },
+        {
+          "id": "m03-q121",
+          "number": 121,
+          "stem": "The downtown branch will remain _____ to walk-in customers while the lobby tiles are being replaced.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "access"
+            },
+            {
+              "id": "B",
+              "text": "accessing"
+            },
+            {
+              "id": "C",
+              "text": "accessibility"
+            },
+            {
+              "id": "D",
+              "text": "accessible"
+            }
+          ],
+          "answerId": "D",
+          "skill": "品詞",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q121:stem",
+              "keyPoint": "動詞 remain の補語（SVC）として形容詞が必要で、後ろの to walk-in customers とも結び付く accessible が適合。"
+            }
+          ],
+          "explanationJa": "動詞 remain（〜のままである）は後ろに補語として形容詞を取ります。accessible to ~（〜が利用可能な・立ち入り可能な）という形を作る形容詞 accessible が正解です。",
+          "translationJa": {
+            "text": "中心街の支店は、ロビーのタイル張り替え工事中も予約なしの来店客に引き続き開放されます。"
+          },
+          "choiceExplanationsJa": {
+            "A": "access は名詞または動詞であり、remain の後ろに置いて「利用可能な状態である」という補語にはなれません。",
+            "B": "accessing は現在分詞・動名詞です。remain accessing という形は不自然で、後ろの to とも結び付きません。",
+            "C": "accessibility は「利用しやすさ・アクセス性」という名詞です。支店そのものが accessibility であるとは言えません。",
+            "D": "accessible は「利用可能な・立ち入れる」という形容詞で、remain accessible to ~ で「〜に引き続き開放される」となります。"
+          },
+          "vocabulary": [
+            {
+              "term": "walk-in customer",
+              "meaningJa": "予約なしの来店客"
+            },
+            {
+              "term": "accessible",
+              "meaningJa": "利用可能な・立ち入りできる"
+            },
+            {
+              "term": "replace",
+              "meaningJa": "交換する・張り替える"
+            }
+          ]
+        },
+        {
+          "id": "m03-q122",
+          "number": 122,
+          "stem": "Any equipment _____ from the media lab must be returned to the front desk before 6:00 P.M.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "borrowing"
+            },
+            {
+              "id": "B",
+              "text": "borrowed"
+            },
+            {
+              "id": "C",
+              "text": "borrows"
+            },
+            {
+              "id": "D",
+              "text": "was borrowed"
+            }
+          ],
+          "answerId": "B",
+          "skill": "時制・態",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-q122:stem",
+              "keyPoint": "述語動詞 must be returned が別にあるため、主語 Any equipment を後ろから修飾する過去分詞 borrowed が必要。"
+            }
+          ],
+          "explanationJa": "文の述語動詞は must be returned なので、空所は主語 Any equipment（機材）を後置修飾する分詞です。機材は「借りられる」側（受動）なので、過去分詞 borrowed が正解です。",
+          "translationJa": {
+            "text": "メディアラボから借り出された機材はすべて、午後6時までに受付へ返却しなければなりません。"
+          },
+          "choiceExplanationsJa": {
+            "A": "borrowing は現在分詞（能動）です。機材が自ら何かを借りるわけではないため受動の過去分詞にする必要があります。",
+            "B": "borrowed は過去分詞です。Any equipment borrowed from the media lab で「メディアラボから借りられた機材」と正しく修飾します。",
+            "C": "borrows は現在形の述語動詞です。文にはすでに must be returned という述語動詞があるため、接続詞なしで動詞は置けません。",
+            "D": "was borrowed も述語動詞の形であり、関係代名詞 that/which なしでは主語 Any equipment の直後に置けません。"
+          },
+          "vocabulary": [
+            {
+              "term": "equipment",
+              "meaningJa": "機材・備品"
+            },
+            {
+              "term": "front desk",
+              "meaningJa": "受付・フロント"
+            },
+            {
+              "term": "return",
+              "meaningJa": "返却する"
+            }
+          ]
+        },
+        {
+          "id": "m03-q123",
+          "number": 123,
+          "stem": "_____ Ms. Deschamps had finalized the quarterly forecast, she shared the spreadsheet with the regional directors.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Once"
+            },
+            {
+              "id": "B",
+              "text": "During"
+            },
+            {
+              "id": "C",
+              "text": "Therefore"
+            },
+            {
+              "id": "D",
+              "text": "Regarding"
+            }
+          ],
+          "answerId": "A",
+          "skill": "接続詞",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q123:stem",
+              "keyPoint": "後ろに過去完了の節（Ms. Deschamps had finalized ...）を取り、「〜するとすぐに・〜した時点で」を表す接続詞 Once が適合。"
+            }
+          ],
+          "explanationJa": "2つの節をつなぐ接続詞が必要です。「デシャン氏が四半期予測を確定させるとすぐに、地域責任者たちとスプレッドシートを共有した」という意味を作る接続詞 Once が正解です。",
+          "translationJa": {
+            "text": "デシャン氏は四半期予測を確定させるとすぐに、そのスプレッドシートを地域責任者たちと共有しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "Once は「いったん〜すると・〜するとすぐに」という従属接続詞で、後ろに節を取り時間の前後関係を明確に表します。",
+            "B": "During は前置詞であり、後ろに主語＋動詞の節（Ms. Deschamps had finalized ...）を続けることはできません。",
+            "C": "Therefore は「したがって」という接続副詞です。コンマだけで2つの節をつなぐ接続詞の働きは持ちません。",
+            "D": "Regarding は「〜に関して」という前置詞であり、節を導くことはできません。"
+          },
+          "vocabulary": [
+            {
+              "term": "finalize",
+              "meaningJa": "確定させる・最終仕上げをする"
+            },
+            {
+              "term": "quarterly forecast",
+              "meaningJa": "四半期予測"
+            },
+            {
+              "term": "regional director",
+              "meaningJa": "地域責任者"
+            }
+          ]
+        },
+        {
+          "id": "m03-q124",
+          "number": 124,
+          "stem": "The audit committee discovered a minor _____ between the warehouse inventory log and the accounting ledger.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "incentive"
+            },
+            {
+              "id": "B",
+              "text": "amenity"
+            },
+            {
+              "id": "C",
+              "text": "discrepancy"
+            },
+            {
+              "id": "D",
+              "text": "subsidy"
+            }
+          ],
+          "answerId": "C",
+          "skill": "語彙",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q124:stem",
+              "keyPoint": "監査委員会が在庫記録と会計元帳の間（between A and B）に見つけた「食い違い・不一致」を表す discrepancy が適合。"
+            }
+          ],
+          "explanationJa": "監査委員会が倉庫の在庫記録と会計元帳の間にわずかな「食い違い・不一致」を発見したという文脈です。discrepancy between A and B（AとBの間の食い違い）を作る discrepancy が正解です。",
+          "translationJa": {
+            "text": "監査委員会は、倉庫の在庫記録と会計元帳の間にわずかな食い違いがあることを発見しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "incentive は「動機付け・報奨金」という名詞です。2つの帳簿の間で見つかる対象ではありません。",
+            "B": "amenity は「快適設備・アメニティ」という名詞です。監査や帳簿照合の文脈には合いません。",
+            "C": "discrepancy は「食い違い・不一致」という名詞で、discrepancy between A and B の形でよく使われます。",
+            "D": "subsidy は「補助金・助成金」という名詞です。在庫記録と会計元帳の差異を表す語ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "audit committee",
+              "meaningJa": "監査委員会"
+            },
+            {
+              "term": "discrepancy",
+              "meaningJa": "食い違い・不一致"
+            },
+            {
+              "term": "accounting ledger",
+              "meaningJa": "会計元帳"
+            }
+          ]
+        },
+        {
+          "id": "m03-q125",
+          "number": 125,
+          "stem": "The municipal transit authority is _____ a feasibility study on extending the light-rail line to the airport.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "conduct"
+            },
+            {
+              "id": "B",
+              "text": "conductor"
+            },
+            {
+              "id": "C",
+              "text": "conducted"
+            },
+            {
+              "id": "D",
+              "text": "conducting"
+            }
+          ],
+          "answerId": "D",
+          "skill": "品詞",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q125:stem",
+              "keyPoint": "be動詞 is と目的語 a feasibility study の間にあり、現在進行形を作る現在分詞 conducting が必要。"
+            }
+          ],
+          "explanationJa": "be動詞 is の後ろに目的語 a feasibility study（実現可能性調査）が続いています。市交通局が調査を「実施している」という能動の現在進行形にするため、conducting が正解です。",
+          "translationJa": {
+            "text": "市交通局は、ライトレール路線を空港まで延伸することについて実現可能性調査を実施しています。"
+          },
+          "choiceExplanationsJa": {
+            "A": "conduct は動詞の原形または名詞です。is の直後に動詞の原形を置いて進行形を作ることはできません。",
+            "B": "conductor は「車掌・指揮者」という名詞です。後ろに目的語 a feasibility study を続ける構文は成立しません。",
+            "C": "conducted は過去分詞で、is conducted とすると受動態になり、後ろに目的語 a feasibility study を取れなくなります。",
+            "D": "conducting は現在分詞です。is conducting a feasibility study で「実現可能性調査を実施している」という正しい現在進行形になります。"
+          },
+          "vocabulary": [
+            {
+              "term": "transit authority",
+              "meaningJa": "交通局"
+            },
+            {
+              "term": "feasibility study",
+              "meaningJa": "実現可能性調査"
+            },
+            {
+              "term": "extend",
+              "meaningJa": "延伸する・延長する"
+            }
+          ]
+        },
+        {
+          "id": "m03-q126",
+          "number": 126,
+          "stem": "_____ several unexpected staffing shortages, the catering team delivered all four hundred boxed lunches on time.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Even if"
+            },
+            {
+              "id": "B",
+              "text": "Notwithstanding"
+            },
+            {
+              "id": "C",
+              "text": "Provided"
+            },
+            {
+              "id": "D",
+              "text": "Whereas"
+            }
+          ],
+          "answerId": "B",
+          "skill": "前置詞",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q126:stem",
+              "keyPoint": "後ろが名詞句（several unexpected staffing shortages）であり、主節と逆接関係にあるため前置詞 Notwithstanding が適合。"
+            }
+          ],
+          "explanationJa": "空所の後ろは several unexpected staffing shortages（いくつかの予期せぬ人手不足）という名詞句です。「〜にもかかわらず」という逆接を表す前置詞 Notwithstanding が正解です。",
+          "translationJa": {
+            "text": "いくつかの予期せぬ人手不足にもかかわらず、ケータリングチームは400個の弁当をすべて時間通りに配達しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "Even if は「たとえ〜だとしても」という接続詞です。後ろには主語＋動詞の節が必要で、名詞句だけには使えません。",
+            "B": "Notwithstanding は「〜にもかかわらず」というフォーマルな前置詞で、後ろの名詞句と主節の逆接関係を正しく結びます。",
+            "C": "Provided は「〜という条件で」という接続詞（provided that の省略形）であり、名詞句を導く逆接の前置詞ではありません。",
+            "D": "Whereas は「〜である一方で」という接続詞であり、後ろに節を取る必要があります。"
+          },
+          "vocabulary": [
+            {
+              "term": "notwithstanding",
+              "meaningJa": "〜にもかかわらず"
+            },
+            {
+              "term": "staffing shortage",
+              "meaningJa": "人手不足"
+            },
+            {
+              "term": "boxed lunch",
+              "meaningJa": "弁当"
+            }
+          ]
+        },
+        {
+          "id": "m03-q127",
+          "number": 127,
+          "stem": "The procurement office requested that every vendor _____ an updated tax certificate before the contract renewal.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "submits"
+            },
+            {
+              "id": "B",
+              "text": "submitted"
+            },
+            {
+              "id": "C",
+              "text": "submit"
+            },
+            {
+              "id": "D",
+              "text": "to submit"
+            }
+          ],
+          "answerId": "C",
+          "skill": "語法・構文",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q127:stem",
+              "keyPoint": "要求を表す動詞 requested の that節内では仮定法現在（動詞の原形）を用いるため submit が必要。"
+            }
+          ],
+          "explanationJa": "request / suggest / insist など要求・提案を表す動詞の that節の中では、主語が三人称単数（every vendor）や主節が過去形であっても、動詞の原形（仮定法現在）を使います。したがって submit が正解です。",
+          "translationJa": {
+            "text": "調達部門は、契約更新の前にすべての取引先が最新の納税証明書を提出するよう要請しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "submits は三人称単数現在形です。request that ~ の節内では三単現の -s を付けず動詞の原形にします。",
+            "B": "submitted は過去形です。主節が過去形 requested であっても、要求内容を表す that節では原形を用います。",
+            "C": "submit は動詞の原形です。request that + 主語 + 動詞の原形（should の省略）という語法に正確に一致します。",
+            "D": "to submit は to不定詞です。that節の主語 every vendor の述語動詞の位置には to不定詞を置けません。"
+          },
+          "vocabulary": [
+            {
+              "term": "procurement office",
+              "meaningJa": "調達部門"
+            },
+            {
+              "term": "tax certificate",
+              "meaningJa": "納税証明書"
+            },
+            {
+              "term": "contract renewal",
+              "meaningJa": "契約更新"
+            }
+          ]
+        },
+        {
+          "id": "m03-q128",
+          "number": 128,
+          "stem": "The board approved the merger only after receiving _____ assurances that no manufacturing jobs would be eliminated.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "explicit"
+            },
+            {
+              "id": "B",
+              "text": "vacant"
+            },
+            {
+              "id": "C",
+              "text": "portable"
+            },
+            {
+              "id": "D",
+              "text": "lenient"
+            }
+          ],
+          "answerId": "A",
+          "skill": "語彙",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q128:stem",
+              "keyPoint": "製造部門の雇用を削減しないという「明確な・明示的な」保証（assurances）を表す explicit が適合。"
+            }
+          ],
+          "explanationJa": "取締役会は、製造部門の雇用を削減しないという「明確な」保証を受け取った後でのみ合併を承認したという文脈です。explicit assurances（明確な保証）を作る explicit が正解です。",
+          "translationJa": {
+            "text": "取締役会は、製造部門の雇用が削減されないという明確な保証を受け取った後でのみ、その合併を承認しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "explicit は「明確な・明示的な」という形容詞で、explicit assurances（明確な保証）として文脈にぴったり合います。",
+            "B": "vacant は「空いている・欠員の」という形容詞で、場所や役職に使います。assurances を修飾しません。",
+            "C": "portable は「持ち運びできる」という形容詞で、機器や装置に使います。保証（assurances）には不適です。",
+            "D": "lenient は「寛大な・甘い」という形容詞で、規則や罰則に対して使います。雇用の保証を説明する語ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "merger",
+              "meaningJa": "合併"
+            },
+            {
+              "term": "explicit",
+              "meaningJa": "明確な・明示的な"
+            },
+            {
+              "term": "assurance",
+              "meaningJa": "保証・確約"
+            }
+          ]
+        },
+        {
+          "id": "m03-q129",
+          "number": 129,
+          "stem": "Mr. Watanabe was commended for his _____ in resolving the supplier dispute without interrupting production.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "persists"
+            },
+            {
+              "id": "B",
+              "text": "persistent"
+            },
+            {
+              "id": "C",
+              "text": "persistently"
+            },
+            {
+              "id": "D",
+              "text": "persistence"
+            }
+          ],
+          "answerId": "D",
+          "skill": "品詞",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q129:stem",
+              "keyPoint": "所有格 his の後ろに置き、前置詞 for の目的語となる名詞 persistence が必要。"
+            }
+          ],
+          "explanationJa": "所有格 his の後ろに入る名詞を選ぶ問題です。「生産を中断させずに仕入先との紛争を解決した粘り強さ」を表す名詞 persistence が正解です。",
+          "translationJa": {
+            "text": "渡辺氏は、生産を中断させることなく仕入先との紛争を解決した粘り強さを称賛されました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "persists は動詞の三人称単数現在形です。所有格 his の後ろに動詞を置くことはできません。",
+            "B": "persistent は「粘り強い・執拗な」という形容詞です。後ろに修飾する名詞がないため his の直後には置けません。",
+            "C": "persistently は「粘り強く」という副詞です。所有格 his の目的語として名詞の働きはできません。",
+            "D": "persistence は「粘り強さ・根気」という不可算名詞で、his persistence in ~ で「〜における彼の粘り強さ」となります。"
+          },
+          "vocabulary": [
+            {
+              "term": "commend",
+              "meaningJa": "称賛する・表彰する"
+            },
+            {
+              "term": "persistence",
+              "meaningJa": "粘り強さ・根気"
+            },
+            {
+              "term": "interrupt",
+              "meaningJa": "中断させる"
+            }
+          ]
+        },
+        {
+          "id": "m03-q130",
+          "number": 130,
+          "stem": "To _____ the impact of rising fuel prices, the delivery service consolidated several overlapping suburban routes.",
+          "choices": [
+            {
+              "id": "A",
+              "text": "provoke"
+            },
+            {
+              "id": "B",
+              "text": "mitigate"
+            },
+            {
+              "id": "C",
+              "text": "duplicate"
+            },
+            {
+              "id": "D",
+              "text": "impose"
+            }
+          ],
+          "answerId": "B",
+          "skill": "語彙",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-q130:stem",
+              "keyPoint": "重複する郊外ルートを統合した目的として、燃料価格高騰の影響（the impact of rising fuel prices）を「和らげる・軽減する」mitigate が適合。"
+            }
+          ],
+          "explanationJa": "重複する郊外ルートを統合した目的は、燃料価格上昇の影響を「軽減する・和らげる」ことです。mitigate the impact of ~（〜の影響を軽減する）を作る mitigate が正解です。",
+          "translationJa": {
+            "text": "燃料価格高騰の影響を軽減するため、その配送サービスは重複していた複数の郊外ルートを統合しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "provoke は「引き起こす・挑発する」という動詞です。燃料高騰の影響をあえて引き起こすという文意は不自然です。",
+            "B": "mitigate は「（悪影響・リスクなどを）軽減する・和らげる」という動詞で、mitigate the impact が定番表現です。",
+            "C": "duplicate は「複製する・重複させる」という動詞です。ルートを統合して影響を軽減する文脈に合いません。",
+            "D": "impose は「（税・罰則などを）課す」という動詞です。価格上昇の影響を自ら課すという意味にはなりません。"
+          },
+          "vocabulary": [
+            {
+              "term": "mitigate",
+              "meaningJa": "軽減する・和らげる"
+            },
+            {
+              "term": "consolidate",
+              "meaningJa": "統合する・集約する"
+            },
+            {
+              "term": "overlapping",
+              "meaningJa": "重複している"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

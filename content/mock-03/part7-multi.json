@@ -1,0 +1,2341 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m03-p7-s11",
+      "part": 7,
+      "setting": "ケータリング会社の法人向けパッケージ料金表と、ITフォーラム運営担当者からの予約・問い合わせメール（2文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Redwood Valley Catering / Harborview Tech Forum"
+        },
+        {
+          "type": "person",
+          "value": "Devon Takahashi（Event Coordinator, Harborview Tech Forum）"
+        },
+        {
+          "type": "date",
+          "value": "May 2（メール送信日）/ May 22（ワークショップ開催日）"
+        },
+        {
+          "type": "amount",
+          "value": "Express Box $18（15–30名）/ Executive Buffet $28（30–80名）/ Premier Plated $42（50–120名）、60名以上かつ14日前までの予約で10%割引、参加予定65名"
+        },
+        {
+          "type": "rule",
+          "value": "全パッケージにコーヒー・紅茶・水が含まれる。アレルギー・食事制限対応は開催5営業日前までに人数確定が必要。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s11-d1",
+          "type": "brochure",
+          "title": "Redwood Valley Catering — Corporate Event Packages",
+          "titleTranslationJa": "レッドウッド・バレー・ケータリング — 法人イベント向けパッケージ",
+          "table": {
+            "columns": [
+              "Package",
+              "Price per Guest",
+              "Guest Range",
+              "Service Style",
+              "Setup Time"
+            ],
+            "columnsJa": [
+              "パッケージ",
+              "1名あたり料金",
+              "対象人数",
+              "提供形式",
+              "設営時間"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m03-p7-s11-d1-r1",
+              "cells": [
+                "Express Box",
+                "$18",
+                "15–30",
+                "Drop-off boxed lunches",
+                "30 minutes"
+              ],
+              "text": "Express Box | $18 | 15–30 | Drop-off boxed lunches | 30 minutes",
+              "translationJa": "エクスプレス・ボックス｜18ドル｜15〜30名｜弁当の配達のみ｜30分"
+            },
+            {
+              "id": "m03-p7-s11-d1-r2",
+              "cells": [
+                "Executive Buffet",
+                "$28",
+                "30–80",
+                "Warm buffet with two attendants",
+                "60 minutes"
+              ],
+              "text": "Executive Buffet | $28 | 30–80 | Warm buffet with two attendants | 60 minutes",
+              "translationJa": "エグゼクティブ・ビュッフェ｜28ドル｜30〜80名｜スタッフ2名付きの温かいビュッフェ｜60分"
+            },
+            {
+              "id": "m03-p7-s11-d1-r3",
+              "cells": [
+                "Premier Plated",
+                "$42",
+                "50–120",
+                "Three-course table service",
+                "90 minutes"
+              ],
+              "text": "Premier Plated | $42 | 50–120 | Three-course table service | 90 minutes",
+              "translationJa": "プレミア・プレーテッド｜42ドル｜50〜120名｜3コースのテーブルサービス｜90分"
+            },
+            {
+              "id": "m03-p7-s11-d1-n1",
+              "text": "All packages include freshly brewed coffee, assorted teas, and chilled water. Orders for 60 or more guests confirmed at least 14 days before the event receive a 10% discount on the food subtotal. Final dietary counts must be submitted at least five business days prior to the event.",
+              "translationJa": "すべてのパッケージに淹れたてのコーヒー、各種紅茶、冷水が含まれます。60名以上のご注文を開催日の14日前までに確定いただくと、料理小計から10%割引となります。最終的な食事制限の人数は開催5営業日前までにご提出ください。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s11-d2",
+          "type": "email",
+          "header": {
+            "to": "bookings@redwoodcatering.com",
+            "from": "d.takahashi@harborviewforum.org",
+            "date": "May 2",
+            "subject": "Catering inquiry for May 22 workshop"
+          },
+          "headerTranslationJa": "宛先：bookings@redwoodcatering.com／差出人：d.takahashi@harborviewforum.org／日付：5月2日／件名：5月22日のワークショップ向けケータリングのお問い合わせ",
+          "segments": [
+            {
+              "id": "m03-p7-s11-d2-g1",
+              "text": "Dear Redwood Valley Catering Team,",
+              "translationJa": "レッドウッド・バレー・ケータリングご担当者様"
+            },
+            {
+              "id": "m03-p7-s11-d2-g2",
+              "text": "Harborview Tech Forum is hosting a full-day software design workshop on May 22 at the Bayside Conference Annex. We expect 65 participants and would like to book a warm buffet lunch rather than formal table service so attendees can network during the break.",
+              "translationJa": "ハーバービュー・テック・フォーラムでは、5月22日にベイサイド会議別館で終日のソフトウェア設計ワークショップを開催します。参加者は65名を予定しており、休憩中に参加者同士が交流できるよう、フォーマルなテーブルサービスではなく温かいビュッフェ形式の昼食を予約したいと考えております。"
+            },
+            {
+              "id": "m03-p7-s11-d2-g3",
+              "text": "Because the room will be used for a morning keynote until 11:30 A.M., our venue manager can grant your crew access starting at 11:30 A.M. for a 12:30 P.M. lunch start. Please confirm whether that schedule works for your setup team and send an itemized quote reflecting any applicable discounts.",
+              "translationJa": "会場は午前11時30分まで午前の基調講演で使用されるため、午後12時30分の昼食開始に向けて、会場管理者から貴社スタッフへの入室許可が出るのは午前11時30分からとなります。そのスケジュールで設営チームが対応可能かご確認いただき、適用可能な割引を反映した明細付きの見積書をお送りください。"
+            },
+            {
+              "id": "m03-p7-s11-d2-g4",
+              "text": "We are still collecting registration forms, so we will provide the exact number of vegetarian and gluten-free meals by May 14. Best regards, Devon Takahashi, Event Coordinator",
+              "translationJa": "現在も参加登録フォームを集計中のため、ベジタリアンおよびグルテンフリー対応の正確な人数は5月14日までにお知らせいたします。よろしくお願いいたします。イベントコーディネーター デヴォン・タカハシ"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q176",
+          "number": 176,
+          "stem": "What is included in every catering package?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Two on-site attendants"
+            },
+            {
+              "id": "B",
+              "text": "Hot and cold beverages"
+            },
+            {
+              "id": "C",
+              "text": "A 10% early-booking discount"
+            },
+            {
+              "id": "D",
+              "text": "Three-course table service"
+            }
+          ],
+          "answerId": "B",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s11-d1-n1",
+              "keyPoint": "All packages include freshly brewed coffee, assorted teas, and chilled water."
+            }
+          ],
+          "explanationJa": "料金表の注記に、すべてのパッケージに淹れたてのコーヒー、各種紅茶、冷水が含まれるとあるため、温かい飲み物と冷たい飲み物を指すBが正解です。",
+          "translationJa": {
+            "text": "すべてのケータリングパッケージに含まれているものは何ですか。",
+            "choices": {
+              "A": "現地スタッフ2名",
+              "B": "温かい飲み物と冷たい飲み物",
+              "C": "10%の早期予約割引",
+              "D": "3コースのテーブルサービス"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "スタッフ2名が付くのはエグゼクティブ・ビュッフェのみで、全パッケージ共通ではありません。",
+            "B": "注記に「coffee, assorted teas, and chilled water」が全パッケージに含まれると明記されています。",
+            "C": "10%割引は60名以上かつ開催14日前までの確定が条件であり、すべての注文に自動適用されません。",
+            "D": "3コースのテーブルサービスはプレミア・プレーテッドのみの提供形式です。"
+          },
+          "vocabulary": [
+            {
+              "term": "freshly brewed",
+              "meaningJa": "淹れたての"
+            },
+            {
+              "term": "assorted",
+              "meaningJa": "各種取り合わせた"
+            },
+            {
+              "term": "chilled",
+              "meaningJa": "冷やした"
+            }
+          ]
+        },
+        {
+          "id": "m03-q177",
+          "number": 177,
+          "stem": "Why does Mr. Takahashi prefer a buffet over table service?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It requires less room space."
+            },
+            {
+              "id": "B",
+              "text": "It offers more vegetarian choices."
+            },
+            {
+              "id": "C",
+              "text": "It is the only option for 65 guests."
+            },
+            {
+              "id": "D",
+              "text": "It lets participants mingle during the break."
+            }
+          ],
+          "answerId": "D",
+          "skill": "理由・目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s11-d2-g2",
+              "keyPoint": "would like to book a warm buffet lunch rather than formal table service so attendees can network during the break"
+            }
+          ],
+          "explanationJa": "メール第2段落に、休憩中に参加者同士が交流（network）できるよう温かいビュッフェを希望すると書かれているため、mingleと言い換えたDが正解です。",
+          "translationJa": {
+            "text": "タカハシ氏がテーブルサービスよりビュッフェを希望する理由は何ですか。",
+            "choices": {
+              "A": "会場のスペースをあまり取らないため",
+              "B": "ベジタリアン向けの選択肢が多いため",
+              "C": "65名に対応する唯一のプランであるため",
+              "D": "休憩中に参加者が交流できるようにするため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "会場スペースの広さや省スペース性についてはメールにも料金表にも言及がありません。",
+            "B": "ベジタリアン対応の人数は後日連絡すると述べていますが、ビュッフェを選ぶ理由ではありません。",
+            "C": "プレミア・プレーテッドも50〜120名対応であり、65名向けの唯一の選択肢ではありません。",
+            "D": "「so attendees can network during the break」が「lets participants mingle during the break」に一致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "network",
+              "meaningJa": "人脈を広げる・交流する"
+            },
+            {
+              "term": "mingle",
+              "meaningJa": "自由に歩き回って交流する"
+            },
+            {
+              "term": "formal",
+              "meaningJa": "正式な・改まった"
+            }
+          ]
+        },
+        {
+          "id": "m03-q178",
+          "number": 178,
+          "stem": "What is the base per-guest price of the package Mr. Takahashi wants to book?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$28"
+            },
+            {
+              "id": "B",
+              "text": "$18"
+            },
+            {
+              "id": "C",
+              "text": "$42"
+            },
+            {
+              "id": "D",
+              "text": "$65"
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s11-d1-r2",
+              "keyPoint": "Executive Buffet | $28 | 30–80 | Warm buffet with two attendants"
+            },
+            {
+              "ref": "m03-p7-s11-d2-g2",
+              "keyPoint": "We expect 65 participants and would like to book a warm buffet lunch"
+            }
+          ],
+          "explanationJa": "メールで65名向けの温かいビュッフェを希望しており、料金表で該当する「Executive Buffet」の基本料金は1名28ドルなのでAが正解です。",
+          "translationJa": {
+            "text": "タカハシ氏が予約を希望しているパッケージの1名あたりの基本料金はいくらですか。",
+            "choices": {
+              "A": "28ドル",
+              "B": "18ドル",
+              "C": "42ドル",
+              "D": "65ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "65名対応の温かいビュッフェはExecutive Buffetであり、1名あたりの基本料金は28ドルです。",
+            "B": "18ドルは15〜30名向けの配達弁当プラン（Express Box）の料金です。",
+            "C": "42ドルはタカハシ氏が避けたいと明記しているテーブルサービス（Premier Plated）の料金です。",
+            "D": "65は料金ではなくワークショップの参加予定人数です。"
+          },
+          "vocabulary": [
+            {
+              "term": "base price",
+              "meaningJa": "基本料金"
+            },
+            {
+              "term": "itemized quote",
+              "meaningJa": "明細付きの見積書"
+            },
+            {
+              "term": "subtotal",
+              "meaningJa": "小計"
+            }
+          ]
+        },
+        {
+          "id": "m03-q179",
+          "number": 179,
+          "stem": "Based on the two documents, what is true about the Harborview Tech Forum order?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It cannot be set up in time for lunch."
+            },
+            {
+              "id": "B",
+              "text": "It exceeds the maximum guest count."
+            },
+            {
+              "id": "C",
+              "text": "It qualifies for a 10% food discount."
+            },
+            {
+              "id": "D",
+              "text": "It misses the dietary notice deadline."
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-p7-s11-d1-n1",
+              "keyPoint": "Orders for 60 or more guests confirmed at least 14 days before the event receive a 10% discount"
+            },
+            {
+              "ref": "m03-p7-s11-d2-g2",
+              "keyPoint": "May 22 ... We expect 65 participants"
+            }
+          ],
+          "explanationJa": "メール送信日は5月2日で開催日は5月22日（20日前）、人数は65名（60名以上）であるため、注記の「60名以上かつ14日前までの確定で10%割引」の条件を満たします。",
+          "translationJa": {
+            "text": "2つの文書に基づくと、ハーバービュー・テック・フォーラムの注文について正しいのはどれですか。",
+            "choices": {
+              "A": "昼食開始までに設営が間に合わない",
+              "B": "最大対象人数を超過している",
+              "C": "料理の10%割引の対象になる",
+              "D": "食事制限の連絡期限を過ぎている"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "Executive Buffetの設営時間は60分で、11時30分入室・12時30分開始の枠にちょうど収まります。",
+            "B": "参加予定は65名で、Executive Buffetの上限80名以内に収まっています。",
+            "C": "65名（60名以上）かつ5月2日時点で5月22日の開催まで14日以上の余裕があり、割引条件を満たします。",
+            "D": "5月22日の5営業日前は5月15日であり、5月14日までの提出は期限内です。"
+          },
+          "vocabulary": [
+            {
+              "term": "qualify for",
+              "meaningJa": "〜の資格・対象を満たす"
+            },
+            {
+              "term": "exceed",
+              "meaningJa": "〜を超える"
+            },
+            {
+              "term": "applicable",
+              "meaningJa": "適用可能な"
+            }
+          ]
+        },
+        {
+          "id": "m03-q180",
+          "number": 180,
+          "stem": "What will Mr. Takahashi send to Redwood Valley Catering by May 14?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A signed venue access permit"
+            },
+            {
+              "id": "B",
+              "text": "Final counts for special meals"
+            },
+            {
+              "id": "C",
+              "text": "A revised keynote schedule"
+            },
+            {
+              "id": "D",
+              "text": "Full payment for the buffet"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細・次の行動",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s11-d2-g4",
+              "keyPoint": "we will provide the exact number of vegetarian and gluten-free meals by May 14."
+            }
+          ],
+          "explanationJa": "メール最終段落に「ベジタリアンおよびグルテンフリー対応の正確な人数を5月14日までにお知らせする」とあるため、Bが正解です。",
+          "translationJa": {
+            "text": "タカハシ氏は5月14日までにレッドウッド・バレー・ケータリングへ何を送りますか。",
+            "choices": {
+              "A": "署名済みの会場入室許可証",
+              "B": "特別食の最終人数",
+              "C": "改訂された基調講演スケジュール",
+              "D": "ビュッフェ代金の全額支払い"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "会場管理者が11時30分からの入室を許可すると述べていますが、許可証を5月14日までに送るとは書かれていません。",
+            "B": "ベジタリアンとグルテンフリー食の正確な人数（final counts for special meals）を5月14日までに伝えるとしています。",
+            "C": "基調講演のスケジュール変更については一切触れられていません。",
+            "D": "まだ明細付き見積書を依頼している段階であり、5月14日までの全額支払いは言及されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "dietary",
+              "meaningJa": "食事の・食事制限に関する"
+            },
+            {
+              "term": "registration form",
+              "meaningJa": "参加登録フォーム"
+            },
+            {
+              "term": "venue manager",
+              "meaningJa": "会場管理者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s12",
+      "part": 7,
+      "setting": "物流会社の秋季安全・コンプライアンス研修スケジュール表と、倉庫監督者から人事担当者への日程変更依頼メール（2文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Silverline Logistics"
+        },
+        {
+          "type": "person",
+          "value": "Priya Ramanathan（Warehouse Supervisor）/ Tomasz Kowalski（HR Training Coordinator）/ Nadia Osei・Kenji Sato・Claire Morales・David Park（講師）"
+        },
+        {
+          "type": "date",
+          "value": "October 3（メール送信日）/ October 15（地域監査と重複する日）/ October 22（振替希望日）"
+        },
+        {
+          "type": "rule",
+          "value": "全社員は1セッション受講必須。日程変更は開催5営業日前までに人事部へ申請。受講前にオンラインの安全マニュアル確認クイズを完了すること。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s12-d1",
+          "type": "notice",
+          "title": "Silverline Logistics — Fall Safety & Compliance Workshops",
+          "titleTranslationJa": "シルバーライン・ロジスティクス — 秋季安全・コンプライアンス研修",
+          "table": {
+            "columns": [
+              "Session",
+              "Date",
+              "Room",
+              "Instructor",
+              "Assigned Department"
+            ],
+            "columnsJa": [
+              "セッション",
+              "日付",
+              "会議室",
+              "講師",
+              "対象部署"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m03-p7-s12-d1-r1",
+              "cells": [
+                "Session A",
+                "October 10",
+                "Cedar Room",
+                "Nadia Osei",
+                "Fleet & Dispatch"
+              ],
+              "text": "Session A | October 10 | Cedar Room | Nadia Osei | Fleet & Dispatch",
+              "translationJa": "セッションA｜10月10日｜シダールーム｜ナディア・オセイ｜車両・配車部"
+            },
+            {
+              "id": "m03-p7-s12-d1-r2",
+              "cells": [
+                "Session B",
+                "October 15",
+                "Birch Hall",
+                "Kenji Sato",
+                "Warehouse Operations"
+              ],
+              "text": "Session B | October 15 | Birch Hall | Kenji Sato | Warehouse Operations",
+              "translationJa": "セッションB｜10月15日｜バーチホール｜ケンジ・サトウ｜倉庫運営部"
+            },
+            {
+              "id": "m03-p7-s12-d1-r3",
+              "cells": [
+                "Session C",
+                "October 18",
+                "Maple Room",
+                "Claire Morales",
+                "Customer Accounts"
+              ],
+              "text": "Session C | October 18 | Maple Room | Claire Morales | Customer Accounts",
+              "translationJa": "セッションC｜10月18日｜メープルルーム｜クレア・モラレス｜顧客管理部"
+            },
+            {
+              "id": "m03-p7-s12-d1-r4",
+              "cells": [
+                "Session D",
+                "October 22",
+                "Birch Hall",
+                "David Park",
+                "Open / Make-up Session"
+              ],
+              "text": "Session D | October 22 | Birch Hall | David Park | Open / Make-up Session",
+              "translationJa": "セッションD｜10月22日｜バーチホール｜デイビッド・パーク｜全体・振替セッション"
+            },
+            {
+              "id": "m03-p7-s12-d1-n1",
+              "text": "All workshops run from 9:00 A.M. to 11:30 A.M. Attendance is mandatory for every full-time employee. Supervisors requesting a transfer to another date must notify Human Resources at least five business days before their assigned session. Before attending, employees must complete the ten-minute safety handbook quiz on the company intranet.",
+              "translationJa": "すべての研修は午前9時から午前11時30分まで実施されます。正社員は全員参加が必須です。別日程への振替を希望する監督者は、割り当てられたセッションの5営業日前までに人事部へ連絡してください。受講前に、社員は社内イントラネット上の10分間の安全マニュアル確認クイズを完了する必要があります。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s12-d2",
+          "type": "email",
+          "header": {
+            "to": "t.kowalski@silverlinelogistics.com",
+            "from": "p.ramanathan@silverlinelogistics.com",
+            "date": "October 3",
+            "subject": "Workshop transfer request for warehouse staff"
+          },
+          "headerTranslationJa": "宛先：t.kowalski@silverlinelogistics.com／差出人：p.ramanathan@silverlinelogistics.com／日付：10月3日／件名：倉庫スタッフの研修振替依頼",
+          "segments": [
+            {
+              "id": "m03-p7-s12-d2-g1",
+              "text": "Hi Tomasz,",
+              "translationJa": "トマシュさん、こんにちは。"
+            },
+            {
+              "id": "m03-p7-s12-d2-g2",
+              "text": "I just received confirmation that our regional inventory audit has been moved to the morning of October 15. Because all twelve members of my Warehouse Operations team are needed on the floor to assist the auditors, we will not be able to attend our scheduled safety workshop that day.",
+              "translationJa": "地域在庫監査が10月15日の午前に変更されたとの連絡を受けました。私の倉庫運営チームの12名全員が監査員の補助で現場にいる必要があるため、その日に予定されている安全研修に出席できません。"
+            },
+            {
+              "id": "m03-p7-s12-d2-g3",
+              "text": "Could you move our group to the make-up session later in the month? Keeping the whole crew together will make it easier to coordinate our morning shift coverage. I have already reminded everyone to finish the online intranet quiz by the end of next week.",
+              "translationJa": "私たちのグループを今月後半の振替セッションへ移動していただけますか。チーム全員を同じ回にしておくと、午前シフトの人員調整がしやすくなります。なお、全員には来週末までにオンラインのイントラネットクイズを終わらせるようすでに伝えてあります。"
+            },
+            {
+              "id": "m03-p7-s12-d2-g4",
+              "text": "Thanks for your help, Priya Ramanathan, Warehouse Supervisor",
+              "translationJa": "ご協力ありがとうございます。倉庫監督者 プリヤ・ラマナサン"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q181",
+          "number": 181,
+          "stem": "What is stated about the Fall Safety & Compliance Workshops?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They are held in the afternoon."
+            },
+            {
+              "id": "B",
+              "text": "They are optional for warehouse staff."
+            },
+            {
+              "id": "C",
+              "text": "They last two and a half hours."
+            },
+            {
+              "id": "D",
+              "text": "They include a written final exam."
+            }
+          ],
+          "answerId": "C",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s12-d1-n1",
+              "keyPoint": "All workshops run from 9:00 A.M. to 11:30 A.M."
+            }
+          ],
+          "explanationJa": "注記に「すべての研修は午前9時から午前11時30分まで」とあるため、所要時間が2時間半であることを示すCが正解です。",
+          "translationJa": {
+            "text": "秋季安全・コンプライアンス研修について述べられていることは何ですか。",
+            "choices": {
+              "A": "午後に開催される",
+              "B": "倉庫スタッフは任意参加である",
+              "C": "2時間半にわたって行われる",
+              "D": "筆記の最終試験が含まれる"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "開催時間は午前9時から11時30分までであり、午後ではありません。",
+            "B": "正社員は全員参加が必須（mandatory）であり、任意参加ではありません。",
+            "C": "午前9時から11時30分までは2時間30分であり、two and a half hoursと一致します。",
+            "D": "受講前にオンラインクイズを完了する必要はありますが、研修内の筆記最終試験については書かれていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "mandatory",
+              "meaningJa": "必須の・義務の"
+            },
+            {
+              "term": "compliance",
+              "meaningJa": "法令遵守・コンプライアンス"
+            },
+            {
+              "term": "intranet",
+              "meaningJa": "社内ネットワーク（イントラネット）"
+            }
+          ]
+        },
+        {
+          "id": "m03-q182",
+          "number": 182,
+          "stem": "Why can Ms. Ramanathan's team not attend their originally assigned workshop?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They must support a rescheduled audit."
+            },
+            {
+              "id": "B",
+              "text": "They will be traveling to another branch."
+            },
+            {
+              "id": "C",
+              "text": "They have not completed the online quiz."
+            },
+            {
+              "id": "D",
+              "text": "Their morning shift starts too early."
+            }
+          ],
+          "answerId": "A",
+          "skill": "理由・目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s12-d2-g2",
+              "keyPoint": "our regional inventory audit has been moved to the morning of October 15 ... needed on the floor to assist the auditors"
+            }
+          ],
+          "explanationJa": "メール第2段落に、地域在庫監査が10月15日午前に変更され、チーム全員が監査員の補助にあたる必要があると書かれているため、Aが正解です。",
+          "translationJa": {
+            "text": "ラマナサン氏のチームが当初割り当てられた研修に参加できない理由は何ですか。",
+            "choices": {
+              "A": "日程変更された監査を補助する必要があるため",
+              "B": "別支店へ出張する予定があるため",
+              "C": "オンラインクイズを完了していないため",
+              "D": "午前シフトの開始が早すぎるため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "地域在庫監査が10月15日午前に移動し、監査員を補助するため現場に出る必要があると明記されています。",
+            "B": "別支店への出張についてはメールに一切触れられていません。",
+            "C": "オンラインクイズは来週末までに完了するよう伝えており、不参加の理由ではありません。",
+            "D": "シフト調整のしやすさは全員を同じ振替回にしたい理由であり、10月15日の不参加理由ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "inventory audit",
+              "meaningJa": "在庫監査"
+            },
+            {
+              "term": "rescheduled",
+              "meaningJa": "日程変更された"
+            },
+            {
+              "term": "shift coverage",
+              "meaningJa": "シフトの人員配置・カバー"
+            }
+          ]
+        },
+        {
+          "id": "m03-q183",
+          "number": 183,
+          "stem": "Who was originally scheduled to teach Ms. Ramanathan's team?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Nadia Osei"
+            },
+            {
+              "id": "B",
+              "text": "Claire Morales"
+            },
+            {
+              "id": "C",
+              "text": "David Park"
+            },
+            {
+              "id": "D",
+              "text": "Kenji Sato"
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s12-d1-r2",
+              "keyPoint": "Session B | October 15 | Birch Hall | Kenji Sato | Warehouse Operations"
+            },
+            {
+              "ref": "m03-p7-s12-d2-g2",
+              "keyPoint": "all twelve members of my Warehouse Operations team"
+            }
+          ],
+          "explanationJa": "メールからラマナサン氏のチームは倉庫運営部（Warehouse Operations）であり、スケジュール表で同部署に割り当てられているセッションBの講師はKenji SatoなのでDが正解です。",
+          "translationJa": {
+            "text": "当初、ラマナサン氏のチームを担当する予定だった講師は誰ですか。",
+            "choices": {
+              "A": "ナディア・オセイ",
+              "B": "クレア・モラレス",
+              "C": "デイビッド・パーク",
+              "D": "ケンジ・サトウ"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ナディア・オセイは車両・配車部（Fleet & Dispatch）向けのセッションAの講師です。",
+            "B": "クレア・モラレスは顧客管理部（Customer Accounts）向けのセッションCの講師です。",
+            "C": "デイビッド・パークは振替希望先であるセッションDの講師で、当初の予定ではありません。",
+            "D": "倉庫運営部に割り当てられた10月15日のセッションBの講師はケンジ・サトウです。"
+          },
+          "vocabulary": [
+            {
+              "term": "assigned",
+              "meaningJa": "割り当てられた"
+            },
+            {
+              "term": "warehouse operations",
+              "meaningJa": "倉庫運営"
+            },
+            {
+              "term": "make-up session",
+              "meaningJa": "振替セッション・補講"
+            }
+          ]
+        },
+        {
+          "id": "m03-q184",
+          "number": 184,
+          "stem": "If Ms. Ramanathan's request is approved, where will her team attend the workshop?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Cedar Room"
+            },
+            {
+              "id": "B",
+              "text": "Birch Hall"
+            },
+            {
+              "id": "C",
+              "text": "Maple Room"
+            },
+            {
+              "id": "D",
+              "text": "The main warehouse floor"
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s12-d1-r4",
+              "keyPoint": "Session D | October 22 | Birch Hall | David Park | Open / Make-up Session"
+            },
+            {
+              "ref": "m03-p7-s12-d2-g3",
+              "keyPoint": "Could you move our group to the make-up session later in the month?"
+            }
+          ],
+          "explanationJa": "メールで振替セッション（make-up session）への移動を希望しており、スケジュール表で振替セッションに該当するセッションDの会場はBirch HallなのでBが正解です。",
+          "translationJa": {
+            "text": "ラマナサン氏の依頼が承認された場合、チームはどこで研修を受けますか。",
+            "choices": {
+              "A": "シダールーム",
+              "B": "バーチホール",
+              "C": "メープルルーム",
+              "D": "メイン倉庫フロア"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "シダールームは10月10日のセッションAの会場です。",
+            "B": "振替セッションである10月22日のセッションDはバーチホールで開催されます。",
+            "C": "メープルルームは10月18日のセッションCの会場です。",
+            "D": "倉庫フロアは10月15日の監査対応を行う場所であり、研修会場ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "approve",
+              "meaningJa": "承認する"
+            },
+            {
+              "term": "coordinate",
+              "meaningJa": "調整する"
+            },
+            {
+              "term": "transfer request",
+              "meaningJa": "振替依頼"
+            }
+          ]
+        },
+        {
+          "id": "m03-q185",
+          "number": 185,
+          "stem": "What must every employee do prior to attending a workshop?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Finish a brief online quiz"
+            },
+            {
+              "id": "B",
+              "text": "Sign a shift-coverage form"
+            },
+            {
+              "id": "C",
+              "text": "E-mail Mr. Kowalski directly"
+            },
+            {
+              "id": "D",
+              "text": "Bring a printed safety manual"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s12-d1-n1",
+              "keyPoint": "Before attending, employees must complete the ten-minute safety handbook quiz on the company intranet."
+            }
+          ],
+          "explanationJa": "注記に「受講前に、社員は社内イントラネット上の10分間の安全マニュアル確認クイズを完了する必要がある」とあるため、Aが正解です。",
+          "translationJa": {
+            "text": "すべての社員は研修に参加する前に何をしなければなりませんか。",
+            "choices": {
+              "A": "短いオンラインクイズを終える",
+              "B": "シフト調整用紙に署名する",
+              "C": "コワルスキー氏に直接メールする",
+              "D": "印刷した安全マニュアルを持参する"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "注記に、受講前にイントラネット上で10分間のクイズを完了することが義務付けられています。",
+            "B": "シフト調整用紙への署名についてはどちらの文書にも記載がありません。",
+            "C": "人事部へ振替連絡をするのは監督者（supervisors）であり、全社員の義務ではありません。",
+            "D": "安全マニュアルを印刷して持参する指示は書かれていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "prior to",
+              "meaningJa": "〜の前に"
+            },
+            {
+              "term": "handbook",
+              "meaningJa": "手引書・マニュアル"
+            },
+            {
+              "term": "notify",
+              "meaningJa": "通知する・連絡する"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s13",
+      "part": 7,
+      "setting": "アウトドア用品店のオンラインカタログ表、顧客の注文確認メール、および破損・色違いに関する交換依頼メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Kestrel Outdoor Gear"
+        },
+        {
+          "type": "person",
+          "value": "Clara Lindholm（購入者）"
+        },
+        {
+          "type": "date",
+          "value": "July 4（注文日）/ July 7（配達日・問い合わせ日）"
+        },
+        {
+          "type": "amount",
+          "value": "KO-210 Ridge Daypack $95 / KO-214 Summit Pack 35L $145 / KO-305 Glacier Flask $34 / KO-309 Trail Lantern $48、注文合計 $179 + 速達送料 $12 = $191"
+        },
+        {
+          "type": "rule",
+          "value": "商品到着から30日以内の初期不良・誤配送は返送料無料で交換。通常返品は返送料8ドル。150ドル以上の注文は標準送料無料（速達は12ドル）。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s13-d1",
+          "type": "webpage",
+          "title": "Kestrel Outdoor Gear — Summer Trail Collection",
+          "titleTranslationJa": "ケストレル・アウトドアギア — サマー・トレイル・コレクション",
+          "table": {
+            "columns": [
+              "Item Code",
+              "Product Name",
+              "Available Colors",
+              "Price",
+              "Warranty"
+            ],
+            "columnsJa": [
+              "商品コード",
+              "商品名",
+              "カラー展開",
+              "価格",
+              "保証期間"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m03-p7-s13-d1-r1",
+              "cells": [
+                "KO-210",
+                "Ridge Daypack 20L",
+                "Slate, Pine",
+                "$95",
+                "2 years"
+              ],
+              "text": "KO-210 | Ridge Daypack 20L | Slate, Pine | $95 | 2 years",
+              "translationJa": "KO-210｜リッジ・デイパック 20L｜スレート、パイン｜95ドル｜2年"
+            },
+            {
+              "id": "m03-p7-s13-d1-r2",
+              "cells": [
+                "KO-214",
+                "Summit Pack 35L",
+                "Charcoal, Rust",
+                "$145",
+                "5 years"
+              ],
+              "text": "KO-214 | Summit Pack 35L | Charcoal, Rust | $145 | 5 years",
+              "translationJa": "KO-214｜サミット・パック 35L｜チャコール、ラスト｜145ドル｜5年"
+            },
+            {
+              "id": "m03-p7-s13-d1-r3",
+              "cells": [
+                "KO-305",
+                "Glacier Insulated Flask",
+                "Cobalt, Sand, Pine",
+                "$34",
+                "3 years"
+              ],
+              "text": "KO-305 | Glacier Insulated Flask | Cobalt, Sand, Pine | $34 | 3 years",
+              "translationJa": "KO-305｜グレイシャー断熱フラスク｜コバルト、サンド、パイン｜34ドル｜3年"
+            },
+            {
+              "id": "m03-p7-s13-d1-r4",
+              "cells": [
+                "KO-309",
+                "Trail Solar Lantern",
+                "Amber, Slate",
+                "$48",
+                "1 year"
+              ],
+              "text": "KO-309 | Trail Solar Lantern | Amber, Slate | $48 | 1 year",
+              "translationJa": "KO-309｜トレイル・ソーラーランタン｜アンバー、スレート｜48ドル｜1年"
+            },
+            {
+              "id": "m03-p7-s13-d1-n1",
+              "text": "Standard shipping is free on orders over $150; expedited two-day delivery is available for $12. Defective or incorrectly shipped items may be exchanged within 30 days of delivery with a prepaid return label. All other returns incur an $8 return-shipping fee.",
+              "translationJa": "150ドルを超えるご注文は標準送料が無料です。2日以内の速達配送は12ドルでご利用いただけます。初期不良品または誤配送品は、配達後30日以内であれば送料前払いの返送ラベルを使って交換可能です。それ以外の返品には8ドルの返送料がかかります。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s13-d2",
+          "type": "email",
+          "header": {
+            "to": "clara.lindholm@mailport.net",
+            "from": "orders@kestrelgear.com",
+            "date": "July 4",
+            "subject": "Order Confirmation #KG-88412"
+          },
+          "headerTranslationJa": "宛先：clara.lindholm@mailport.net／差出人：orders@kestrelgear.com／日付：7月4日／件名：ご注文確認 #KG-88412",
+          "segments": [
+            {
+              "id": "m03-p7-s13-d2-g1",
+              "text": "Thank you for shopping with Kestrel Outdoor Gear, Ms. Lindholm! Your order #KG-88412 has been processed and will ship from our Denver warehouse.",
+              "translationJa": "ケストレル・アウトドアギアをご利用いただきありがとうございます、リンドホルム様。ご注文番号#KG-88412は処理が完了し、デンバー倉庫より発送されます。"
+            },
+            {
+              "id": "m03-p7-s13-d2-g2",
+              "text": "Items Ordered: 1 × KO-214 (Rust) — $145.00; 1 × KO-305 (Cobalt) — $34.00. Shipping Method: Expedited Two-Day Delivery — $12.00. Total Charged: $191.00.",
+              "translationJa": "ご注文商品：KO-214（ラスト）×1点 — 145.00ドル、KO-305（コバルト）×1点 — 34.00ドル。配送方法：2日速達配送 — 12.00ドル。請求合計：191.00ドル。"
+            },
+            {
+              "id": "m03-p7-s13-d2-g3",
+              "text": "Estimated Delivery Date: July 7. If you need assistance with your order, please reply with your order number.",
+              "translationJa": "配達予定日：7月7日。ご注文に関してご不明な点がございましたら、注文番号を添えてご返信ください。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s13-d3",
+          "type": "email",
+          "header": {
+            "to": "support@kestrelgear.com",
+            "from": "clara.lindholm@mailport.net",
+            "date": "July 7",
+            "subject": "Exchange request for Order #KG-88412"
+          },
+          "headerTranslationJa": "宛先：support@kestrelgear.com／差出人：clara.lindholm@mailport.net／日付：7月7日／件名：注文#KG-88412の交換依頼",
+          "segments": [
+            {
+              "id": "m03-p7-s13-d3-g1",
+              "text": "Hello Customer Support,",
+              "translationJa": "カスタマーサポートご担当者様"
+            },
+            {
+              "id": "m03-p7-s13-d3-g2",
+              "text": "My package for order #KG-88412 arrived on schedule this afternoon. The insulated flask is in great condition and is the exact color I ordered. However, the larger backpack has a jammed main zipper that will not close completely, and it was sent in charcoal instead of the color I selected.",
+              "translationJa": "注文#KG-88412の荷物が本日の午後、予定通り届きました。断熱フラスクは状態が良く、注文した通りの色でした。しかし、大きい方のバックパックはメインジッパーが引っかかって完全に閉まらず、しかも私が選んだ色ではなくチャコールが届きました。"
+            },
+            {
+              "id": "m03-p7-s13-d3-g3",
+              "text": "Because I am leaving for a hiking trip on July 14, could you send a replacement in the correct color right away along with a return label for the damaged pack? Please let me know when the replacement will ship.",
+              "translationJa": "7月14日にハイキング旅行へ出発するため、正しい色の交換品と破損したパック用の返送ラベルをすぐに送っていただけますか。交換品の発送日をお知らせください。"
+            },
+            {
+              "id": "m03-p7-s13-d3-g4",
+              "text": "Thank you, Clara Lindholm",
+              "translationJa": "よろしくお願いいたします。クララ・リンドホルム"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q186",
+          "number": 186,
+          "stem": "According to the Web page, which product has the longest warranty?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Ridge Daypack 20L"
+            },
+            {
+              "id": "B",
+              "text": "Glacier Insulated Flask"
+            },
+            {
+              "id": "C",
+              "text": "Trail Solar Lantern"
+            },
+            {
+              "id": "D",
+              "text": "Summit Pack 35L"
+            }
+          ],
+          "answerId": "D",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s13-d1-r2",
+              "keyPoint": "KO-214 | Summit Pack 35L | Charcoal, Rust | $145 | 5 years"
+            }
+          ],
+          "explanationJa": "カタログ表の保証期間を比較すると、Summit Pack 35Lが5年で最も長いためDが正解です。",
+          "translationJa": {
+            "text": "ウェブページによると、保証期間が最も長い商品はどれですか。",
+            "choices": {
+              "A": "リッジ・デイパック 20L",
+              "B": "グレイシャー断熱フラスク",
+              "C": "トレイル・ソーラーランタン",
+              "D": "サミット・パック 35L"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "リッジ・デイパック 20Lの保証期間は2年であり、最長ではありません。",
+            "B": "グレイシャー断熱フラスクの保証期間は3年であり、最長ではありません。",
+            "C": "トレイル・ソーラーランタンの保証期間は1年で、4商品の中で最も短いです。",
+            "D": "サミット・パック 35Lの保証期間は5年で、表の中で最も長い保証期間です。"
+          },
+          "vocabulary": [
+            {
+              "term": "warranty",
+              "meaningJa": "保証・保証期間"
+            },
+            {
+              "term": "insulated",
+              "meaningJa": "断熱の・保温保冷の"
+            },
+            {
+              "term": "prepaid return label",
+              "meaningJa": "送料前払いの返送ラベル"
+            }
+          ]
+        },
+        {
+          "id": "m03-q187",
+          "number": 187,
+          "stem": "Why did Ms. Lindholm pay $12 for shipping?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Her order totaled less than $150."
+            },
+            {
+              "id": "B",
+              "text": "She requested delivery outside the country."
+            },
+            {
+              "id": "C",
+              "text": "She chose expedited two-day delivery."
+            },
+            {
+              "id": "D",
+              "text": "She ordered an oversized backpack."
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s13-d1-n1",
+              "keyPoint": "expedited two-day delivery is available for $12."
+            },
+            {
+              "ref": "m03-p7-s13-d2-g2",
+              "keyPoint": "Shipping Method: Expedited Two-Day Delivery — $12.00."
+            }
+          ],
+          "explanationJa": "注文確認メールに「2日速達配送 — 12.00ドル」とあり、ウェブページの注記とも一致するためCが正解です。",
+          "translationJa": {
+            "text": "リンドホルム氏が送料として12ドルを支払ったのはなぜですか。",
+            "choices": {
+              "A": "注文合計が150ドル未満だったため",
+              "B": "国外への配送を依頼したため",
+              "C": "2日速達配送を選択したため",
+              "D": "大型のバックパックを注文したため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "商品合計は179ドルで150ドルを超えており、標準配送なら無料でした。",
+            "B": "国外への配送を依頼したという記載は、注文確認メールにもウェブページにもありません。",
+            "C": "注文確認メールに2日速達配送（Expedited Two-Day Delivery）を選択して12ドルと明記されています。",
+            "D": "大型商品の追加送料という規定はウェブページに記載されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "expedited delivery",
+              "meaningJa": "速達配送"
+            },
+            {
+              "term": "incur",
+              "meaningJa": "（費用・罰則などを）被る・生じさせる"
+            },
+            {
+              "term": "processed",
+              "meaningJa": "処理された"
+            }
+          ]
+        },
+        {
+          "id": "m03-q188",
+          "number": 188,
+          "stem": "Which item arrived with a defective zipper?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "KO-210"
+            },
+            {
+              "id": "B",
+              "text": "KO-214"
+            },
+            {
+              "id": "C",
+              "text": "KO-305"
+            },
+            {
+              "id": "D",
+              "text": "KO-309"
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s13-d1-r2",
+              "keyPoint": "KO-214 | Summit Pack 35L"
+            },
+            {
+              "ref": "m03-p7-s13-d2-g2",
+              "keyPoint": "1 × KO-214 (Rust) — $145.00"
+            },
+            {
+              "ref": "m03-p7-s13-d3-g2",
+              "keyPoint": "the larger backpack has a jammed main zipper"
+            }
+          ],
+          "explanationJa": "3つ目のメールでバックパックのジッパーに不具合があると述べており、注文確認メールとカタログ表を照合するとリンドホルム氏が注文したバックパックはKO-214（Summit Pack 35L）なのでBが正解です。",
+          "translationJa": {
+            "text": "ジッパーに不具合があった商品はどれですか。",
+            "choices": {
+              "A": "KO-210",
+              "B": "KO-214",
+              "C": "KO-305",
+              "D": "KO-309"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "KO-210は20Lのデイパックですが、リンドホルム氏の注文には含まれていません。",
+            "B": "注文確認メールのKO-214はカタログ表のSummit Pack 35Lであり、不具合のあったバックパックに一致します。",
+            "C": "KO-305は断熱フラスクで、3つ目のメールでは状態が良いと報告されています。",
+            "D": "KO-309はソーラーランタンであり、注文されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "jammed",
+              "meaningJa": "引っかかった・動かなくなった"
+            },
+            {
+              "term": "defective",
+              "meaningJa": "不良品の・欠陥のある"
+            },
+            {
+              "term": "replacement",
+              "meaningJa": "交換品・代替品"
+            }
+          ]
+        },
+        {
+          "id": "m03-q189",
+          "number": 189,
+          "stem": "What color replacement backpack is Ms. Lindholm requesting?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Rust"
+            },
+            {
+              "id": "B",
+              "text": "Charcoal"
+            },
+            {
+              "id": "C",
+              "text": "Cobalt"
+            },
+            {
+              "id": "D",
+              "text": "Pine"
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s13-d2-g2",
+              "keyPoint": "1 × KO-214 (Rust) — $145.00"
+            },
+            {
+              "ref": "m03-p7-s13-d3-g3",
+              "keyPoint": "could you send a replacement in the correct color right away"
+            }
+          ],
+          "explanationJa": "3つ目のメールで正しい色の交換品を依頼しており、注文確認メールではKO-214の色としてRust（ラスト）を注文しているためAが正解です。",
+          "translationJa": {
+            "text": "リンドホルム氏が交換品として希望しているバックパックの色は何ですか。",
+            "choices": {
+              "A": "ラスト",
+              "B": "チャコール",
+              "C": "コバルト",
+              "D": "パイン"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "注文確認メールにKO-214（Rust）と記載されており、これが希望する正しい色です。",
+            "B": "チャコールは誤って届いた方の色であり、希望している色ではありません。",
+            "C": "コバルトはバックパックではなく同時に注文した断熱フラスク（KO-305）の色です。",
+            "D": "パインはKO-214のカラー展開には含まれていない色です。"
+          },
+          "vocabulary": [
+            {
+              "term": "select",
+              "meaningJa": "選ぶ・選択する"
+            },
+            {
+              "term": "on schedule",
+              "meaningJa": "予定通りに"
+            },
+            {
+              "term": "hiking trip",
+              "meaningJa": "ハイキング旅行"
+            }
+          ]
+        },
+        {
+          "id": "m03-q190",
+          "number": 190,
+          "stem": "What is implied about returning the damaged backpack?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Ms. Lindholm must return it to Denver in person."
+            },
+            {
+              "id": "B",
+              "text": "Ms. Lindholm will be charged an $8 fee."
+            },
+            {
+              "id": "C",
+              "text": "It is no longer eligible for an exchange."
+            },
+            {
+              "id": "D",
+              "text": "Ms. Lindholm will not have to pay return postage."
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合・推測",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-p7-s13-d1-n1",
+              "keyPoint": "Defective or incorrectly shipped items may be exchanged within 30 days of delivery with a prepaid return label."
+            },
+            {
+              "ref": "m03-p7-s13-d3-g2",
+              "keyPoint": "has a jammed main zipper ... sent in charcoal instead of the color I selected"
+            }
+          ],
+          "explanationJa": "ウェブページの注記に、初期不良品や誤配送品は配達後30日以内であれば送料前払いの返送ラベル（prepaid return label）で交換できるとあり、本件は当日連絡かつ初期不良・誤配送のため返送料は不要（D）と推測できます。",
+          "translationJa": {
+            "text": "破損したバックパックの返送について示唆されていることは何ですか。",
+            "choices": {
+              "A": "リンドホルム氏はデンバーまで直接持ち込まなければならない",
+              "B": "リンドホルム氏に8ドルの手数料が請求される",
+              "C": "すでに交換の対象期間外である",
+              "D": "リンドホルム氏は返送料を支払う必要がない"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "デンバー倉庫から発送されたとありますが、直接持ち込む必要はありません。",
+            "B": "8ドルの返送料は初期不良・誤配送以外の通常返品に適用されるもので、本件は対象外です。",
+            "C": "配達日当日の7月7日に連絡しており、30日以内の交換期間内に十分収まっています。",
+            "D": "初期不良かつ色違いの誤配送であるため、送料前払いの返送ラベルが提供され、返送料はかかりません。"
+          },
+          "vocabulary": [
+            {
+              "term": "eligible",
+              "meaningJa": "資格がある・対象となる"
+            },
+            {
+              "term": "return postage",
+              "meaningJa": "返送料"
+            },
+            {
+              "term": "incorrectly shipped",
+              "meaningJa": "誤配送された"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s14",
+      "part": 7,
+      "setting": "市立図書館分館の改修工事に伴うお知らせ、移動図書館の巡回スケジュール表、および地域読書会主催者から館長への問い合わせメール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Alderbrook Public Library (Westside Branch)"
+        },
+        {
+          "type": "person",
+          "value": "Sonia Morales（Branch Director）/ Marcus Bell（Westside Readers Club Organizer）"
+        },
+        {
+          "type": "date",
+          "value": "August 1–September 15（休館期間）/ September 16（リニューアル開館日）/ August 8（メール送信日）"
+        },
+        {
+          "type": "rule",
+          "value": "休館中は移動図書館を4か所で巡回。返却は全停留所で可能だが、予約本受取は火曜・木曜のみ。会議室予約は9月1日から受付開始。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s14-d1",
+          "type": "notice",
+          "title": "Westside Branch Renovation Notice — Alderbrook Public Library",
+          "titleTranslationJa": "ウェストサイド分館 改修工事のお知らせ — アルダーブルック市立図書館",
+          "segments": [
+            {
+              "id": "m03-p7-s14-d1-p1",
+              "text": "The Westside Branch of the Alderbrook Public Library will close for interior renovations from August 1 through September 15. Upgrades include expanded study booths, new LED lighting, and a modernized community meeting room with updated audio-visual equipment.",
+              "translationJa": "アルダーブルック市立図書館ウェストサイド分館は、内装改修工事のため8月1日から9月15日まで休館いたします。改修には学習ブースの増設、新しいLED照明の導入、最新の視聴覚設備を備えた地域会議室の刷新が含まれます。"
+            },
+            {
+              "id": "m03-p7-s14-d1-p2",
+              "text": "During the closure, our Mobile Bookmobile will serve neighborhood residents at four temporary stops. All late fees on Westside Branch materials are waived while the building is closed. The renovated branch will reopen on September 16, and online reservations for the community meeting room will open on September 1.",
+              "translationJa": "休館中は、移動図書館が4か所の臨時停留所で地域住民の皆様にサービスを提供します。休館期間中、ウェストサイド分館の資料に対する延滞料金はすべて免除されます。改修後の分館は9月16日に再開館し、地域会議室のオンライン予約は9月1日から受付を開始します。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s14-d2",
+          "type": "schedule",
+          "title": "Mobile Bookmobile Temporary Schedule (August 1 – September 15)",
+          "titleTranslationJa": "移動図書館 臨時巡回スケジュール（8月1日〜9月15日）",
+          "table": {
+            "columns": [
+              "Day",
+              "Location",
+              "Hours",
+              "Available Services"
+            ],
+            "columnsJa": [
+              "曜日",
+              "場所",
+              "時間帯",
+              "利用可能サービス"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m03-p7-s14-d2-r1",
+              "cells": [
+                "Tuesday",
+                "Oakridge Park Lot",
+                "10:00 A.M. – 2:00 P.M.",
+                "Returns, browsing, hold pickups"
+              ],
+              "text": "Tuesday | Oakridge Park Lot | 10:00 A.M. – 2:00 P.M. | Returns, browsing, hold pickups",
+              "translationJa": "火曜日｜オークリッジ公園駐車場｜午前10時〜午後2時｜返却、閲覧・貸出、予約本受取"
+            },
+            {
+              "id": "m03-p7-s14-d2-r2",
+              "cells": [
+                "Wednesday",
+                "Riverbend Plaza",
+                "1:00 P.M. – 5:00 P.M.",
+                "Returns, browsing, library card sign-up"
+              ],
+              "text": "Wednesday | Riverbend Plaza | 1:00 P.M. – 5:00 P.M. | Returns, browsing, library card sign-up",
+              "translationJa": "水曜日｜リバーベンド・プラザ｜午後1時〜午後5時｜返却、閲覧・貸出、利用カード作成"
+            },
+            {
+              "id": "m03-p7-s14-d2-r3",
+              "cells": [
+                "Thursday",
+                "Linden Community Center",
+                "2:00 P.M. – 6:30 P.M.",
+                "Returns, browsing, hold pickups"
+              ],
+              "text": "Thursday | Linden Community Center | 2:00 P.M. – 6:30 P.M. | Returns, browsing, hold pickups",
+              "translationJa": "木曜日｜リンデン地域センター｜午後2時〜午後6時30分｜返却、閲覧・貸出、予約本受取"
+            },
+            {
+              "id": "m03-p7-s14-d2-r4",
+              "cells": [
+                "Saturday",
+                "Elm Street Market",
+                "9:30 A.M. – 1:30 P.M.",
+                "Returns, children's story hour, browsing"
+              ],
+              "text": "Saturday | Elm Street Market | 9:30 A.M. – 1:30 P.M. | Returns, children's story hour, browsing",
+              "translationJa": "土曜日｜エルム通りマーケット｜午前9時30分〜午後1時30分｜返却、子ども向け読み聞かせ、閲覧・貸出"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s14-d3",
+          "type": "email",
+          "header": {
+            "to": "s.morales@alderbrooklibrary.org",
+            "from": "marcus.bell@westsideclub.org",
+            "date": "August 8",
+            "subject": "Bookmobile pickup and community room inquiry"
+          },
+          "headerTranslationJa": "宛先：s.morales@alderbrooklibrary.org／差出人：marcus.bell@westsideclub.org／日付：8月8日／件名：移動図書館での受取および会議室のお問い合わせ",
+          "segments": [
+            {
+              "id": "m03-p7-s14-d3-g1",
+              "text": "Dear Ms. Morales,",
+              "translationJa": "モラレス館長様"
+            },
+            {
+              "id": "m03-p7-s14-d3-g2",
+              "text": "I received a notification that two reserved novels for our Westside Readers Club are ready for pickup. Because I work until 5:00 P.M. on weekdays, I can only visit the bookmobile after 5:15 P.M. I also have three audiobooks from the Westside Branch that were due on August 3, and I want to confirm whether I will owe any late charges when I bring them back.",
+              "translationJa": "ウェストサイド読書会向けに予約していた小説2冊の受取準備ができたという通知を受け取りました。平日は午後5時まで仕事があるため、移動図書館に行けるのは午後5時15分以降だけです。また、8月3日が返却期限だったウェストサイド分館のオーディオブックが3点あるのですが、返却時に延滞料金がかかるかどうか確認したいです。"
+            },
+            {
+              "id": "m03-p7-s14-d3-g3",
+              "text": "Finally, our club hopes to hold its autumn kickoff discussion in the renovated community meeting room on September 24. Please let me know when I can submit a room reservation.",
+              "translationJa": "最後に、私たちの読書会では9月24日に改修後の地域会議室で秋の初回ディスカッションを開きたいと考えております。いつから会議室の予約を申し込めるか教えてください。"
+            },
+            {
+              "id": "m03-p7-s14-d3-g4",
+              "text": "Best regards, Marcus Bell",
+              "translationJa": "よろしくお願いいたします。マーカス・ベル"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q191",
+          "number": 191,
+          "stem": "What is NOT mentioned as part of the Westside Branch renovation?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A larger outdoor parking area"
+            },
+            {
+              "id": "B",
+              "text": "Additional study booths"
+            },
+            {
+              "id": "C",
+              "text": "New LED lighting"
+            },
+            {
+              "id": "D",
+              "text": "Upgraded audio-visual equipment"
+            }
+          ],
+          "answerId": "A",
+          "skill": "NOT問題",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s14-d1-p1",
+              "keyPoint": "Upgrades include expanded study booths, new LED lighting, and a modernized community meeting room with updated audio-visual equipment."
+            }
+          ],
+          "explanationJa": "お知らせの第1段落に学習ブースの増設、新しいLED照明、視聴覚設備の更新は記載されていますが、屋外駐車場の拡張（A）は言及されていません。",
+          "translationJa": {
+            "text": "ウェストサイド分館の改修内容として言及されていないものはどれですか。",
+            "choices": {
+              "A": "より広い屋外駐車場",
+              "B": "追加の学習ブース",
+              "C": "新しいLED照明",
+              "D": "更新された視聴覚設備"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "屋外駐車場の拡張についてはお知らせに一切記載がなく、これが正解です。",
+            "B": "「expanded study booths」として学習ブースの増設が明記されています。",
+            "C": "「new LED lighting」として新しいLED照明の導入が明記されています。",
+            "D": "「updated audio-visual equipment」として視聴覚設備の更新が明記されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "interior renovation",
+              "meaningJa": "内装改修工事"
+            },
+            {
+              "term": "waive",
+              "meaningJa": "（料金・要件などを）免除する"
+            },
+            {
+              "term": "hold pickup",
+              "meaningJa": "予約本の受け取り"
+            }
+          ]
+        },
+        {
+          "id": "m03-q192",
+          "number": 192,
+          "stem": "Where can residents register for a new library card during the closure?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Oakridge Park Lot"
+            },
+            {
+              "id": "B",
+              "text": "Riverbend Plaza"
+            },
+            {
+              "id": "C",
+              "text": "Linden Community Center"
+            },
+            {
+              "id": "D",
+              "text": "Elm Street Market"
+            }
+          ],
+          "answerId": "B",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s14-d2-r2",
+              "keyPoint": "Wednesday | Riverbend Plaza | 1:00 P.M. – 5:00 P.M. | Returns, browsing, library card sign-up"
+            }
+          ],
+          "explanationJa": "移動図書館のスケジュール表で「library card sign-up（利用カード作成）」が提供されているのは水曜日のRiverbend PlazaなのでBが正解です。",
+          "translationJa": {
+            "text": "休館中に住民が新しい図書館利用カードを登録できる場所はどこですか。",
+            "choices": {
+              "A": "オークリッジ公園駐車場",
+              "B": "リバーベンド・プラザ",
+              "C": "リンデン地域センター",
+              "D": "エルム通りマーケット"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "オークリッジ公園駐車場の提供サービスは返却・閲覧・予約本受取のみです。",
+            "B": "リバーベンド・プラザでは水曜日に「library card sign-up」が利用できます。",
+            "C": "リンデン地域センターの提供サービスは返却・閲覧・予約本受取のみです。",
+            "D": "エルム通りマーケットの提供サービスは返却・読み聞かせ・閲覧のみです。"
+          },
+          "vocabulary": [
+            {
+              "term": "sign-up",
+              "meaningJa": "新規登録・申し込み"
+            },
+            {
+              "term": "browsing",
+              "meaningJa": "閲覧・書棚を見て回ること"
+            },
+            {
+              "term": "story hour",
+              "meaningJa": "読み聞かせの時間"
+            }
+          ]
+        },
+        {
+          "id": "m03-q193",
+          "number": 193,
+          "stem": "Which bookmobile stop should Mr. Bell visit to pick up his reserved novels?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Oakridge Park Lot"
+            },
+            {
+              "id": "B",
+              "text": "Riverbend Plaza"
+            },
+            {
+              "id": "C",
+              "text": "Linden Community Center"
+            },
+            {
+              "id": "D",
+              "text": "Elm Street Market"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s14-d2-r3",
+              "keyPoint": "Thursday | Linden Community Center | 2:00 P.M. – 6:30 P.M. | Returns, browsing, hold pickups"
+            },
+            {
+              "ref": "m03-p7-s14-d3-g2",
+              "keyPoint": "two reserved novels ... ready for pickup. ... I can only visit the bookmobile after 5:15 P.M."
+            }
+          ],
+          "explanationJa": "ベル氏は午後5時15分以降しか訪問できず、予約本受取（hold pickups）を希望しています。表で午後5時15分以降も営業し、かつ予約本受取に対応しているのは木曜日のLinden Community Center（午後2時〜6時30分）だけなのでCが正解です。",
+          "translationJa": {
+            "text": "ベル氏が予約した小説を受け取るには、どの移動図書館の停留所へ行くべきですか。",
+            "choices": {
+              "A": "オークリッジ公園駐車場",
+              "B": "リバーベンド・プラザ",
+              "C": "リンデン地域センター",
+              "D": "エルム通りマーケット"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "オークリッジ公園駐車場は予約本受取に対応していますが、午後2時で終了するため間に合いません。",
+            "B": "リバーベンド・プラザは午後5時終了であり、予約本受取にも対応していません。",
+            "C": "リンデン地域センターは午後6時30分まで営業しており、予約本受取にも対応しているため条件を満たします。",
+            "D": "エルム通りマーケットは午後1時30分終了で、予約本受取にも対応していません。"
+          },
+          "vocabulary": [
+            {
+              "term": "reserved",
+              "meaningJa": "予約済みの"
+            },
+            {
+              "term": "notification",
+              "meaningJa": "通知・連絡"
+            },
+            {
+              "term": "audiobook",
+              "meaningJa": "オーディオブック（朗読音声本）"
+            }
+          ]
+        },
+        {
+          "id": "m03-q194",
+          "number": 194,
+          "stem": "What will Ms. Morales most likely tell Mr. Bell about his audiobooks?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They must be returned to the main branch."
+            },
+            {
+              "id": "B",
+              "text": "They cannot be accepted at the bookmobile."
+            },
+            {
+              "id": "C",
+              "text": "They will incur a five-day late fee."
+            },
+            {
+              "id": "D",
+              "text": "No overdue charge will be applied."
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s14-d1-p2",
+              "keyPoint": "All late fees on Westside Branch materials are waived while the building is closed."
+            },
+            {
+              "ref": "m03-p7-s14-d3-g2",
+              "keyPoint": "three audiobooks from the Westside Branch that were due on August 3"
+            }
+          ],
+          "explanationJa": "お知らせの第2段落に「休館期間中、ウェストサイド分館の資料に対する延滞料金はすべて免除される」とあるため、8月3日が期限だったオーディオブックにも延滞料金はかからない（D）と伝えるはずです。",
+          "translationJa": {
+            "text": "モラレス館長はベル氏のオーディオブックについて、おそらく何と伝えますか。",
+            "choices": {
+              "A": "本館へ返却しなければならない",
+              "B": "移動図書館では受け付けられない",
+              "C": "5日分の延滞料金が発生する",
+              "D": "延滞料金は一切かからない"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "本館への返却義務についてはどの文書にも記載されていません。",
+            "B": "移動図書館のすべての停留所で返却（Returns）が受け付けられています。",
+            "C": "8月3日から8月8日まで5日経過していますが、休館中は延滞料金が免除されるため誤りです。",
+            "D": "休館期間中（8月1日〜9月15日）はウェストサイド分館資料の延滞料金が全額免除されます。"
+          },
+          "vocabulary": [
+            {
+              "term": "overdue",
+              "meaningJa": "期限を過ぎた・延滞した"
+            },
+            {
+              "term": "due",
+              "meaningJa": "返却期限の・支払期日の"
+            },
+            {
+              "term": "closure",
+              "meaningJa": "休館・閉鎖"
+            }
+          ]
+        },
+        {
+          "id": "m03-q195",
+          "number": 195,
+          "stem": "When is the earliest date Mr. Bell can reserve the community meeting room?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "August 8"
+            },
+            {
+              "id": "B",
+              "text": "August 15"
+            },
+            {
+              "id": "C",
+              "text": "September 1"
+            },
+            {
+              "id": "D",
+              "text": "September 16"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s14-d1-p2",
+              "keyPoint": "online reservations for the community meeting room will open on September 1."
+            },
+            {
+              "ref": "m03-p7-s14-d3-g3",
+              "keyPoint": "Please let me know when I can submit a room reservation."
+            }
+          ],
+          "explanationJa": "ベル氏がいつから地域会議室の予約を申し込めるか尋ねており、お知らせ第2段落に「オンライン予約は9月1日から受付開始」とあるためCが正解です。",
+          "translationJa": {
+            "text": "ベル氏が地域会議室を予約できる最も早い日はいつですか。",
+            "choices": {
+              "A": "8月8日",
+              "B": "8月15日",
+              "C": "9月1日",
+              "D": "9月16日"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "8月8日はベル氏がメールを送信した日であり、予約開始日ではありません。",
+            "B": "8月15日はどの文書にも記載されていない日付です。",
+            "C": "お知らせに「online reservations for the community meeting room will open on September 1」と明記されています。",
+            "D": "9月16日は分館のリニューアル開館日であり、予約受付開始日ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "kickoff",
+              "meaningJa": "初回・開始の"
+            },
+            {
+              "term": "submit",
+              "meaningJa": "提出する・申し込む"
+            },
+            {
+              "term": "renovated",
+              "meaningJa": "改修された"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s15",
+      "part": 7,
+      "setting": "バイオテクノロジー企業の出張旅費精算規定（表付き）、臨床データ会議の参加登録領収書、および経理担当者からの精算確認メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Veridian Biotech / Midwest Clinical Data Summit"
+        },
+        {
+          "type": "person",
+          "value": "Elena Park（Senior Analyst）/ Grant Holloway（Accounting Specialist）"
+        },
+        {
+          "type": "date",
+          "value": "November 12–13（会議開催日）/ November 18（経理メール送信日）"
+        },
+        {
+          "type": "amount",
+          "value": "Tier 1大都市 宿泊上限$230・食費$75/日、Tier 2中核都市（Columbus含む）宿泊上限$175・食費$60/日、Tier 3その他 宿泊上限$135・食費$50/日。会議参加費$490（11月12日・13日の昼食含む）。"
+        },
+        {
+          "type": "rule",
+          "value": "会議参加費に含まれる食事の分は別途食費精算不可。15ドル以上の領収書は明細付き（itemized）が必要。前泊・延泊の宿泊費は業務上の理由を記した上長の事前承認メールが必要。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s15-d1",
+          "type": "policy",
+          "title": "Veridian Biotech — Domestic Travel & Expense Reimbursement Policy",
+          "titleTranslationJa": "ヴェリディアン・バイオテック — 国内出張旅費・経費精算規定",
+          "table": {
+            "columns": [
+              "Destination Tier",
+              "Example Cities",
+              "Max Hotel Rate / Night",
+              "Daily Meal Allowance"
+            ],
+            "columnsJa": [
+              "出張先区分",
+              "対象都市例",
+              "宿泊費上限／泊",
+              "1日あたり食費上限"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m03-p7-s15-d1-r1",
+              "cells": [
+                "Tier 1 (Major Metro)",
+                "New York, San Francisco, Boston",
+                "$230",
+                "$75"
+              ],
+              "text": "Tier 1 (Major Metro) | New York, San Francisco, Boston | $230 | $75",
+              "translationJa": "ティア1（主要大都市）｜ニューヨーク、サンフランシスコ、ボストン｜230ドル｜75ドル"
+            },
+            {
+              "id": "m03-p7-s15-d1-r2",
+              "cells": [
+                "Tier 2 (Regional Hub)",
+                "Columbus, Austin, Minneapolis",
+                "$175",
+                "$60"
+              ],
+              "text": "Tier 2 (Regional Hub) | Columbus, Austin, Minneapolis | $175 | $60",
+              "translationJa": "ティア2（地域中核都市）｜コロンバス、オースティン、ミネアポリス｜175ドル｜60ドル"
+            },
+            {
+              "id": "m03-p7-s15-d1-r3",
+              "cells": [
+                "Tier 3 (Other Cities)",
+                "All other domestic locations",
+                "$135",
+                "$50"
+              ],
+              "text": "Tier 3 (Other Cities) | All other domestic locations | $135 | $50",
+              "translationJa": "ティア3（その他の都市）｜その他すべての国内都市｜135ドル｜50ドル"
+            },
+            {
+              "id": "m03-p7-s15-d1-n1",
+              "text": "Itemized receipts are required for all expenses of $15 or more. Meals already provided as part of a conference registration fee may not be claimed separately. Hotel stays outside official event dates require a supervisor's written approval noting the business reason.",
+              "translationJa": "15ドル以上のすべての経費には明細付き領収書が必要です。会議参加費の一部としてすでに提供された食事は、別途精算申請できません。公式なイベント日程外の宿泊については、業務上の理由を明記した上長の書面による承認が必要です。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s15-d2",
+          "type": "receipt",
+          "title": "Midwest Clinical Data Summit — Registration Receipt",
+          "titleTranslationJa": "中西部臨床データサミット — 参加登録領収書",
+          "segments": [
+            {
+              "id": "m03-p7-s15-d2-p1",
+              "text": "Attendee: Elena Park, Senior Analyst, Veridian Biotech. Event Dates: November 12–13. Venue: Scioto Convention Center, Columbus, OH.",
+              "translationJa": "参加者：エレナ・パーク（シニアアナリスト、ヴェリディアン・バイオテック）。開催日程：11月12日〜13日。会場：オハイオ州コロンバス、サイオト・コンベンションセンター。"
+            },
+            {
+              "id": "m03-p7-s15-d2-p2",
+              "text": "Registration Type: Full Two-Day Pass — $490.00 (Paid by Corporate Card). Included Benefits: Access to all keynote and breakout sessions, digital proceedings, and catered lunches on both November 12 and November 13.",
+              "translationJa": "登録区分：2日間フルパス — 490.00ドル（法人カード決済済み）。含まれる特典：すべての基調講演および分科会への参加、デジタル論文集、11月12日・13日両日のケータリング昼食。"
+            }
+          ]
+        },
+        {
+          "id": "m03-p7-s15-d3",
+          "type": "email",
+          "header": {
+            "to": "e.park@veridianbiotech.com",
+            "from": "g.holloway@veridianbiotech.com",
+            "date": "November 18",
+            "subject": "Action needed: Expense report #ER-4092"
+          },
+          "headerTranslationJa": "宛先：e.park@veridianbiotech.com／差出人：g.holloway@veridianbiotech.com／日付：11月18日／件名：要対応：経費精算書 #ER-4092",
+          "segments": [
+            {
+              "id": "m03-p7-s15-d3-g1",
+              "text": "Hi Elena,",
+              "translationJa": "エレナさん、こんにちは。"
+            },
+            {
+              "id": "m03-p7-s15-d3-g2",
+              "text": "I reviewed expense report #ER-4092 for your trip to the Midwest Clinical Data Summit. Your hotel rate of $168 per night for November 11 and November 12 is within our nightly limit, and your conference registration receipt is in order. However, two items need attention before I can approve payment.",
+              "translationJa": "中西部臨床データサミット出張に関する経費精算書#ER-4092を確認しました。11月11日と12日の1泊168ドルの宿泊費は当社の1泊上限内に収まっており、会議参加登録の領収書も問題ありません。ただし、支払いを承認する前に2点ほど確認が必要です。"
+            },
+            {
+              "id": "m03-p7-s15-d3-g3",
+              "text": "First, you submitted a $24 lunch receipt dated November 12, which cannot be reimbursed under company policy because lunch was included in your summit pass. Second, since you checked in on November 11—the night before the summit opened—please forward your manager's approval e-mail explaining the early arrival so I can clear that hotel night.",
+              "translationJa": "1点目として、11月12日付の24ドルの昼食領収書が提出されていますが、サミットパスに昼食が含まれていたため社内規定上精算できません。2点目として、サミット開幕前日の11月11日にチェックインされているため、前泊の宿泊費を処理できるよう、早期到着の理由を記した上長の承認メールを転送してください。"
+            },
+            {
+              "id": "m03-p7-s15-d3-g4",
+              "text": "Once I remove the lunch claim and receive the approval e-mail, your reimbursement will be issued in Friday's payroll run. Best, Grant Holloway, Accounting",
+              "translationJa": "昼食の申請を取り下げ、承認メールを受領次第、金曜日の給与振込に合わせて精算金をお支払いします。よろしくお願いいたします。経理部 グラント・ホロウェイ"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q196",
+          "number": 196,
+          "stem": "According to the policy, when is an itemized receipt mandatory?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Only for international flights"
+            },
+            {
+              "id": "B",
+              "text": "For any expense of $15 or more"
+            },
+            {
+              "id": "C",
+              "text": "Only for Tier 1 city hotels"
+            },
+            {
+              "id": "D",
+              "text": "For all meals under $50"
+            }
+          ],
+          "answerId": "B",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s15-d1-n1",
+              "keyPoint": "Itemized receipts are required for all expenses of $15 or more."
+            }
+          ],
+          "explanationJa": "旅費規定の注記に「15ドル以上のすべての経費には明細付き領収書が必要」と明記されているため、Bが正解です。",
+          "translationJa": {
+            "text": "規定によると、明細付き領収書が必須となるのはどのような場合ですか。",
+            "choices": {
+              "A": "国際線航空券の場合のみ",
+              "B": "15ドル以上のすべての経費の場合",
+              "C": "ティア1都市のホテルの場合のみ",
+              "D": "50ドル未満のすべての食事の場合"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "本規定は国内出張旅費規定であり、国際線航空券については触れられていません。",
+            "B": "注記に「Itemized receipts are required for all expenses of $15 or more」と明記されています。",
+            "C": "ティア1都市のホテルに限定されず、15ドル以上のすべての経費が対象です。",
+            "D": "50ドル未満の食事ではなく、15ドル以上の経費が明細付き領収書の対象です。"
+          },
+          "vocabulary": [
+            {
+              "term": "reimbursement",
+              "meaningJa": "経費精算・払い戻し"
+            },
+            {
+              "term": "itemized receipt",
+              "meaningJa": "明細付き領収書"
+            },
+            {
+              "term": "allowance",
+              "meaningJa": "手当・支給上限額"
+            }
+          ]
+        },
+        {
+          "id": "m03-q197",
+          "number": 197,
+          "stem": "How was Ms. Park's conference registration fee paid?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "By personal check"
+            },
+            {
+              "id": "B",
+              "text": "By bank transfer"
+            },
+            {
+              "id": "C",
+              "text": "With cash at the venue"
+            },
+            {
+              "id": "D",
+              "text": "With a company credit card"
+            }
+          ],
+          "answerId": "D",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s15-d2-p2",
+              "keyPoint": "Full Two-Day Pass — $490.00 (Paid by Corporate Card)."
+            }
+          ],
+          "explanationJa": "参加登録領収書に「Paid by Corporate Card（法人カード決済済み）」と明記されているため、Dが正解です。",
+          "translationJa": {
+            "text": "パーク氏の会議参加費はどのように支払われましたか。",
+            "choices": {
+              "A": "個人小切手で",
+              "B": "銀行振込で",
+              "C": "会場で現金にて",
+              "D": "法人のクレジットカードで"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "個人小切手での支払いについては記載されていません。",
+            "B": "銀行振込については領収書にもメールにも記載がありません。",
+            "C": "会場での現金払いではなく、すでにカードで決済されています。",
+            "D": "領収書に「Paid by Corporate Card」とあり、法人カードで支払われたことが分かります。"
+          },
+          "vocabulary": [
+            {
+              "term": "corporate card",
+              "meaningJa": "法人カード"
+            },
+            {
+              "term": "breakout session",
+              "meaningJa": "分科会"
+            },
+            {
+              "term": "proceedings",
+              "meaningJa": "会議録・論文集"
+            }
+          ]
+        },
+        {
+          "id": "m03-q198",
+          "number": 198,
+          "stem": "What is the maximum nightly hotel rate allowed for Ms. Park's trip to Columbus?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$175"
+            },
+            {
+              "id": "B",
+              "text": "$135"
+            },
+            {
+              "id": "C",
+              "text": "$168"
+            },
+            {
+              "id": "D",
+              "text": "$230"
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s15-d1-r2",
+              "keyPoint": "Tier 2 (Regional Hub) | Columbus, Austin, Minneapolis | $175 | $60"
+            },
+            {
+              "ref": "m03-p7-s15-d2-p1",
+              "keyPoint": "Venue: Scioto Convention Center, Columbus, OH."
+            }
+          ],
+          "explanationJa": "領収書から出張先はオハイオ州コロンバスであり、旅費規定の表でColumbusはTier 2（宿泊費上限175ドル／泊）に該当するためAが正解です。",
+          "translationJa": {
+            "text": "パーク氏のコロンバス出張で認められている1泊あたりの宿泊費上限はいくらですか。",
+            "choices": {
+              "A": "175ドル",
+              "B": "135ドル",
+              "C": "168ドル",
+              "D": "230ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "コロンバスは規定表のTier 2（地域中核都市）に含まれており、宿泊費上限は1泊175ドルです。",
+            "B": "135ドルはTier 3（その他の都市）の宿泊費上限です。",
+            "C": "168ドルはパーク氏が実際に宿泊した1泊あたりの料金であり、規定の上限額ではありません。",
+            "D": "230ドルはニューヨークやボストンなどTier 1（主要大都市）の宿泊費上限です。"
+          },
+          "vocabulary": [
+            {
+              "term": "nightly limit",
+              "meaningJa": "1泊あたりの上限"
+            },
+            {
+              "term": "regional hub",
+              "meaningJa": "地域中核都市"
+            },
+            {
+              "term": "domestic",
+              "meaningJa": "国内の"
+            }
+          ]
+        },
+        {
+          "id": "m03-q199",
+          "number": 199,
+          "stem": "Why was Ms. Park's November 12 lunch receipt rejected?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It exceeded her $60 daily meal allowance."
+            },
+            {
+              "id": "B",
+              "text": "It was not an itemized receipt."
+            },
+            {
+              "id": "C",
+              "text": "Lunch was already covered by her conference pass."
+            },
+            {
+              "id": "D",
+              "text": "She submitted it after the November deadline."
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s15-d1-n1",
+              "keyPoint": "Meals already provided as part of a conference registration fee may not be claimed separately."
+            },
+            {
+              "ref": "m03-p7-s15-d2-p2",
+              "keyPoint": "catered lunches on both November 12 and November 13."
+            },
+            {
+              "ref": "m03-p7-s15-d3-g3",
+              "keyPoint": "cannot be reimbursed under company policy because lunch was included in your summit pass."
+            }
+          ],
+          "explanationJa": "メール第3段落および規定・領収書から、11月12日の昼食はサミットの参加パスにすでに含まれていたため別途精算不可とされたことが分かり、Cが正解です。",
+          "translationJa": {
+            "text": "パーク氏の11月12日の昼食領収書が却下された理由は何ですか。",
+            "choices": {
+              "A": "1日60ドルの食費上限を超過したため",
+              "B": "明細付き領収書ではなかったため",
+              "C": "昼食がすでに会議パスに含まれていたため",
+              "D": "11月の提出期限後に提出したため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "昼食代は24ドルであり、1日60ドルの食費上限を超過していません。",
+            "B": "領収書に明細がなかったという指摘はメールには書かれていません。",
+            "C": "領収書に11月12日・13日の昼食込みとあり、規定上別途精算できないとメールで説明されています。",
+            "D": "提出期限を過ぎたという記述はどの文書にもありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "claim",
+              "meaningJa": "（経費などを）申請・請求する"
+            },
+            {
+              "term": "reject",
+              "meaningJa": "却下する・拒否する"
+            },
+            {
+              "term": "in order",
+              "meaningJa": "不備なく整っている"
+            }
+          ]
+        },
+        {
+          "id": "m03-q200",
+          "number": 200,
+          "stem": "What must Ms. Park send to Mr. Holloway to complete her reimbursement?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Written approval for her November 11 hotel stay"
+            },
+            {
+              "id": "B",
+              "text": "A copy of the summit's digital proceedings"
+            },
+            {
+              "id": "C",
+              "text": "A revised conference registration receipt"
+            },
+            {
+              "id": "D",
+              "text": "Her corporate credit card statement"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細・次の行動",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s15-d3-g3",
+              "keyPoint": "please forward your manager's approval e-mail explaining the early arrival so I can clear that hotel night."
+            }
+          ],
+          "explanationJa": "メール第3段落に、11月11日の前泊分を処理するために早期到着の理由を記した上長の承認メールを転送するよう求められているため、Aが正解です。",
+          "translationJa": {
+            "text": "パーク氏が経費精算を完了させるためにホロウェイ氏へ送らなければならないものは何ですか。",
+            "choices": {
+              "A": "11月11日の宿泊に対する書面での承認",
+              "B": "サミットのデジタル論文集のコピー",
+              "C": "修正された会議参加登録領収書",
+              "D": "法人クレジットカードの利用明細"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "11月11日の前泊について、理由を記した上長の承認メールを転送するよう求められています。",
+            "B": "デジタル論文集は参加特典として提供されるものであり、経理部への提出は求められていません。",
+            "C": "会議参加登録領収書はすでに問題ない（in order）と確認されています。",
+            "D": "法人カードの利用明細の提出については言及されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "clear",
+              "meaningJa": "（処理・承認を）通す・完了させる"
+            },
+            {
+              "term": "payroll run",
+              "meaningJa": "給与支払処理"
+            },
+            {
+              "term": "forward",
+              "meaningJa": "（メールなどを）転送する"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

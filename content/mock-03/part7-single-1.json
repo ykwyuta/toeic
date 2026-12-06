@@ -1,0 +1,1258 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m03-p7-s01",
+      "part": 7,
+      "setting": "テキストメッセージのやり取り。展示会ブース設営の前日に配送された展示パネルの1枚に破損が見つかり、印刷会社への再出力依頼と受け取りを相談する。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Hannah Cho / Devon Brooks / Ms. Patel（Crestline Print Shop 担当）"
+        },
+        {
+          "type": "organization",
+          "value": "Crestline Print Shop"
+        },
+        {
+          "type": "time",
+          "value": "2:10 P.M.–2:17 P.M. / パネル再出力完了予定 4:30 P.M."
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s01-d1",
+          "type": "text-message-chain",
+          "segments": [
+            {
+              "id": "m03-p7-s01-d1-t1",
+              "speaker": "Hannah Cho",
+              "time": "2:10 P.M.",
+              "text": "Devon, I just unpacked the display panels for tomorrow's trade show, and the top corner of the product timeline board is badly bent.",
+              "translationJa": "デヴォン、明日の展示会用の展示パネルを今開梱したところ、製品年表ボードの上の角が大きく曲がっていたの。"
+            },
+            {
+              "id": "m03-p7-s01-d1-t2",
+              "speaker": "Devon Brooks",
+              "time": "2:12 P.M.",
+              "text": "Oh no. Have you checked whether Crestline Print Shop can reprint it today?",
+              "translationJa": "それは困ったね。クレストライン印刷所で今日中に再印刷できるか確認した？"
+            },
+            {
+              "id": "m03-p7-s01-d1-t3",
+              "speaker": "Hannah Cho",
+              "time": "2:14 P.M.",
+              "text": "Yes, I just spoke with Ms. Patel. She still has our print file and said a replacement will be ready at 4:30, but I have a client call until 5:15.",
+              "translationJa": "ええ、ちょうどパテルさんと話したわ。印刷データはまだ残っていて、4時半には代替品ができるそうだけど、私は5時15分まで顧客との通話があるの。"
+            },
+            {
+              "id": "m03-p7-s01-d1-t4",
+              "speaker": "Devon Brooks",
+              "time": "2:15 P.M.",
+              "text": "No problem. I can swing by there before five.",
+              "translationJa": "大丈夫だよ。5時前に僕がそこに立ち寄れるよ。"
+            },
+            {
+              "id": "m03-p7-s01-d1-t5",
+              "speaker": "Hannah Cho",
+              "time": "2:17 P.M.",
+              "text": "Thanks so much! I'll e-mail you the order confirmation number right away.",
+              "translationJa": "本当にありがとう！すぐに注文確認番号をメールで送るね。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q147",
+          "number": 147,
+          "stem": "Why is Ms. Cho contacting Mr. Brooks?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To reschedule a client phone call"
+            },
+            {
+              "id": "B",
+              "text": "To ask for a revised print file"
+            },
+            {
+              "id": "C",
+              "text": "To report damage to a display panel"
+            },
+            {
+              "id": "D",
+              "text": "To confirm the trade show opening time"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s01-d1-t1",
+              "keyPoint": "the top corner of the product timeline board is badly bent（製品年表ボードの上の角が大きく曲がっていた）。"
+            }
+          ],
+          "explanationJa": "チョウさんは最初のメッセージで、展示会用の展示パネルを開梱したところ、製品年表ボードの上の角が大きく曲がっていたと報告しています。展示パネルの破損を伝える選択肢Cが正解です。",
+          "translationJa": {
+            "text": "チョウさんはなぜブルックスさんに連絡していますか。",
+            "choices": {
+              "A": "顧客との電話の日程を変更するため",
+              "B": "修正版の印刷データを求めるため",
+              "C": "展示パネルの破損を報告するため",
+              "D": "展示会の開始時間を確認するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "5時15分まで顧客との通話があることは述べていますが、その日程を変更するために連絡したわけではありません。",
+            "B": "印刷データはクレストライン印刷所のパテルさんがすでに保持しており、修正版を求める記述はありません。",
+            "C": "展示パネルの1枚である製品年表ボードの角が大きく曲がっていた（badly bent）ことを報告しており、正解です。",
+            "D": "展示会が明日であることは触れられていますが、開始時間を確認するやり取りではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "unpack",
+              "meaningJa": "開梱する・荷解きする"
+            },
+            {
+              "term": "trade show",
+              "meaningJa": "展示会・見本市"
+            },
+            {
+              "term": "replacement",
+              "meaningJa": "代替品・交換品"
+            },
+            {
+              "term": "confirmation number",
+              "meaningJa": "確認番号"
+            }
+          ]
+        },
+        {
+          "id": "m03-q148",
+          "number": 148,
+          "stem": "At 2:15 P.M., what does Mr. Brooks mean when he writes, \"I can swing by there before five\"?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "He will pick up the reprinted board from the print shop."
+            },
+            {
+              "id": "B",
+              "text": "He will deliver the damaged panel to the venue."
+            },
+            {
+              "id": "C",
+              "text": "He will meet Ms. Cho at her office after her call."
+            },
+            {
+              "id": "D",
+              "text": "He will drop off a new print file for Ms. Patel."
+            }
+          ],
+          "answerId": "A",
+          "skill": "意図",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s01-d1-t3",
+              "keyPoint": "She still has our print file and said a replacement will be ready at 4:30, but I have a client call until 5:15."
+            },
+            {
+              "ref": "m03-p7-s01-d1-t4",
+              "keyPoint": "I can swing by there before five."
+            }
+          ],
+          "explanationJa": "直前のメッセージでチョウさんが「クレストライン印刷所で4時半に代替品ができるが、5時15分まで通話がある」と伝えており、ブルックスさんの there は印刷所を指します。再印刷されたボードを自分が受け取りに行くという意味のAが正解です。",
+          "translationJa": {
+            "text": "午後2時15分にブルックスさんが「5時前にそこに立ち寄れるよ」と書いているのはどういう意味ですか。",
+            "choices": {
+              "A": "印刷所から再印刷されたボードを受け取ってくる。",
+              "B": "破損したパネルを会場へ届ける。",
+              "C": "通話後にチョウさんのオフィスで会う。",
+              "D": "パテルさんに新しい印刷データを届ける。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "直前のやり取りから、4時半に仕上がる代替パネルを5時前に印刷所へ取りに行くことを申し出ており、正解です。",
+            "B": "破損したパネルを会場に運ぶ話ではなく、印刷所で再印刷された代替品を受け取る話です。",
+            "C": "チョウさんの通話が終わるのは5時15分であり、「5時前に立ち寄る」という時間帯とも場所とも合いません。",
+            "D": "パテルさんはすでに印刷データを手元に持っているため、新しいデータを届ける必要はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "swing by",
+              "meaningJa": "ちょっと立ち寄る"
+            },
+            {
+              "term": "reprint",
+              "meaningJa": "再印刷する・再出力する"
+            },
+            {
+              "term": "order confirmation",
+              "meaningJa": "注文確認"
+            },
+            {
+              "term": "right away",
+              "meaningJa": "すぐに・直ちに"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s02",
+      "part": 7,
+      "setting": "公共図書館の掲示。西棟トイレの配管工事に伴う一時閉鎖と、東棟および2階の代替トイレの案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Cedarbrook Public Library"
+        },
+        {
+          "type": "date",
+          "value": "Monday, October 12 through Wednesday, October 14（再開：Thursday, October 15 at 9:00 A.M.）"
+        },
+        {
+          "type": "detail",
+          "value": "西棟1階トイレが配管交換のため閉鎖。東棟1階に一般トイレ、2階レファレンスデスク付近に多目的（バリアフリー）トイレあり。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s02-d1",
+          "type": "notice",
+          "title": "Temporary Restroom Closure — Cedarbrook Public Library",
+          "titleTranslationJa": "トイレ一時閉鎖のお知らせ — シダーブルック公共図書館",
+          "segments": [
+            {
+              "id": "m03-p7-s02-d1-p1",
+              "text": "The ground-floor restrooms in the West Wing will be closed from Monday, October 12, through Wednesday, October 14, for scheduled plumbing upgrades. Normal access will resume on Thursday, October 15, at 9:00 A.M.",
+              "translationJa": "予定されている配管改修工事のため、西棟1階のトイレは10月12日（月）から10月14日（水）まで閉鎖いたします。通常のご利用は10月15日（木）午前9時に再開いたします。"
+            },
+            {
+              "id": "m03-p7-s02-d1-p2",
+              "text": "During the closure, patrons may use the standard restrooms located on the ground floor of the East Wing. An accessible, single-occupancy restroom is available on the second floor near the reference desk, reachable by the central elevator.",
+              "translationJa": "閉鎖期間中、ご利用の皆様は東棟1階にある一般トイレをお使いいただけます。バリアフリー対応の個室トイレは2階のレファレンスデスク付近にあり、中央エレベーターからご利用いただけます。"
+            },
+            {
+              "id": "m03-p7-s02-d1-p3",
+              "text": "All reading rooms and computer stations in the West Wing will remain open on their regular schedule. Thank you for your cooperation.",
+              "translationJa": "西棟の閲覧室およびパソコン席はすべて通常どおり開館いたします。ご協力いただきありがとうございます。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q149",
+          "number": 149,
+          "stem": "What is the purpose of the notice?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To announce extended library hours"
+            },
+            {
+              "id": "B",
+              "text": "To inform visitors of a restroom closure"
+            },
+            {
+              "id": "C",
+              "text": "To relocate the reference desk"
+            },
+            {
+              "id": "D",
+              "text": "To report an elevator repair"
+            }
+          ],
+          "answerId": "B",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s02-d1-p1",
+              "keyPoint": "The ground-floor restrooms in the West Wing will be closed from Monday, October 12, through Wednesday, October 14, for scheduled plumbing upgrades."
+            }
+          ],
+          "explanationJa": "掲示のタイトルおよび第1段落で、配管改修工事に伴う西棟1階トイレの一時閉鎖を利用者に知らせています。したがってBが正解です。",
+          "translationJa": {
+            "text": "この掲示の目的は何ですか。",
+            "choices": {
+              "A": "図書館の開館時間延長を告知するため",
+              "B": "来館者にトイレの閉鎖を知らせるため",
+              "C": "レファレンスデスクを移転するため",
+              "D": "エレベーターの修理を報告するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "閲覧室やパソコン席は通常どおり開館すると書かれており、開館時間の延長についての告知ではありません。",
+            "B": "西棟1階トイレが10月12日から14日まで閉鎖されることを来館者に案内する掲示であり、正解です。",
+            "C": "レファレンスデスクは2階のバリアフリートイレの位置を示す目印として挙げられており、移転するわけではありません。",
+            "D": "中央エレベーターは2階へ行く手段として案内されており、修理中であるという記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "plumbing upgrades",
+              "meaningJa": "配管の改修工事"
+            },
+            {
+              "term": "resume",
+              "meaningJa": "再開する"
+            },
+            {
+              "term": "patron",
+              "meaningJa": "（図書館・施設などの）利用者"
+            },
+            {
+              "term": "accessible",
+              "meaningJa": "バリアフリー対応の・利用しやすい"
+            }
+          ]
+        },
+        {
+          "id": "m03-q150",
+          "number": 150,
+          "stem": "Where can visitors find an accessible restroom during the renovation?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Next to the West Wing computer stations"
+            },
+            {
+              "id": "B",
+              "text": "On the ground floor of the East Wing"
+            },
+            {
+              "id": "C",
+              "text": "Beside the main entrance lobby"
+            },
+            {
+              "id": "D",
+              "text": "On the second floor near the reference desk"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s02-d1-p2",
+              "keyPoint": "An accessible, single-occupancy restroom is available on the second floor near the reference desk"
+            }
+          ],
+          "explanationJa": "第2段落に「バリアフリー対応の個室トイレは2階のレファレンスデスク付近で利用できる（available on the second floor near the reference desk）」と明記されています。",
+          "translationJa": {
+            "text": "改修工事の期間中、来館者はどこでバリアフリー対応のトイレを利用できますか。",
+            "choices": {
+              "A": "西棟のパソコン席の隣",
+              "B": "東棟の1階",
+              "C": "正面玄関ロビーの横",
+              "D": "2階のレファレンスデスク付近"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "西棟のパソコン席は通常どおり利用できますが、その隣にバリアフリートイレがあるとは書かれていません。",
+            "B": "東棟1階にあるのは一般トイレ（standard restrooms）であり、バリアフリー対応トイレの場所とは異なります。",
+            "C": "正面玄関ロビーの横という記載は本文中に一切ありません。",
+            "D": "第2段落の記述「on the second floor near the reference desk」と完全に一致しており、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "single-occupancy",
+              "meaningJa": "1人用の・個室の"
+            },
+            {
+              "term": "reference desk",
+              "meaningJa": "レファレンスデスク（調査相談カウンター）"
+            },
+            {
+              "term": "reachable",
+              "meaningJa": "到達可能な・行ける"
+            },
+            {
+              "term": "cooperation",
+              "meaningJa": "協力"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s03",
+      "part": 7,
+      "setting": "地域企業向け当日宅配便サービスの広告。集荷締切時刻、法人向け月額アカウントの割引特典、壊れ物梱包オプションを案内。",
+      "factSheet": [
+        {
+          "type": "company",
+          "value": "Swiftport Delivery"
+        },
+        {
+          "type": "time",
+          "value": "午前11時までの集荷予約で当日午後5時までに配達保証"
+        },
+        {
+          "type": "detail",
+          "value": "法人月額アカウント開設で標準配送料が15%割引 / 壊れ物向けクッション梱包あり"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s03-d1",
+          "type": "advertisement",
+          "title": "Reliable Same-Day Courier Service — Swiftport Delivery",
+          "titleTranslationJa": "信頼の当日宅配便サービス — スウィフトポート・デリバリー",
+          "segments": [
+            {
+              "id": "m03-p7-s03-d1-p1",
+              "text": "Need to send signed contracts, product samples, or urgent parts across town? Swiftport Delivery provides direct courier service for local offices, studios, and medical clinics.",
+              "translationJa": "署名済みの契約書や製品サンプル、急ぎの部品を市内に送る必要がありますか？スウィフトポート・デリバリーは、地域のオフィス、スタジオ、医療機関向けに直行宅配便サービスを提供しています。"
+            },
+            {
+              "id": "m03-p7-s03-d1-p2",
+              "text": "Schedule a pickup online or by phone before 11:00 A.M. on any weekday, and we guarantee delivery by 5:00 P.M. the same day. Real-time tracking updates are sent automatically to both the sender and the recipient.",
+              "translationJa": "平日の午前11時までにオンラインまたは電話で集荷をご予約いただければ、当日午後5時までの配達を保証いたします。リアルタイムの追跡通知は、送り主と受取人の双方に自動送信されます。"
+            },
+            {
+              "id": "m03-p7-s03-d1-p3",
+              "text": "Companies that open a monthly business account receive a 15 percent discount on all standard delivery rates, along with consolidated monthly billing. Protective cushioned packaging for fragile items is also available upon request.",
+              "translationJa": "法人向け月額アカウントを開設された企業様には、すべての標準配送料が15%割引になるほか、月次一括請求をご利用いただけます。壊れやすい品物向けの緩衝材付き保護梱包もご要望に応じてご用意可能です。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q151",
+          "number": 151,
+          "stem": "What is required to guarantee same-day delivery by 5:00 P.M.?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Booking a pickup before 11:00 A.M. on a weekday"
+            },
+            {
+              "id": "B",
+              "text": "Opening a monthly corporate account"
+            },
+            {
+              "id": "C",
+              "text": "Requesting protective cushioned packaging"
+            },
+            {
+              "id": "D",
+              "text": "Dropping the parcel off at a local office"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s03-d1-p2",
+              "keyPoint": "Schedule a pickup online or by phone before 11:00 A.M. on any weekday, and we guarantee delivery by 5:00 P.M. the same day."
+            }
+          ],
+          "explanationJa": "第2段落で「平日の午前11時までに集荷を予約すれば、当日午後5時までの配達を保証する」と説明されています。Schedule a pickup を Booking a pickup と言い換えたAが正解です。",
+          "translationJa": {
+            "text": "当日午後5時までの配達を保証してもらうには何が必要ですか。",
+            "choices": {
+              "A": "平日の午前11時前に集荷を予約すること",
+              "B": "法人向け月額アカウントを開設すること",
+              "C": "緩衝材付きの保護梱包を依頼すること",
+              "D": "地域の営業所に荷物を持ち込むこと"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "平日の午前11時前までにオンラインまたは電話で集荷を予約することが条件として明記されており、正解です。",
+            "B": "月額アカウントは15%割引や月次一括請求の条件であり、当日配達保証の必須条件ではありません。",
+            "C": "緩衝材付き梱包は壊れ物向けの任意オプションであり、当日配達の条件ではありません。",
+            "D": "持ち込みではなく、集荷（pickup）を予約するサービスです。"
+          },
+          "vocabulary": [
+            {
+              "term": "courier service",
+              "meaningJa": "宅配便・急便サービス"
+            },
+            {
+              "term": "schedule a pickup",
+              "meaningJa": "集荷を予約する"
+            },
+            {
+              "term": "real-time tracking",
+              "meaningJa": "リアルタイム追跡"
+            },
+            {
+              "term": "recipient",
+              "meaningJa": "受取人"
+            }
+          ]
+        },
+        {
+          "id": "m03-q152",
+          "number": 152,
+          "stem": "What benefit is offered to companies that open a monthly business account?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Free weekend courier service"
+            },
+            {
+              "id": "B",
+              "text": "Complimentary fragile-item insurance"
+            },
+            {
+              "id": "C",
+              "text": "A 15 percent reduction on standard rates"
+            },
+            {
+              "id": "D",
+              "text": "Priority pickup after 5:00 P.M."
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s03-d1-p3",
+              "keyPoint": "Companies that open a monthly business account receive a 15 percent discount on all standard delivery rates"
+            }
+          ],
+          "explanationJa": "第3段落に「法人向け月額アカウントを開設した企業は、すべての標準配送料が15%割引になる」と記載されています。discount を reduction と言い換えたCが正解です。",
+          "translationJa": {
+            "text": "法人向け月額アカウントを開設した企業にはどのような特典が提供されますか。",
+            "choices": {
+              "A": "週末の無料宅配サービス",
+              "B": "壊れ物に対する無料保険",
+              "C": "標準料金の15%割引",
+              "D": "午後5時以降の優先集荷"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "週末の無料サービスについての記載はありません。集荷予約の案内も平日（weekday）が対象です。",
+            "B": "壊れ物用の緩衝材付き梱包は提供可能とありますが、無料保険についての言及はありません。",
+            "C": "標準配送料が15%割引（a 15 percent discount on all standard delivery rates）になる特典と一致し、正解です。",
+            "D": "午後5時は当日配達の完了時刻であり、5時以降の優先集荷という特典は述べられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "consolidated billing",
+              "meaningJa": "一括請求"
+            },
+            {
+              "term": "fragile",
+              "meaningJa": "壊れやすい"
+            },
+            {
+              "term": "upon request",
+              "meaningJa": "要望に応じて"
+            },
+            {
+              "term": "standard rate",
+              "meaningJa": "標準料金"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s04",
+      "part": 7,
+      "setting": "ホテルのイベント担当から企業担当者へのメール。会議室の変更確認、追加マイクの手配、ケータリング人数変更の締切を案内。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Trevor Grant（Veridian Labs）/ Mei-Ling Wu（Harborview Hotel イベント担当）"
+        },
+        {
+          "type": "organization",
+          "value": "Harborview Hotel / Veridian Labs"
+        },
+        {
+          "type": "date",
+          "value": "メール日付 November 3 / ケータリング人数変更締切 November 10 at noon / イベント日 November 17"
+        },
+        {
+          "type": "detail",
+          "value": "Harbor Room → Bayside Hall（80名収容）へ変更、ワイヤレスマイク2本追加手配済み"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s04-d1",
+          "type": "email",
+          "header": "To: Trevor Grant <t.grant@veridianlabs.example>\nFrom: Mei-Ling Wu <m.wu@harborviewhotel.example>\nDate: November 3\nSubject: Confirmation of Event Changes (#HV-2094)",
+          "headerTranslationJa": "宛先：トレヴァー・グラント <t.grant@veridianlabs.example>\n差出人：メイリン・ウー <m.wu@harborviewhotel.example>\n日付：11月3日\n件名：イベント変更内容の確認（#HV-2094）",
+          "segments": [
+            {
+              "id": "m03-p7-s04-d1-p1",
+              "text": "Dear Mr. Grant,",
+              "translationJa": "グラント様"
+            },
+            {
+              "id": "m03-p7-s04-d1-p2",
+              "text": "Thank you for speaking with me earlier today about Veridian Labs' annual research symposium on November 17. As requested, we have moved your reservation from the Harbor Room to the larger Bayside Hall, which comfortably seats up to 80 attendees.",
+              "translationJa": "本日先ほど、11月17日に開催されるヴェリディアン・ラボ様の年次研究シンポジウムについてお話しいただきありがとうございました。ご要望どおり、ご予約をハーバー・ルームから最大80名様までゆったりご着席いただけるより広いベイサイド・ホールへ変更いたしました。"
+            },
+            {
+              "id": "m03-p7-s04-d1-p3",
+              "text": "I have also added two wireless microphones to your audiovisual setup for the afternoon panel discussion. There is no extra charge for the additional microphones.",
+              "translationJa": "また、午後のパネルディスカッション用に、音響映像設備へワイヤレスマイクを2本追加いたしました。追加のマイクにつきまして追加料金はかかりません。"
+            },
+            {
+              "id": "m03-p7-s04-d1-p4",
+              "text": "Please note that our kitchen requires final numbers for the lunch buffet one week in advance. Kindly send any updates to your catering headcount by 12:00 P.M. on Tuesday, November 10.",
+              "translationJa": "なお、ランチビュッフェの最終人数は1週間前までに厨房へ確定連絡が必要となります。ケータリング人数の変更がございましたら、11月10日（火）正午までにお知らせください。"
+            },
+            {
+              "id": "m03-p7-s04-d1-p5",
+              "text": "Best regards,\nMei-Ling Wu\nEvent Coordinator, Harborview Hotel",
+              "translationJa": "よろしくお願いいたします。\nメイリン・ウー\nハーバービュー・ホテル イベントコーディネーター"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q153",
+          "number": 153,
+          "stem": "Why did Ms. Wu send the e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To request a deposit for a banquet hall"
+            },
+            {
+              "id": "B",
+              "text": "To apologize for a scheduling conflict"
+            },
+            {
+              "id": "C",
+              "text": "To offer a discount on lunch catering"
+            },
+            {
+              "id": "D",
+              "text": "To confirm updated event arrangements"
+            }
+          ],
+          "answerId": "D",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s04-d1-p2",
+              "keyPoint": "As requested, we have moved your reservation from the Harbor Room to the larger Bayside Hall"
+            },
+            {
+              "ref": "m03-p7-s04-d1-p3",
+              "keyPoint": "I have also added two wireless microphones to your audiovisual setup"
+            }
+          ],
+          "explanationJa": "件名「Confirmation of Event Changes」および第2・第3段落から、会議室の変更とワイヤレスマイクの追加という変更手配の内容を確認するために送られたメールであると分かります。したがってDが正解です。",
+          "translationJa": {
+            "text": "ウーさんはなぜこのメールを送りましたか。",
+            "choices": {
+              "A": "宴会場の予約金を請求するため",
+              "B": "日程の重複を謝罪するため",
+              "C": "ランチのケータリング割引を提案するため",
+              "D": "更新されたイベント手配内容を確認するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "予約金（deposit）の請求についての記載は本文中にありません。",
+            "B": "日程の重複や謝罪はなく、顧客の要望に応じた部屋変更と備品追加の確認メールです。",
+            "C": "追加マイクが無料であることは述べていますが、ランチのケータリング割引の提案はありません。",
+            "D": "部屋の変更やマイクの追加など、更新されたイベント手配内容を確認する目的と一致しており、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "symposium",
+              "meaningJa": "シンポジウム・研究討論会"
+            },
+            {
+              "term": "audiovisual setup",
+              "meaningJa": "音響映像設備"
+            },
+            {
+              "term": "headcount",
+              "meaningJa": "参加人数・頭数"
+            },
+            {
+              "term": "in advance",
+              "meaningJa": "事前に・前もって"
+            }
+          ]
+        },
+        {
+          "id": "m03-q154",
+          "number": 154,
+          "stem": "By when must Mr. Grant submit any changes to the catering headcount?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "November 3"
+            },
+            {
+              "id": "B",
+              "text": "November 10"
+            },
+            {
+              "id": "C",
+              "text": "November 15"
+            },
+            {
+              "id": "D",
+              "text": "November 17"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s04-d1-p4",
+              "keyPoint": "Kindly send any updates to your catering headcount by 12:00 P.M. on Tuesday, November 10."
+            }
+          ],
+          "explanationJa": "第4段落に「ケータリング人数の変更は11月10日（火）午後12時（正午）までに送ってください」と明記されています。したがってBが正解です。",
+          "translationJa": {
+            "text": "グラントさんはいつまでにケータリング人数の変更を提出しなければなりませんか。",
+            "choices": {
+              "A": "11月3日",
+              "B": "11月10日",
+              "C": "11月15日",
+              "D": "11月17日"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "11月3日はこのメールが送信された日付であり、人数変更の締切日ではありません。",
+            "B": "11月10日正午までにケータリング人数の更新を送るよう指示されており、正解です。",
+            "C": "11月15日という日付は本文中に一切登場しておらず、人数変更の締切日ではありません。",
+            "D": "11月17日はシンポジウムの開催日であり、人数確定はその1週間前の11月10日が締切です。"
+          },
+          "vocabulary": [
+            {
+              "term": "kindly",
+              "meaningJa": "どうぞ・恐れ入りますが"
+            },
+            {
+              "term": "catering",
+              "meaningJa": "ケータリング・仕出し料理"
+            },
+            {
+              "term": "panel discussion",
+              "meaningJa": "パネルディスカッション"
+            },
+            {
+              "term": "comfortably",
+              "meaningJa": "ゆったりと・快適に"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s05",
+      "part": 7,
+      "setting": "物流センターの社内メモ。新しいバーコードスキャナーの導入開始日、15分間の必須説明会、旧端末の返却期限を案内。文挿入問題を含む。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Carlos Mendez（Operations Director）"
+        },
+        {
+          "type": "date",
+          "value": "メモ日付 September 14 / 新端末運用開始 September 21 / 旧端末返却期限 September 25"
+        },
+        {
+          "type": "detail",
+          "value": "全員15分間の操作説明会への参加が必須。申込用紙は翌朝休憩室に掲示。旧端末は備品室へ返却。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s05-d1",
+          "type": "memo",
+          "header": "To: All Warehouse and Logistics Staff\nFrom: Carlos Mendez, Operations Director\nDate: September 14\nSubject: New Barcode Scanner Rollout",
+          "headerTranslationJa": "宛先：倉庫・物流スタッフ全員\n差出人：カルロス・メンデス（運営部長）\n日付：9月14日\n件名：新型バーコードスキャナーの導入について",
+          "segments": [
+            {
+              "id": "m03-p7-s05-d1-p1",
+              "text": "Starting Monday, September 21, our distribution center will transition to a new model of wireless barcode scanners. — [1] — The upgraded devices feature longer battery life and sync inventory records instantly with our central database.",
+              "translationJa": "9月21日（月）より、当物流センターでは新型ワイヤレスバーコードスキャナーへ移行します。— [1] — 改良された端末はバッテリー駆動時間が長くなり、在庫記録を中央データベースと即座に同期できます。"
+            },
+            {
+              "id": "m03-p7-s05-d1-p2",
+              "text": "Before using the new scanners, all floor staff must attend a brief 15-minute orientation session later this week. — [2] — Sessions will be held at the start of both the morning and evening shifts so everyone can participate without disrupting deliveries.",
+              "translationJa": "新型スキャナーを使用する前に、現場スタッフ全員は今週後半に実施される15分間の簡単な操作説明会に参加しなければなりません。— [2] — 説明会は配送業務に支障をきたさず全員が参加できるよう、早番と遅番それぞれの開始時に開催されます。"
+            },
+            {
+              "id": "m03-p7-s05-d1-p3",
+              "text": "Please continue using your current handheld units through September 20. — [3] — All old scanners and charging cradles must be returned to the equipment room no later than Friday, September 25, so the IT team can wipe and recycle them. — [4] —",
+              "translationJa": "9月20日までは現在の携帯端末を引き続きご使用ください。— [3] — ITチームがデータを消去してリサイクルできるよう、旧スキャナーと充電クレードルはすべて9月25日（金）までに備品室へ返却してください。— [4] —"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q155",
+          "number": 155,
+          "stem": "What is the memo mainly about?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Revising warehouse shift schedules"
+            },
+            {
+              "id": "B",
+              "text": "Expanding the central distribution center"
+            },
+            {
+              "id": "C",
+              "text": "Introducing new inventory scanning equipment"
+            },
+            {
+              "id": "D",
+              "text": "Hiring additional IT support personnel"
+            }
+          ],
+          "answerId": "C",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s05-d1-p1",
+              "keyPoint": "Starting Monday, September 21, our distribution center will transition to a new model of wireless barcode scanners."
+            }
+          ],
+          "explanationJa": "件名「New Barcode Scanner Rollout」および第1段落から、物流センターでの新型バーコードスキャナー導入に関する案内メモであることが分かります。したがってCが正解です。",
+          "translationJa": {
+            "text": "このメモは主に何についてですか。",
+            "choices": {
+              "A": "倉庫のシフト予定を改定すること",
+              "B": "中央物流センターを拡張すること",
+              "C": "新しい在庫スキャン機器を導入すること",
+              "D": "ITサポート担当者を増員すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "早番・遅番の開始時に説明会を開くとは述べていますが、シフト予定そのものを改定する話ではありません。",
+            "B": "物流センターの拡張工事についての記述はありません。",
+            "C": "新型ワイヤレスバーコードスキャナーへの移行と説明会・旧端末返却を案内する内容であり、正解です。",
+            "D": "ITチームが旧端末の初期化とリサイクルを担当するとはありますが、増員する記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "rollout",
+              "meaningJa": "（新製品・新制度などの）導入・展開"
+            },
+            {
+              "term": "transition to",
+              "meaningJa": "〜へ移行する"
+            },
+            {
+              "term": "sync",
+              "meaningJa": "同期する"
+            },
+            {
+              "term": "disrupt",
+              "meaningJa": "妨げる・支障をきたす"
+            }
+          ]
+        },
+        {
+          "id": "m03-q156",
+          "number": 156,
+          "stem": "What are employees required to do by September 25?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Return their old scanners to the equipment room"
+            },
+            {
+              "id": "B",
+              "text": "Complete an online database survey"
+            },
+            {
+              "id": "C",
+              "text": "Attend a second orientation session"
+            },
+            {
+              "id": "D",
+              "text": "Label their new charging cradles"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s05-d1-p3",
+              "keyPoint": "All old scanners and charging cradles must be returned to the equipment room no later than Friday, September 25"
+            }
+          ],
+          "explanationJa": "第3段落に「旧スキャナーと充電クレードルはすべて9月25日（金）までに備品室へ返却しなければならない」と明記されています。したがってAが正解です。",
+          "translationJa": {
+            "text": "従業員は9月25日までに何をする必要がありますか。",
+            "choices": {
+              "A": "古いスキャナーを備品室に返却すること",
+              "B": "オンラインのデータベース調査に回答すること",
+              "C": "2回目の操作説明会に参加すること",
+              "D": "新しい充電クレードルにラベルを貼ること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "第3段落の記述「All old scanners ... must be returned to the equipment room no later than Friday, September 25」と一致しており、正解です。",
+            "B": "オンライン調査（survey）に関する記載は本文中にありません。",
+            "C": "説明会は今週後半に15分間実施される1回のみで、2回目の参加は求められていません。",
+            "D": "充電クレードルは旧端末と一緒に返却するものであり、新しいものにラベルを貼る指示はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "handheld unit",
+              "meaningJa": "携帯端末"
+            },
+            {
+              "term": "charging cradle",
+              "meaningJa": "充電クレードル（充電台）"
+            },
+            {
+              "term": "no later than",
+              "meaningJa": "遅くとも〜までに"
+            },
+            {
+              "term": "wipe",
+              "meaningJa": "（データを）消去する"
+            }
+          ]
+        },
+        {
+          "id": "m03-q157",
+          "number": 157,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Supervisors will post the sign-up sheet for these sessions in the break room tomorrow morning.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-p7-s05-d1-p2",
+              "keyPoint": "all floor staff must attend a brief 15-minute orientation session later this week. — [2] — Sessions will be held at the start of both the morning and evening shifts"
+            }
+          ],
+          "explanationJa": "挿入文の「these sessions（これらの説明会）」は、第2段落冒頭で導入された「a brief 15-minute orientation session（15分間の操作説明会）」を指します。[2]に入れると、説明会の案内→申込用紙の掲示→開催時間帯の説明という自然な流れになります。",
+          "translationJa": {
+            "text": "次の文は、[1]、[2]、[3]、[4]のどの位置に入れるのが最も適切ですか。\n「監督者が明朝、これらの説明会の申込用紙を休憩室に掲示します。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1]の直前にはまだ説明会（sessions）への言及がなく、these sessions の指す対象が不明になるため不適切です。",
+            "B": "[2]の直前で操作説明会の参加義務が述べられており、these sessions が自然に受けて後続の開催時間の説明にもつながるため正解です。",
+            "C": "[3]は旧端末の使用継続と返却期限を説明する段落であり、説明会の申込用紙の話は文脈から浮いてしまいます。",
+            "D": "[4]は旧端末のデータ消去・リサイクルの直後であり、説明会の申込案内を置く位置として不自然です。"
+          },
+          "vocabulary": [
+            {
+              "term": "supervisor",
+              "meaningJa": "監督者・上司"
+            },
+            {
+              "term": "sign-up sheet",
+              "meaningJa": "申込用紙・参加登録表"
+            },
+            {
+              "term": "break room",
+              "meaningJa": "休憩室"
+            },
+            {
+              "term": "orientation session",
+              "meaningJa": "操作説明会・オリエンテーション"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s06",
+      "part": 7,
+      "setting": "リバーフロント・パビリオンで開催される秋のハンドメイド・クラフト市「Autumn Makers Market」のWebページ。入場無料、45組以上の地元作家、事前登録制ワークショップ、無料シャトルバスを案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Riverfront Pavilion"
+        },
+        {
+          "type": "date",
+          "value": "October 24–25（10:00 A.M.–4:00 P.M.）"
+        },
+        {
+          "type": "detail",
+          "value": "入場無料 / 45組以上の地元作家 / 陶芸・木工ワークショップ（事前登録＋材料費$15）/ 地元飲食屋台あり / Oak Street Station から20分間隔の無料シャトルバス"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s06-d1",
+          "type": "webpage",
+          "title": "Autumn Makers Market — Riverfront Pavilion",
+          "titleTranslationJa": "オータム・メーカーズ・マーケット — リバーフロント・パビリオン",
+          "segments": [
+            {
+              "id": "m03-p7-s06-d1-p1",
+              "text": "Celebrate local craftsmanship at the annual Autumn Makers Market on Saturday, October 24, and Sunday, October 25, from 10:00 A.M. to 4:00 P.M. at Riverfront Pavilion. Admission to the market is free for all visitors.",
+              "translationJa": "10月24日（土）・25日（日）の午前10時から午後4時まで、リバーフロント・パビリオンで開催される恒例のオータム・メーカーズ・マーケットで地元の職人技をお楽しみください。マーケットへの入場はすべての来場者が無料です。"
+            },
+            {
+              "id": "m03-p7-s06-d1-p2",
+              "text": "More than 45 regional artisans will showcase handmade ceramics, woven textiles, leather goods, and woodcraft. Local food stalls will also serve seasonal pastries, roasted coffee, and warm cider throughout both days.",
+              "translationJa": "45組以上の地域の作家が、手作りの陶器、織物、革製品、木工品を展示販売します。また、両日を通じて地元の飲食屋台で季節の焼き菓子、焙煎コーヒー、温かいサイダーも提供されます。"
+            },
+            {
+              "id": "m03-p7-s06-d1-p3",
+              "text": "Hands-on workshops in pottery glazing and woodblock printing will be offered each afternoon. Space is limited to 12 participants per workshop, so attendees must register online in advance and pay a $15 materials fee.",
+              "translationJa": "各日の午後には、陶芸の釉薬掛けと木版画の体験ワークショップが開催されます。定員は各ワークショップ12名と限られているため、参加希望者はオンラインで事前登録のうえ、材料費15ドルをお支払いいただく必要があります。"
+            },
+            {
+              "id": "m03-p7-s06-d1-p4",
+              "text": "Because on-site parking is limited, guests are encouraged to ride the complimentary shuttle bus departing from Oak Street Station every 20 minutes starting at 9:30 A.M.",
+              "translationJa": "会場の駐車場には限りがあるため、午前9時30分から20分間隔でオークストリート駅を出発する無料シャトルバスのご利用をおすすめします。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q158",
+          "number": 158,
+          "stem": "What is mentioned about admission to the Autumn Makers Market?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Tickets must be reserved online in advance."
+            },
+            {
+              "id": "B",
+              "text": "It includes a voucher for a warm beverage."
+            },
+            {
+              "id": "C",
+              "text": "Discounts are available for shuttle passengers."
+            },
+            {
+              "id": "D",
+              "text": "Visitors can enter the market at no cost."
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s06-d1-p1",
+              "keyPoint": "Admission to the market is free for all visitors."
+            }
+          ],
+          "explanationJa": "第1段落に「マーケットへの入場はすべての来場者が無料（Admission to the market is free for all visitors）」と明記されています。free を at no cost と言い換えたDが正解です。",
+          "translationJa": {
+            "text": "オータム・メーカーズ・マーケットの入場について何が述べられていますか。",
+            "choices": {
+              "A": "チケットはオンラインで事前予約する必要がある。",
+              "B": "温かい飲み物の引換券が含まれている。",
+              "C": "シャトルバス利用者には割引がある。",
+              "D": "来場者は無料でマーケットに入場できる。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "オンラインでの事前登録が必要なのは体験ワークショップであり、マーケット自体の入場ではありません。",
+            "B": "コーヒーや温かいサイダーは飲食屋台で提供されますが、入場特典の引換券があるとは書かれていません。",
+            "C": "シャトルバス自体は無料ですが、入場料ももともと無料であるため割引制度の記載はありません。",
+            "D": "入場はすべての来場者が無料（free for all visitors）という記述を at no cost と言い換えており、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "craftsmanship",
+              "meaningJa": "職人技・工芸技術"
+            },
+            {
+              "term": "artisan",
+              "meaningJa": "職人・工芸作家"
+            },
+            {
+              "term": "admission",
+              "meaningJa": "入場・入場料"
+            },
+            {
+              "term": "at no cost",
+              "meaningJa": "無料で"
+            }
+          ]
+        },
+        {
+          "id": "m03-q159",
+          "number": 159,
+          "stem": "What must attendees do to participate in a craft workshop?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Bring their own glazing tools"
+            },
+            {
+              "id": "B",
+              "text": "Register in advance and pay a materials fee"
+            },
+            {
+              "id": "C",
+              "text": "Purchase an item from a regional artisan"
+            },
+            {
+              "id": "D",
+              "text": "Arrive at Oak Street Station by 9:30 A.M."
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s06-d1-p3",
+              "keyPoint": "attendees must register online in advance and pay a $15 materials fee."
+            }
+          ],
+          "explanationJa": "第3段落に「参加希望者はオンラインで事前登録し、材料費15ドルを支払う必要がある（must register online in advance and pay a $15 materials fee）」と記載されています。したがってBが正解です。",
+          "translationJa": {
+            "text": "クラフトワークショップに参加するには、来場者は何をする必要がありますか。",
+            "choices": {
+              "A": "自分の釉薬用道具を持参すること",
+              "B": "事前登録して材料費を支払うこと",
+              "C": "地域の作家から商品を1点購入すること",
+              "D": "午前9時30分までにオークストリート駅に到着すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "道具を持参する必要があるという記述はなく、代わりに材料費15ドルの支払いが求められています。",
+            "B": "オンラインでの事前登録と材料費15ドルの支払いが必要と明記されており、正解です。",
+            "C": "作家の作品を購入することがワークショップ参加条件であるという記載はありません。",
+            "D": "午前9時30分は無料シャトルバスの始発時刻であり、ワークショップ参加の条件ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "hands-on",
+              "meaningJa": "体験型の・実地の"
+            },
+            {
+              "term": "materials fee",
+              "meaningJa": "材料費"
+            },
+            {
+              "term": "pottery glazing",
+              "meaningJa": "陶芸の釉薬掛け"
+            },
+            {
+              "term": "woodblock printing",
+              "meaningJa": "木版画"
+            }
+          ]
+        },
+        {
+          "id": "m03-q160",
+          "number": 160,
+          "stem": "What is NOT mentioned as a feature of the event?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Live musical performances"
+            },
+            {
+              "id": "B",
+              "text": "Local food stalls"
+            },
+            {
+              "id": "C",
+              "text": "Afternoon craft workshops"
+            },
+            {
+              "id": "D",
+              "text": "A free shuttle bus"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s06-d1-p2",
+              "keyPoint": "Local food stalls will also serve seasonal pastries, roasted coffee, and warm cider"
+            },
+            {
+              "ref": "m03-p7-s06-d1-p3",
+              "keyPoint": "Hands-on workshops in pottery glazing and woodblock printing will be offered each afternoon."
+            },
+            {
+              "ref": "m03-p7-s06-d1-p4",
+              "keyPoint": "ride the complimentary shuttle bus departing from Oak Street Station"
+            }
+          ],
+          "explanationJa": "地元の飲食屋台（B）、午後の体験ワークショップ（C）、無料シャトルバス（D）はいずれも本文に記載がありますが、生音楽演奏（A）についての言及はありません。",
+          "translationJa": {
+            "text": "このイベントの特徴として言及されていないものはどれですか。",
+            "choices": {
+              "A": "生音楽の演奏",
+              "B": "地元の飲食屋台",
+              "C": "午後のクラフトワークショップ",
+              "D": "無料シャトルバス"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "音楽演奏やライブパフォーマンスについての記載はWebページ内に一切ないため、これが正解です。",
+            "B": "第2段落に地元の飲食屋台（Local food stalls）で焼き菓子やコーヒー等を提供するとの記載があります。",
+            "C": "第3段落に各日の午後に体験ワークショップ（Hands-on workshops ... each afternoon）を開催するとあります。",
+            "D": "第4段落にオークストリート駅発の無料シャトルバス（complimentary shuttle bus）の案内があります。"
+          },
+          "vocabulary": [
+            {
+              "term": "complimentary",
+              "meaningJa": "無料の・優待の"
+            },
+            {
+              "term": "on-site parking",
+              "meaningJa": "会場の駐車場"
+            },
+            {
+              "term": "food stall",
+              "meaningJa": "飲食屋台・売店"
+            },
+            {
+              "term": "depart",
+              "meaningJa": "出発する"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

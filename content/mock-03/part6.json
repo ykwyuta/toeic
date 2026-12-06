@@ -1,0 +1,742 @@
+{
+  "part": 6,
+  "sets": [
+    {
+      "setId": "m03-p6-s1",
+      "part": 6,
+      "setting": "社内メール。ソフトウェア企業のIT運用責任者が、社内ポータルサイトのシステム更新に伴う一時停止と新機能について全社員に連絡する。",
+      "factSheet": [
+        {"type": "company", "value": "Northwind Systems"},
+        {"type": "person", "value": "Claire Novak (IT Operations Lead)"},
+        {"type": "date", "value": "July 10（送信日）/ Saturday, July 12（メンテナンス実施日）"},
+        {"type": "number", "value": "10:00 P.M. to 2:00 A.M. / 9:45 P.M. / 4 hours"}
+      ],
+      "passages": [
+        {
+          "id": "m03-p6-s1-d1",
+          "type": "email",
+          "header": {
+            "to": "All Employees",
+            "from": "Claire Novak, IT Operations Lead",
+            "date": "July 10",
+            "subject": "Scheduled Upgrade to Employee Portal"
+          },
+          "headerTranslationJa": "宛先：全社員／差出人：クレア・ノヴァク（IT運用責任者）／日付：7月10日／件名：社内ポータルの定期アップグレードについて",
+          "segments": [
+            {
+              "id": "m03-p6-s1-d1-g1",
+              "text": "Dear Northwind Systems Staff,",
+              "translationJa": "ノースウィンド・システムズ社員の皆様"
+            },
+            {
+              "id": "m03-p6-s1-d1-g2",
+              "text": "Our internal employee portal is (131) _____ to undergo a major system upgrade this Saturday, July 12, beginning at 10:00 P.M. Because the database must be transferred to a newer server, the portal will not be (132) _____ for approximately four hours.",
+              "translationJa": "社内ポータルサイトは今週土曜日、7月12日の午後10時より大規模なシステムアップグレードを実施する予定です。データベースを新しいサーバーへ移行する必要があるため、ポータルは約4時間利用できなくなります。"
+            },
+            {
+              "id": "m03-p6-s1-d1-g3",
+              "text": "(133) _____ Any time sheets or expense reports left open when the maintenance starts may not be saved properly. Regular email and messaging services will continue to operate normally throughout the night.",
+              "translationJa": "未保存の作業データが失われるのを防ぐため、午後9時45分までにログアウトしてください。メンテナンス開始時に開いたままの勤務表や経費報告書は、正しく保存されない可能性があります。通常のメールおよびメッセージサービスは、夜間も通常どおり稼働します。"
+            },
+            {
+              "id": "m03-p6-s1-d1-g4",
+              "text": "(134) _____ the upgrade is complete, staff members will be able to submit travel requests and view pay statements directly from their mobile devices. Please contact the IT help desk if you encounter any login issues on Monday morning.",
+              "translationJa": "アップグレードが完了すると、社員はモバイル端末から直接出張申請を提出したり、給与明細を閲覧したりできるようになります。月曜日の朝にログインの問題が発生した場合は、ITヘルプデスクまでご連絡ください。"
+            },
+            {
+              "id": "m03-p6-s1-d1-g5",
+              "text": "Best regards,\nClaire Novak",
+              "translationJa": "よろしくお願いいたします。\nクレア・ノヴァク"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q131",
+          "number": 131,
+          "stem": "Choose the best answer to complete blank (131).",
+          "blankRef": "m03-p6-s1-d1-g2",
+          "choices": [
+            {"id": "A", "text": "expired"},
+            {"id": "B", "text": "scheduled"},
+            {"id": "C", "text": "delayed"},
+            {"id": "D", "text": "canceled"}
+          ],
+          "answerId": "B",
+          "skill": "語彙・語法",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s1-d1-g2", "keyPoint": "is ___ to undergo a major system upgrade this Saturday, July 12... be scheduled to do で「〜する予定である」を表す。"}
+          ],
+          "explanationJa": "空所の前後に is と to undergo があり、さらに7月12日（土）午後10時という予定日時が示されています。be scheduled to do（〜する予定である）を作る scheduled が適切です。",
+          "translationJa": {
+            "text": "空所131を含む文：社内ポータルサイトは今週土曜日、7月12日の午後10時より大規模なシステムアップグレードを実施する予定です。"
+          },
+          "choiceExplanationsJa": {
+            "A": "expired は「期限切れの」という形容詞で、be expired to do のように不定詞を続けて予定を表す語法はありません。",
+            "B": "scheduled は「予定されている」という意味で、be scheduled to do の形で「〜する予定である」を自然に表せます。",
+            "C": "delayed は「遅れている」という意味で、延期を伝える文脈なら使えますが、ここでは予定どおりのアップグレードを告知しています。",
+            "D": "canceled は「中止された」という意味で、次文でメンテナンス中の停止時間を説明している内容と矛盾します。"
+          },
+          "vocabulary": [
+            {"term": "be scheduled to do", "meaningJa": "〜する予定である"},
+            {"term": "undergo", "meaningJa": "（改修・検査などを）受ける・経験する"},
+            {"term": "upgrade", "meaningJa": "アップグレード・更新"}
+          ]
+        },
+        {
+          "id": "m03-q132",
+          "number": 132,
+          "stem": "Choose the best answer to complete blank (132).",
+          "blankRef": "m03-p6-s1-d1-g2",
+          "choices": [
+            {"id": "A", "text": "access"},
+            {"id": "B", "text": "accessibility"},
+            {"id": "C", "text": "accessibly"},
+            {"id": "D", "text": "accessible"}
+          ],
+          "answerId": "D",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s1-d1-g2", "keyPoint": "the portal will not be ___ for approximately four hours. be動詞の補語として「アクセス可能な・利用できる」を表す形容詞が必要。"}
+          ],
+          "explanationJa": "will not be の後ろに置く補語として、主語 the portal の状態を表す形容詞が必要です。「アクセス可能な・利用できる」を意味する形容詞 accessible を選びます。",
+          "translationJa": {
+            "text": "空所132を含む文：データベースを新しいサーバーへ移行する必要があるため、ポータルは約4時間利用できなくなります。"
+          },
+          "choiceExplanationsJa": {
+            "A": "access は「アクセス・利用権限」という名詞または「アクセスする」という動詞であり、be 動詞の補語として状態を説明できません。",
+            "B": "accessibility は「利用しやすさ・アクセシビリティ」という名詞で、主語 the portal とイコールの関係にならないため不適切です。",
+            "C": "accessibly は「利用しやすく」という副詞です。be 動詞の補語の位置には副詞ではなく形容詞を置く必要があります。",
+            "D": "accessible は「アクセス可能な・利用できる」という形容詞で、will not be accessible で「利用できなくなる」と正しく表現できます。"
+          },
+          "vocabulary": [
+            {"term": "transfer", "meaningJa": "移行する・移す"},
+            {"term": "accessible", "meaningJa": "アクセス可能な・利用できる"},
+            {"term": "approximately", "meaningJa": "およそ・約"}
+          ]
+        },
+        {
+          "id": "m03-q133",
+          "number": 133,
+          "stem": "Choose the best sentence to complete blank (133).",
+          "blankRef": "m03-p6-s1-d1-g3",
+          "choices": [
+            {"id": "A", "text": "To avoid losing any unsaved work, please log out before 9:45 P.M."},
+            {"id": "B", "text": "New employees will receive their login details during orientation."},
+            {"id": "C", "text": "The previous server upgrade was completed ahead of schedule."},
+            {"id": "D", "text": "All company laptops must be returned to the IT desk by Friday."}
+          ],
+          "answerId": "A",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s1-d1-g3", "keyPoint": "直後の文に Any time sheets or expense reports left open when the maintenance starts may not be saved properly. とあり、未保存データを防ぐための事前ログアウトの指示が自然につながる。"}
+          ],
+          "explanationJa": "空所133の直後で「メンテナンス開始時に開いたままの勤務表や経費報告書は正しく保存されない可能性がある」と警告しています。その理由・行動として、9時45分前のログアウトを促すAが最も自然につながります。",
+          "translationJa": {
+            "text": "空所133に入る文を選ぶ。",
+            "choices": {
+              "A": "未保存の作業データが失われるのを防ぐため、午後9時45分までにログアウトしてください。",
+              "B": "新入社員はオリエンテーション中にログイン情報を受け取ります。",
+              "C": "前回のサーバーアップグレードは予定より早く完了しました。",
+              "D": "会社のノートパソコンはすべて金曜日までにITデスクへ返却する必要があります。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "午後10時の開始前にログアウトするよう求める内容で、直後の「開いたままの書類は保存されない可能性がある」という注意書きと密接につながります。",
+            "B": "新入社員のオリエンテーションに関する話題であり、全社員向けの週末メンテナンス案内という文脈から外れています。",
+            "C": "前回のアップグレードの結果に触れるだけでは、直後の勤務表や経費報告書の保存に関する警告と自然につながりません。",
+            "D": "ノートパソコンの返却を求める内容は、サーバー移行によるポータル停止の案内とは関係がありません。"
+          },
+          "vocabulary": [
+            {"term": "unsaved", "meaningJa": "未保存の"},
+            {"term": "time sheet", "meaningJa": "勤務表・タイムシート"},
+            {"term": "expense report", "meaningJa": "経費報告書"}
+          ]
+        },
+        {
+          "id": "m03-q134",
+          "number": 134,
+          "stem": "Choose the best answer to complete blank (134).",
+          "blankRef": "m03-p6-s1-d1-g4",
+          "choices": [
+            {"id": "A", "text": "During"},
+            {"id": "B", "text": "Despite"},
+            {"id": "C", "text": "Once"},
+            {"id": "D", "text": "Without"}
+          ],
+          "answerId": "C",
+          "skill": "接続詞・前置詞",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s1-d1-g4", "keyPoint": "___ the upgrade is complete, staff members will be able to... 後ろに主語＋動詞（the upgrade is complete）が続くため接続詞が必要。"}
+          ],
+          "explanationJa": "空所の後ろに the upgrade is complete という節（主語＋動詞）が続いているため、接続詞が必要です。選択肢の中で接続詞として使え、「いったん〜すると」を意味する Once を選びます。",
+          "translationJa": {
+            "text": "空所134を含む文：アップグレードが完了すると、社員はモバイル端末から直接出張申請を提出したり、給与明細を閲覧したりできるようになります。"
+          },
+          "choiceExplanationsJa": {
+            "A": "During は「〜の間」を表す前置詞であり、後ろには名詞句しか置けません。the upgrade is complete のような節は続けられません。",
+            "B": "Despite は「〜にもかかわらず」を表す前置詞であり、節を導くことはできません。また逆接の意味も文脈に合いません。",
+            "C": "Once は接続詞として「いったん〜すると・〜すればすぐに」を意味し、アップグレード完了後に新機能が使えるようになる文脈に合致しま す。",
+            "D": "Without は「〜なしで」を表す前置詞であり、後ろに主語＋動詞の節を置くことはできません。"
+          },
+          "vocabulary": [
+            {"term": "once", "meaningJa": "いったん〜すると（接続詞）"},
+            {"term": "pay statement", "meaningJa": "給与明細"},
+            {"term": "encounter", "meaningJa": "（問題などに）遭遇する"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p6-s2",
+      "part": 6,
+      "setting": "施設告知。地域の公共図書館が、2階閲覧室の改装工事に伴う閉鎖期間と、期間中の貸出期間延長・予約図書受け取り方法を来館者に案内する。",
+      "factSheet": [
+        {"type": "place", "value": "Cedar Creek Public Library / Second-Floor Reading Room / first-floor circulation desk"},
+        {"type": "date", "value": "August 4 through August 22 / August 25（再開日）"},
+        {"type": "number", "value": "three-week / two weeks to four weeks"}
+      ],
+      "passages": [
+        {
+          "id": "m03-p6-s2-d1",
+          "type": "notice",
+          "title": "Notice: Second-Floor Reading Room Closure",
+          "titleTranslationJa": "お知らせ：2階閲覧室の閉鎖について",
+          "segments": [
+            {
+              "id": "m03-p6-s2-d1-g1",
+              "text": "The Second-Floor Reading Room at Cedar Creek Public Library will close for a three-week (135) _____ from August 4 through August 22. During this time, crews will replace the carpeting and install upgraded lighting fixtures.",
+              "translationJa": "シダー・クリーク公共図書館の2階閲覧室は、8月4日から8月22日までの3週間の改装工事のため閉鎖いたします。この期間中、作業員がカーペットの張り替えと新型照明器具の設置を行います。"
+            },
+            {
+              "id": "m03-p6-s2-d1-g2",
+              "text": "To minimize disruption for patrons, the library will (136) _____ the standard loan period from two weeks to four weeks for all books checked out before August 4. (137) _____ The outdoor book drop box near the north entrance will also remain open 24 hours a day.",
+              "translationJa": "利用者の皆様への影響を最小限に抑えるため、8月4日より前に貸し出されたすべての書籍について、通常の貸出期間を2週間から4週間に延長いたします。予約図書は引き続き1階の貸出カウンターでお受け取りいただけます。北口近くの屋外返却ポストも24時間ご利用いただけます。"
+            },
+            {
+              "id": "m03-p6-s2-d1-g3",
+              "text": "In addition to new flooring and brighter lights, quiet study carrels with power outlets (138) _____ before the room reopens on August 25. We thank you for your patience as we improve our community space.",
+              "translationJa": "新しい床材とより明るい照明に加え、8月25日の再開前までに電源コンセント付きの静かな個別学習ブースも設置される予定です。地域の皆様の空間をより良くするための取り組みに、ご理解とご協力をお願いいたします。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q135",
+          "number": 135,
+          "stem": "Choose the best answer to complete blank (135).",
+          "blankRef": "m03-p6-s2-d1-g1",
+          "choices": [
+            {"id": "A", "text": "renovation"},
+            {"id": "B", "text": "renovate"},
+            {"id": "C", "text": "renovated"},
+            {"id": "D", "text": "renovating"}
+          ],
+          "answerId": "A",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s2-d1-g1", "keyPoint": "for a three-week ___ from August 4... 冠詞 a と形容詞 three-week の後ろに置く名詞が必要。"}
+          ],
+          "explanationJa": "前置詞 for に続き、冠詞 a と複合形容詞 three-week の後ろに空所があるため、名詞が必要です。「改装・改修」を意味する名詞 renovation を選びます。",
+          "translationJa": {
+            "text": "空所135を含む文：シダー・クリーク公共図書館の2階閲覧室は、8月4日から8月22日までの3週間の改装工事のため閉鎖いたします。"
+          },
+          "choiceExplanationsJa": {
+            "A": "renovation は「改装・改修」という名詞です。a three-week renovation で「3週間の改装工事」という自然な名詞句を作ります。",
+            "B": "renovate は「改装する」という動詞の原形であり、冠詞 a と形容詞 three-week の後ろに置くことはできません。",
+            "C": "renovated は過去形・過去分詞であり、単独で a three-week の後ろの名詞として機能することはできません。",
+            "D": "renovating は動名詞・現在分詞ですが、冠詞 a と期間を表す形容詞 three-week の後ろには普通名詞の renovation を使うのが適切です。"
+          },
+          "vocabulary": [
+            {"term": "renovation", "meaningJa": "改装・改修"},
+            {"term": "lighting fixture", "meaningJa": "照明器具"},
+            {"term": "carpeting", "meaningJa": "カーペット（敷設物）"}
+          ]
+        },
+        {
+          "id": "m03-q136",
+          "number": 136,
+          "stem": "Choose the best answer to complete blank (136).",
+          "blankRef": "m03-p6-s2-d1-g2",
+          "choices": [
+            {"id": "A", "text": "suspend"},
+            {"id": "B", "text": "reduce"},
+            {"id": "C", "text": "extend"},
+            {"id": "D", "text": "divide"}
+          ],
+          "answerId": "C",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s2-d1-g2", "keyPoint": "___ the standard loan period from two weeks to four weeks. 2週間から4週間へ期間を「延長する」動詞が必要。"}
+          ],
+          "explanationJa": "後ろに the standard loan period from two weeks to four weeks（通常の貸出期間を2週間から4週間へ）とあるため、期間を延ばす意味の動詞 extend を選びます。",
+          "translationJa": {
+            "text": "空所136を含む文：利用者の皆様への影響を最小限に抑えるため、8月4日より前に貸し出されたすべての書籍について、通常の貸出期間を2週間から4週間に延長いたします。"
+          },
+          "choiceExplanationsJa": {
+            "A": "suspend は「一時停止する」という意味で、2週間から4週間へ期間を変えるという後ろの表現と意味が合いません。",
+            "B": "reduce は「減らす・短縮する」という意味であり、2週間から4週間へと長くなっている事実と逆になります。",
+            "C": "extend は「延長する」という意味で、extend the loan period from two weeks to four weeks で文意が明確に成立します。",
+            "D": "divide は「分割する」という意味で、貸出期間を2週間から4週間に延ばす文脈には合いません。"
+          },
+          "vocabulary": [
+            {"term": "minimize disruption", "meaningJa": "混乱・影響を最小限に抑える"},
+            {"term": "patron", "meaningJa": "（図書館などの）利用者"},
+            {"term": "loan period", "meaningJa": "貸出期間"}
+          ]
+        },
+        {
+          "id": "m03-q137",
+          "number": 137,
+          "stem": "Choose the best sentence to complete blank (137).",
+          "blankRef": "m03-p6-s2-d1-g2",
+          "choices": [
+            {"id": "A", "text": "Library memberships can be renewed at the city hall office."},
+            {"id": "B", "text": "The children's story hour was moved to Saturday mornings last winter."},
+            {"id": "C", "text": "Please refrain from bringing food or beverages into the auditorium."},
+            {"id": "D", "text": "Reserved items will still be available for pickup at the first-floor circulation desk."}
+          ],
+          "answerId": "D",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s2-d1-g2", "keyPoint": "直前に貸出期間の延長、直後に The outdoor book drop box ... will also remain open とあり、閉鎖期間中も利用できるサービスを並べる流れ。"}
+          ],
+          "explanationJa": "第2段落では2階閲覧室の閉鎖期間中に利用者が利用できる代替サービスを並べています。直後の文に also（また〜も）とあり、1階貸出カウンターでの予約図書受け取りが継続されることを伝えるDが最も自然です。",
+          "translationJa": {
+            "text": "空所137に入る文を選ぶ。",
+            "choices": {
+              "A": "図書館の会員資格は市役所窓口で更新できます。",
+              "B": "子ども向けのおはなし会は昨冬に土曜日の午前中へ変更されました。",
+              "C": "講堂内への飲食物の持ち込みはご遠慮ください。",
+              "D": "予約図書は引き続き1階の貸出カウンターでお受け取りいただけます。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "市役所での会員更新の案内は、改装期間中の本の貸出・返却に関する段落の主題と関連が薄いです。",
+            "B": "昨冬のおはなし会の時間変更という過去の話題は、8月の閲覧室閉鎖中のサービス案内とかみ合いません。",
+            "C": "講堂での飲食禁止の注意書きは、2階閲覧室の改装や書籍の貸出・返却の文脈から外れています。",
+            "D": "2階閉鎖中も1階で予約図書を受け取れると述べることで、前文の貸出期間延長と次文の屋外返却ポスト（also）が自然につながります。"
+          },
+          "vocabulary": [
+            {"term": "reserved item", "meaningJa": "予約済みの資料・図書"},
+            {"term": "circulation desk", "meaningJa": "（図書館の）貸出・返却カウンター"},
+            {"term": "book drop box", "meaningJa": "返却ポスト"}
+          ]
+        },
+        {
+          "id": "m03-q138",
+          "number": 138,
+          "stem": "Choose the best answer to complete blank (138).",
+          "blankRef": "m03-p6-s2-d1-g3",
+          "choices": [
+            {"id": "A", "text": "were installed"},
+            {"id": "B", "text": "will be installed"},
+            {"id": "C", "text": "installing"},
+            {"id": "D", "text": "have installed"}
+          ],
+          "answerId": "B",
+          "skill": "態・時制",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s2-d1-g3", "keyPoint": "quiet study carrels with power outlets ___ before the room reopens on August 25. 未来の再開前までの予定であり、主語は「設置される」側。"}
+          ],
+          "explanationJa": "主語の quiet study carrels with power outlets（電源コンセント付きの個別学習ブース）は「設置される」側なので受け身が必要です。さらに before the room reopens on August 25（8月25日の再開前までに）と未来の予定を述べているため、未来の受け身 will be installed を選びます。",
+          "translationJa": {
+            "text": "空所138を含む文：新しい床材とより明るい照明に加え、8月25日の再開前までに電源コンセント付きの静かな個別学習ブースも設置される予定です。"
+          },
+          "choiceExplanationsJa": {
+            "A": "were installed は過去の受け身です。これから8月25日の再開前に向けて設置する予定なので過去時制は合いません。",
+            "B": "will be installed は未来の受け身で、学習ブースが再開前に設置される予定であることを正しく表せます。",
+            "C": "installing は現在分詞・動名詞であり、単独では主語に対する述語動詞になれません。",
+            "D": "have installed は現在完了形の能動態であり、学習ブースが何かを設置したという意味になってしまうため不適切です。"
+          },
+          "vocabulary": [
+            {"term": "study carrel", "meaningJa": "（図書館などの）個別学習ブース"},
+            {"term": "power outlet", "meaningJa": "電源コンセント"},
+            {"term": "reopen", "meaningJa": "再開する"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p6-s3",
+      "part": 6,
+      "setting": "地域ビジネス誌の記事。植物由来の食品包装材を製造する企業が、第2工場の開設と地元雇用の創出、飲食店向けサービス拡大を発表したニュース。",
+      "factSheet": [
+        {"type": "company", "value": "Verdant Pack Solutions"},
+        {"type": "person", "value": "Marcus Lindholm (Chief Executive Officer)"},
+        {"type": "place", "value": "Harborview Industrial Park"},
+        {"type": "number", "value": "45 full-time positions / 60 percent / next spring"}
+      ],
+      "passages": [
+        {
+          "id": "m03-p6-s3-d1",
+          "type": "article",
+          "title": "Verdant Pack Solutions to Open Second Plant",
+          "titleTranslationJa": "ヴァーダント・パック・ソリューションズ、第2工場を開設へ",
+          "segments": [
+            {
+              "id": "m03-p6-s3-d1-g1",
+              "text": "HARBORVIEW—Verdant Pack Solutions, a manufacturer of plant-based food packaging, announced plans yesterday to (139) _____ its manufacturing operations by opening a second plant in the Harborview Industrial Park next spring. (140) _____",
+              "translationJa": "ハーバービュー発――植物由来の食品包装材メーカーであるヴァーダント・パック・ソリューションズは昨日、来春ハーバービュー工業団地に第2工場を開設して製造事業を拡大する計画を発表しました。この新施設では、技術部門と生産部門で45名の正社員雇用が創出される見込みです。"
+            },
+            {
+              "id": "m03-p6-s3-d1-g2",
+              "text": "According to Chief Executive Officer Marcus Lindholm, demand for recyclable takeout containers has risen sharply over the past two years. Adding local production capacity has (141) _____ shortened delivery times for regional restaurant chains and grocery stores.",
+              "translationJa": "最高経営責任者のマーカス・リンドホルム氏によると、リサイクル可能なテイクアウト容器の需要は過去2年間で急増しています。地域の生産能力を増強したことで、地元のレストランチェーンや食料品店への配送時間が大幅に短縮されました。"
+            },
+            {
+              "id": "m03-p6-s3-d1-g3",
+              "text": "(142) _____ producing compostable food containers, the company plans to host free waste-reduction workshops for local business owners. Applications for the new plant positions will open on the company's Web site early next month.",
+              "translationJa": "堆肥化可能な食品容器を製造することに加えて、同社は地元の事業主向けに無料の廃棄物削減ワークショップを開催する予定です。新工場の求人の応募受付は、来月初旬に同社ウェブサイトで開始されます。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q139",
+          "number": 139,
+          "stem": "Choose the best answer to complete blank (139).",
+          "blankRef": "m03-p6-s3-d1-g1",
+          "choices": [
+            {"id": "A", "text": "hesitate"},
+            {"id": "B", "text": "retire"},
+            {"id": "C", "text": "expand"},
+            {"id": "D", "text": "withdraw"}
+          ],
+          "answerId": "C",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s3-d1-g1", "keyPoint": "___ its manufacturing operations by opening a second plant... 第2工場を開設して製造事業を「拡大する」動詞が必要。"}
+          ],
+          "explanationJa": "by opening a second plant（第2工場を開設することによって）とあり、製造事業（its manufacturing operations）の規模を広げる文脈です。「拡大する」を意味する expand を選びます。",
+          "translationJa": {
+            "text": "空所139を含む文：植物由来の食品包装材メーカーであるヴァーダント・パック・ソリューションズは昨日、来春ハーバービュー工業団地に第2工場を開設して製造事業を拡大する計画を発表しました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "hesitate は「ためらう」という自動詞であり、後ろに its manufacturing operations のような目的語を直接とることはできません。",
+            "B": "retire は「退職する・引退する」という意味で、第2工場を新設する前向きな事業計画の文脈とは合いません。",
+            "C": "expand は「拡大する」という意味の他動詞で、expand its manufacturing operations で「製造事業を拡大する」と自然に表せます。",
+            "D": "withdraw は「撤退する・引き出す」という意味であり、新しい工場を開設して事業を広げる内容と逆になります。"
+          },
+          "vocabulary": [
+            {"term": "plant-based", "meaningJa": "植物由来の"},
+            {"term": "expand", "meaningJa": "拡大する"},
+            {"term": "industrial park", "meaningJa": "工業団地"}
+          ]
+        },
+        {
+          "id": "m03-q140",
+          "number": 140,
+          "stem": "Choose the best sentence to complete blank (140).",
+          "blankRef": "m03-p6-s3-d1-g1",
+          "choices": [
+            {"id": "A", "text": "The company recently closed its downtown retail shop due to low sales."},
+            {"id": "B", "text": "The new facility is expected to create 45 full-time positions in engineering and production."},
+            {"id": "C", "text": "Several competing firms have decided to relocate their offices overseas."},
+            {"id": "D", "text": "Local residents voted against building a highway near the harbor."}
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s3-d1-g1", "keyPoint": "直前で第2工場開設を発表しており、さらに第3段落末に Applications for the new plant positions will open... とあるため、ここで新工場の雇用創出に触れるのが自然。"},
+            {"ref": "m03-p6-s3-d1-g3", "keyPoint": "the new plant positions が空所140の 45 full-time positions を受けている。"}
+          ],
+          "explanationJa": "直前で第2工場の開設を発表しており、最終文にも the new plant positions（新工場の求人）とあります。空所140で新施設が45名の正社員雇用を生み出すと述べるBを入れると、記事全体の流れが自然につながります。",
+          "translationJa": {
+            "text": "空所140に入る文を選ぶ。",
+            "choices": {
+              "A": "同社は最近、売上不振のため中心街の小売店を閉店しました。",
+              "B": "この新施設では、技術部門と生産部門で45名の正社員雇用が創出される見込みです。",
+              "C": "複数の競合他社がオフィスを海外へ移転することを決定しました。",
+              "D": "地元住民は港の近くに高速道路を建設することに反対票を投じました。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "売上不振による閉店という内容は、需要急増を背景に第2工場を新設する記事の趣旨と矛盾します。",
+            "B": "新施設（第2工場）が45名の正社員雇用を生むという内容で、前文の工場開設発表を補足し、最終文の求人応募の話にもつながります。",
+            "C": "競合他社の海外移転の話は、ヴァーダント・パック・ソリューションズの新工場開設を伝える記事の焦点から外れています。",
+            "D": "高速道路建設への住民投票の話題は、食品包装材メーカーの工場新設とは無関係です。"
+          },
+          "vocabulary": [
+            {"term": "facility", "meaningJa": "施設"},
+            {"term": "full-time position", "meaningJa": "正社員の職・常勤職"},
+            {"term": "production", "meaningJa": "生産・製造"}
+          ]
+        },
+        {
+          "id": "m03-q141",
+          "number": 141,
+          "stem": "Choose the best answer to complete blank (141).",
+          "blankRef": "m03-p6-s3-d1-g2",
+          "choices": [
+            {"id": "A", "text": "significant"},
+            {"id": "B", "text": "significance"},
+            {"id": "C", "text": "signify"},
+            {"id": "D", "text": "significantly"}
+          ],
+          "answerId": "D",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s3-d1-g2", "keyPoint": "has ___ shortened delivery times... 助動詞 has と過去分詞 shortened の間に置き、動詞を修飾する副詞が必要。"}
+          ],
+          "explanationJa": "助動詞 has と過去分詞 shortened の間に空所があるため、動詞 shortened（短縮した）を修飾する副詞が必要です。「大幅に・著しく」を意味する副詞 significantly を選びます。",
+          "translationJa": {
+            "text": "空所141を含む文：地域の生産能力を増強したことで、地元のレストランチェーンや食料品店への配送時間が大幅に短縮されました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "significant は「大幅な・重要な」という形容詞であり、名詞を修飾する語なので動詞 shortened は修飾できません。",
+            "B": "significance は「重要性・意義」という名詞であり、has と shortened の間に入れることはできません。",
+            "C": "signify は「意味する・示す」という動詞の原形であり、現在完了形の途中には置けません。",
+            "D": "significantly は「大幅に・著しく」という副詞で、has significantly shortened で「大幅に短縮した」と正しく修飾できます。"
+          },
+          "vocabulary": [
+            {"term": "production capacity", "meaningJa": "生産能力"},
+            {"term": "significantly", "meaningJa": "大幅に・著しく"},
+            {"term": "regional", "meaningJa": "地域の・地元の"}
+          ]
+        },
+        {
+          "id": "m03-q142",
+          "number": 142,
+          "stem": "Choose the best answer to complete blank (142).",
+          "blankRef": "m03-p6-s3-d1-g3",
+          "choices": [
+            {"id": "A", "text": "In addition to"},
+            {"id": "B", "text": "Although"},
+            {"id": "C", "text": "Instead of"},
+            {"id": "D", "text": "Because of"}
+          ],
+          "answerId": "A",
+          "skill": "前置詞句・接続詞",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s3-d1-g3", "keyPoint": "___ producing compostable food containers, the company plans to host free waste-reduction workshops... 動名詞句をとり「〜に加えて」を表す前置詞句が必要。"}
+          ],
+          "explanationJa": "空所の後ろに動名詞句 producing compostable food containers（堆肥化可能な食品容器を製造すること）が続き、主節では無料のワークショップ開催という追加の取り組みを述べています。「〜に加えて」を意味する In addition to を選びます。",
+          "translationJa": {
+            "text": "空所142を含む文：堆肥化可能な食品容器を製造することに加えて、同社は地元の事業主向けに無料の廃棄物削減ワークショップを開催する予定です。"
+          },
+          "choiceExplanationsJa": {
+            "A": "In addition to は「〜に加えて」という前置詞句で、後ろに動名詞句 producing ... を置いて追加の事業内容を自然に導けます。",
+            "B": "Although は「〜だけれども」という接続詞で、原則として後ろに主語＋動詞の節をとるため、動名詞句には合いません。",
+            "C": "Instead of は「〜の代わりに」という意味です。容器製造をやめてワークショップだけを行うわけではないため文脈に合いません。",
+            "D": "Because of は「〜が原因で」という意味で、容器製造がワークショップ開催の直接の原因ではないため不自然です。"
+          },
+          "vocabulary": [
+            {"term": "in addition to", "meaningJa": "〜に加えて"},
+            {"term": "compostable", "meaningJa": "堆肥化可能な"},
+            {"term": "waste-reduction", "meaningJa": "廃棄物削減の"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p6-s4",
+      "part": 6,
+      "setting": "案内状。現代美術館の会員担当ディレクターが、年次会員に向けて秋の特別展の先行内覧会（プレビュー・レセプション）への招待状を送る。",
+      "factSheet": [
+        {"type": "company", "value": "Silverline Museum of Modern Art"},
+        {"type": "person", "value": "Naomi Takahashi (Director of Membership) / Robert Vance (member) / Elena Brooks (lead curator)"},
+        {"type": "date", "value": "September 18（日付）/ Thursday, October 2（内覧会）/ September 26（出欠返信期限）"},
+        {"type": "number", "value": "6:00 P.M. to 8:30 P.M. / up to two guests"}
+      ],
+      "passages": [
+        {
+          "id": "m03-p6-s4-d1",
+          "type": "letter",
+          "header": {
+            "date": "September 18",
+            "to": "Robert Vance",
+            "from": "Naomi Takahashi, Director of Membership, Silverline Museum of Modern Art"
+          },
+          "headerTranslationJa": "日付：9月18日／宛先：ロバート・ヴァンス／差出人：ナオミ・タカハシ（シルバーライン現代美術館 会員担当ディレクター）",
+          "segments": [
+            {
+              "id": "m03-p6-s4-d1-g1",
+              "text": "Dear Mr. Vance,",
+              "translationJa": "ヴァンス様"
+            },
+            {
+              "id": "m03-p6-s4-d1-g2",
+              "text": "As a valued annual member of the Silverline Museum of Modern Art, you are warmly invited to an (143) _____ preview reception for our upcoming autumn exhibition, Light and Form in Steel. The event will be held on Thursday, October 2, from 6:00 P.M. to 8:30 P.M., two days before the galleries open to the general public.",
+              "translationJa": "シルバーライン現代美術館の大切な年次会員である皆様を、来たる秋の特別展『鋼鉄の光と造形』の会員限定プレビュー・レセプションに心よりご招待いたします。本イベントは一般公開の2日前となる10月2日（木）午後6時から午後8時30分まで開催されます。"
+            },
+            {
+              "id": "m03-p6-s4-d1-g3",
+              "text": "During the reception, guests will have the opportunity to meet lead curator Elena Brooks, (144) _____ will give a brief talk on the restoration of the featured sculptures. (145) _____ Each member is welcome to bring up to two guests at no additional cost.",
+              "translationJa": "レセプションでは、主任学芸員のエレナ・ブルックス氏と交流する機会があり、同氏より注目彫刻作品の修復について短い講話が行われます。夕刻を通して中庭では軽食をご用意しております。会員お一人につき最大2名様まで追加料金なしでご同伴いただけます。"
+            },
+            {
+              "id": "m03-p6-s4-d1-g4",
+              "text": "To help us prepare for the evening, please (146) _____ your attendance by Friday, September 26, using the online form on our Web site. We look forward to welcoming you to the museum.",
+              "translationJa": "当日の準備のため、9月26日（金）までに当館ウェブサイトのオンラインフォームよりご出席の確定をお願いいたします。皆様のご来館を心よりお待ちしております。"
+            },
+            {
+              "id": "m03-p6-s4-d1-g5",
+              "text": "Sincerely,\nNaomi Takahashi\nDirector of Membership",
+              "translationJa": "敬具\nナオミ・タカハシ\n会員担当ディレクター"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q143",
+          "number": 143,
+          "stem": "Choose the best answer to complete blank (143).",
+          "blankRef": "m03-p6-s4-d1-g2",
+          "choices": [
+            {"id": "A", "text": "temporary"},
+            {"id": "B", "text": "ordinary"},
+            {"id": "C", "text": "crowded"},
+            {"id": "D", "text": "exclusive"}
+          ],
+          "answerId": "D",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s4-d1-g2", "keyPoint": "As a valued annual member ... an ___ preview reception ... two days before the galleries open to the general public. 一般公開前の会員限定イベントなので「限定の・特別な」を意味する exclusive が適切。"}
+          ],
+          "explanationJa": "年次会員向けに一般公開の2日前に開催されるプレビュー・レセプションなので、「限定の・特別な」を意味する exclusive が文脈に合います。直前の冠詞 an とも音韻的に一致します。",
+          "translationJa": {
+            "text": "空所143を含む文：シルバーライン現代美術館の大切な年次会員である皆様を、来たる秋の特別展『鋼鉄の光と造形』の会員限定プレビュー・レセプションに心よりご招待いたします。"
+          },
+          "choiceExplanationsJa": {
+            "A": "temporary は「一時的な」という形容詞で、直前の冠詞 an に続けられないうえ、招待状でイベントの魅力を伝える語としても不自然です。",
+            "B": "ordinary は「普通の・ありふれた」という意味であり、会員向けの特別な先行内覧会を紹介する文脈に合いません。",
+            "C": "crowded は「混雑した」という意味で、冠詞 an の後ろに置けないうえ、招待状の文脈としても不適切です。",
+            "D": "exclusive は「限定の・特別な」という意味で、一般公開前の会員限定内覧会を表すのに最適な形容詞です。"
+          },
+          "vocabulary": [
+            {"term": "exclusive", "meaningJa": "限定の・特別な"},
+            {"term": "preview reception", "meaningJa": "先行内覧会・プレビューレセプション"},
+            {"term": "the general public", "meaningJa": "一般市民・一般公開の対象"}
+          ]
+        },
+        {
+          "id": "m03-q144",
+          "number": 144,
+          "stem": "Choose the best answer to complete blank (144).",
+          "blankRef": "m03-p6-s4-d1-g3",
+          "choices": [
+            {"id": "A", "text": "who"},
+            {"id": "B", "text": "which"},
+            {"id": "C", "text": "whose"},
+            {"id": "D", "text": "where"}
+          ],
+          "answerId": "A",
+          "skill": "関係詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s4-d1-g3", "keyPoint": "lead curator Elena Brooks, ___ will give a brief talk... 先行詞が人（Elena Brooks）で、空所の後ろに動詞 will give が続く主格の関係代名詞。"}
+          ],
+          "explanationJa": "コンマの直前の先行詞が人（lead curator Elena Brooks）であり、空所の後ろに動詞 will give が続いています。人を先行詞とする主格の関係代名詞 who を選びます。",
+          "translationJa": {
+            "text": "空所144を含む文：レセプションでは、主任学芸員のエレナ・ブルックス氏と交流する機会があり、同氏より注目彫刻作品の修復について短い講話が行われます。"
+          },
+          "choiceExplanationsJa": {
+            "A": "who は人を先行詞にとる主格の関係代名詞で、Elena Brooks を受けて will give の主語として正しく機能します。",
+            "B": "which は物や事柄を先行詞にとる関係代名詞であり、人である Elena Brooks を受けることはできません。",
+            "C": "whose は所有格の関係代名詞で、後ろには名詞が続く必要があります。動詞 will give の直前には置けません。",
+            "D": "where は場所を先行詞にとる関係副詞であり、人を受けて主語の働きをすることはできません。"
+          },
+          "vocabulary": [
+            {"term": "curator", "meaningJa": "学芸員・キュレーター"},
+            {"term": "restoration", "meaningJa": "修復・復元"},
+            {"term": "sculpture", "meaningJa": "彫刻作品"}
+          ]
+        },
+        {
+          "id": "m03-q145",
+          "number": 145,
+          "stem": "Choose the best sentence to complete blank (145).",
+          "blankRef": "m03-p6-s4-d1-g3",
+          "choices": [
+            {"id": "A", "text": "The museum gift shop will be closed for inventory next Tuesday."},
+            {"id": "B", "text": "Photography is permitted only in the outdoor parking area."},
+            {"id": "C", "text": "Light refreshments will be served in the courtyard throughout the evening."},
+            {"id": "D", "text": "Annual membership fees will be adjusted starting next January."}
+          ],
+          "answerId": "C",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m03-p6-s4-d1-g3", "keyPoint": "レセプションの内容（学芸員の講話）と同伴者案内（up to two guests）の間に入る文。当夜のイベント内容である軽食の提供を述べるCが自然。"}
+          ],
+          "explanationJa": "第3段落では10月2日夜のレセプション当日の内容（学芸員の講話、同伴者案内）を紹介しています。当夜の中庭での軽食提供を伝えるCが、イベント案内の流れに最も自然になじみます。",
+          "translationJa": {
+            "text": "空所145に入る文を選ぶ。",
+            "choices": {
+              "A": "ミュージアムショップは来週火曜日、棚卸しのため休業いたします。",
+              "B": "写真撮影は屋外駐車場エリアでのみ許可されています。",
+              "C": "夕刻を通して中庭では軽食をご用意しております。",
+              "D": "年会費は来年1月より改定されます。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "来週火曜日のショップ休業の案内は、10月2日のレセプション当日のプログラム紹介とは無関係です。",
+            "B": "屋外駐車場でのみ撮影可能という内容は不自然であり、レセプションの魅力を伝える段落の流れにも合いません。",
+            "C": "夕刻を通して中庭で軽食が提供されるという案内は、前文の講話と次文の同伴者招待の間に自然に入ります。",
+            "D": "来年1月の年会費改定のお知らせは、秋の特別展レセプションへの招待状の本題から外れています。"
+          },
+          "vocabulary": [
+            {"term": "refreshments", "meaningJa": "軽食・飲み物"},
+            {"term": "courtyard", "meaningJa": "中庭"},
+            {"term": "at no additional cost", "meaningJa": "追加料金なしで"}
+          ]
+        },
+        {
+          "id": "m03-q146",
+          "number": 146,
+          "stem": "Choose the best answer to complete blank (146).",
+          "blankRef": "m03-p6-s4-d1-g4",
+          "choices": [
+            {"id": "A", "text": "postpone"},
+            {"id": "B", "text": "confirm"},
+            {"id": "C", "text": "cancel"},
+            {"id": "D", "text": "overlook"}
+          ],
+          "answerId": "B",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m03-p6-s4-d1-g4", "keyPoint": "To help us prepare for the evening, please ___ your attendance by Friday, September 26... イベント準備のために出席を「確定する・知らせる」動詞 confirm が適切。"}
+          ],
+          "explanationJa": "イベントの準備のために9月26日までにオンラインフォームで出席を伝えてほしいという依頼の文です。confirm your attendance（出席を確定する・出欠を知らせる）を作る confirm を選びます。",
+          "translationJa": {
+            "text": "空所146を含む文：当日の準備のため、9月26日（金）までに当館ウェブサイトのオンラインフォームよりご出席の確定をお願いいたします。"
+          },
+          "choiceExplanationsJa": {
+            "A": "postpone は「延期する」という意味で、個人の出席を延期するという表現は招待状の返信依頼として不自然です。",
+            "B": "confirm は「確認する・確定する」という意味で、confirm your attendance はイベントの出欠返信を求める定番表現です。",
+            "C": "cancel は「取り消す」という意味で、招待状で最初に出席の取り消しを求めるのは文脈に合いません。",
+            "D": "overlook は「見落とす・大目に見る」という意味であり、出席の返信を依頼する文脈とはまったく合いません。"
+          },
+          "vocabulary": [
+            {"term": "confirm", "meaningJa": "確認する・確定する"},
+            {"term": "attendance", "meaningJa": "出席・参加"},
+            {"term": "look forward to doing", "meaningJa": "〜することを心待ちにする"}
+          ]
+        }
+      ]
+    }
+  ]
+}

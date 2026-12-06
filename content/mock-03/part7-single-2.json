@@ -1,0 +1,1158 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m03-p7-s07",
+      "part": 7,
+      "setting": "業界紙の記事。包装材メーカーが食品小売業者向けに堆肥化可能な植物由来トレイの新生産ラインを工場に開設する。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Corbel Packaging Solutions"
+        },
+        {
+          "type": "person",
+          "value": "Tessa Lindholm（持続可能性担当副社長）"
+        },
+        {
+          "type": "place",
+          "value": "Fairview 工場"
+        },
+        {
+          "type": "date",
+          "value": "March 14（記事）/ May 1（新ライン稼働）/ November（旧プラスチック成形ライン廃止完了）"
+        },
+        {
+          "type": "amount",
+          "value": "初年度1,800万個の植物由来トレイを生産予定"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s07-d1",
+          "type": "article",
+          "title": "Corbel Packaging Solutions to Open Plant-Based Tray Line",
+          "titleTranslationJa": "コーベル・パッケージング・ソリューションズ、植物由来トレイの生産ラインを開設へ",
+          "segments": [
+            {
+              "id": "m03-p7-s07-d1-g1",
+              "text": "FAIRVIEW (March 14) — Corbel Packaging Solutions announced today that it will launch a new manufacturing line for compostable food trays at its Fairview facility on May 1. The trays, made from pressed wheat straw and bamboo fibers, are designed for regional grocery chains seeking alternatives to single-use plastic.",
+              "translationJa": "フェアビュー（3月14日）— コーベル・パッケージング・ソリューションズは本日、5月1日にフェアビュー工場で堆肥化可能な食品トレイの新生産ラインを稼働させると発表した。圧縮した小麦わらと竹繊維から作られるこのトレイは、使い捨てプラスチックの代替品を求める地域の食料品チェーン向けに設計されている。"
+            },
+            {
+              "id": "m03-p7-s07-d1-g2",
+              "text": "The company expects the new line to produce 18 million trays during its first year of operation. According to Vice President of Sustainability Tessa Lindholm, several supermarket clients have already signed multi-year supply agreements after testing sample trays in their fresh-produce departments.",
+              "translationJa": "同社は、新ラインが稼働初年度に1,800万個のトレイを生産すると見込んでいる。持続可能性担当副社長のテッサ・リンドホルム氏によると、複数のスーパーマーケット顧客が青果売り場で試作トレイを検証したうえで、すでに複数年の供給契約を結んでいるという。"
+            },
+            {
+              "id": "m03-p7-s07-d1-g3",
+              "text": "As production scales up, Corbel plans to phase out its older plastic molding line by November. All forty technicians currently assigned to the plastic line will complete paid retraining next month and transfer to the new equipment with no reductions in staff.",
+              "translationJa": "生産の拡大に伴い、コーベルは旧式のプラスチック成形ラインを11月までに段階的に廃止する計画である。現在プラスチックラインに配属されている40名の技術者は全員、来月に有給の再訓練を修了し、人員削減なしで新しい設備へ配置転換される。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q161",
+          "number": 161,
+          "stem": "What is the article mainly about?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A merger between two regional grocery chains"
+            },
+            {
+              "id": "B",
+              "text": "A company's launch of a new packaging line"
+            },
+            {
+              "id": "C",
+              "text": "A shortage of raw materials for food trays"
+            },
+            {
+              "id": "D",
+              "text": "A new government rule on plastic recycling"
+            }
+          ],
+          "answerId": "B",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s07-d1-g1",
+              "keyPoint": "Corbel Packaging Solutions announced today that it will launch a new manufacturing line for compostable food trays at its Fairview facility on May 1."
+            }
+          ],
+          "explanationJa": "記事の見出しと第1段落で、コーベル・パッケージング・ソリューションズが堆肥化可能な植物由来トレイの新しい生産ラインを開設することが中心的に報じられています。",
+          "translationJa": {
+            "text": "この記事は主に何について書かれていますか。",
+            "choices": {
+              "A": "地域の食料品チェーン2社の合併",
+              "B": "企業による新しい包装材ラインの開設",
+              "C": "食品トレイ用原材料の不足",
+              "D": "プラスチックのリサイクルに関する政府の新規制"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "地域の食料品チェーンは顧客として言及されていますが、チェーン同士の合併については書かれていません。",
+            "B": "堆肥化可能な食品トレイの新生産ラインをフェアビュー工場で稼働させるという記事全体の主題と一致します。",
+            "C": "小麦わらや竹繊維を原材料に使うとありますが、原材料不足が起きているという記述はありません。",
+            "D": "使い捨てプラスチックの代替需要には触れていますが、政府の新規制についての言及はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "compostable",
+              "meaningJa": "堆肥化可能な、生分解性の"
+            },
+            {
+              "term": "alternative",
+              "meaningJa": "代替品、選択肢"
+            },
+            {
+              "term": "fresh-produce department",
+              "meaningJa": "青果売り場"
+            }
+          ]
+        },
+        {
+          "id": "m03-q162",
+          "number": 162,
+          "stem": "What will happen to workers on the older production line?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They will be retrained for the new line."
+            },
+            {
+              "id": "B",
+              "text": "They will move to a different facility."
+            },
+            {
+              "id": "C",
+              "text": "They will work reduced weekly hours."
+            },
+            {
+              "id": "D",
+              "text": "They will inspect incoming wheat straw."
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s07-d1-g3",
+              "keyPoint": "All forty technicians currently assigned to the plastic line will complete paid retraining next month and transfer to the new equipment with no reductions in staff."
+            }
+          ],
+          "explanationJa": "第3段落に、旧プラスチック成形ラインの技術者40名全員が来月に有給の再訓練を受け、新しい設備へ配置転換されると明記されています。",
+          "translationJa": {
+            "text": "旧生産ラインの従業員はどうなりますか。",
+            "choices": {
+              "A": "新ライン向けに再訓練を受ける。",
+              "B": "別の工場へ異動する。",
+              "C": "週の労働時間が短縮される。",
+              "D": "搬入される小麦わらを検査する。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "complete paid retraining next month and transfer to the new equipment の内容と正確に一致します。",
+            "B": "新ラインも同じフェアビュー工場内に開設されるため、別工場への異動ではありません。",
+            "C": "人員削減がないとは書かれていますが、週の労働時間を短縮するという記述はありません。",
+            "D": "小麦わらはトレイの原材料ですが、旧ラインの技術者が搬入検査を担当するとは述べられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "phase out",
+              "meaningJa": "〜を段階的に廃止する"
+            },
+            {
+              "term": "retraining",
+              "meaningJa": "再訓練、再教育"
+            },
+            {
+              "term": "assign",
+              "meaningJa": "〜を配属する、割り当てる"
+            }
+          ]
+        },
+        {
+          "id": "m03-q163",
+          "number": 163,
+          "stem": "When does Corbel Packaging Solutions expect to finish phasing out its plastic molding line?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "In March"
+            },
+            {
+              "id": "B",
+              "text": "In April"
+            },
+            {
+              "id": "C",
+              "text": "In May"
+            },
+            {
+              "id": "D",
+              "text": "In November"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s07-d1-g3",
+              "keyPoint": "As production scales up, Corbel plans to phase out its older plastic molding line by November."
+            }
+          ],
+          "explanationJa": "第3段落に、旧式のプラスチック成形ラインを11月までに段階的に廃止する計画（by November）と明記されています。",
+          "translationJa": {
+            "text": "コーベル・パッケージング・ソリューションズは、プラスチック成形ラインの段階的廃止をいつ完了する見込みですか。",
+            "choices": {
+              "A": "3月",
+              "B": "4月",
+              "C": "5月",
+              "D": "11月"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "3月14日はこの記事の発表日であり、旧ライン廃止の完了時期ではありません。",
+            "B": "来月（4月）は技術者が有給の再訓練を受ける時期であり、ライン廃止の完了時期ではありません。",
+            "C": "5月1日は新しい植物由来トレイの生産ラインが稼働を開始する日です。",
+            "D": "phase out its older plastic molding line by November と一致する正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "scale up",
+              "meaningJa": "規模を拡大する"
+            },
+            {
+              "term": "molding",
+              "meaningJa": "成形、型取り"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s08",
+      "part": 7,
+      "setting": "植物園の4人のスタッフによるオンラインチャット。開園直前に発覚した蘭のパビリオンのミスト装置の水漏れトラブルに対応する。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Marigold Botanical Conservatory"
+        },
+        {
+          "type": "person",
+          "value": "Sonia Delgado / Gavin Cho / Tomasz Kowalski / Priya Nair"
+        },
+        {
+          "type": "place",
+          "value": "Orchid Pavilion（蘭のパビリオン）/ Fern Courtyard（シダの中庭）"
+        },
+        {
+          "type": "time",
+          "value": "9:12 A.M.〜9:24 A.M.（チャット時刻）/ 10:00 A.M.（開園）/ 11:30 A.M.（再開見込み）/ 1:00 P.M.（ガイドツアー）"
+        },
+        {
+          "type": "content",
+          "value": "ミスト装置のバルブ漏れで通路が濡れている→Choが修理中（11:30再開見込み）→Kowalskiが案内板を設置しシダの中庭へ誘導→NairがWebとSNSでお知らせ掲載"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s08-d1",
+          "type": "chat",
+          "header": "Marigold Botanical Conservatory — Daily Ops Chat",
+          "headerTranslationJa": "マリーゴールド植物園 — 日次運営チャット",
+          "segments": [
+            {
+              "id": "m03-p7-s08-d1-g1",
+              "text": "Sonia Delgado (9:12 A.M.): Good morning, everyone. During my opening walkthrough of the Orchid Pavilion, I noticed water pooling near the main entrance. One of the overhead misting valves is leaking steadily onto the walkway.",
+              "translationJa": "ソニア・デルガド（9:12）：皆さんおはようございます。蘭のパビリオンの開園前点検中に、正面入口付近に水がたまっているのに気づきました。頭上のミスト用バルブの1つから通路へ水が絶えず漏れています。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g2",
+              "text": "Gavin Cho (9:14 A.M.): I just shut off the water line to that section. I have a replacement valve in the maintenance shed, so I can swap it out right away, but the stone floor will need time to dry safely.",
+              "translationJa": "ギャビン・チョウ（9:14）：今その区画への給水ラインを止めました。整備小屋に交換用バルブがあるので今すぐ交換できますが、石畳の床が安全に乾くまで時間がかかります。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g3",
+              "text": "Sonia Delgado (9:16 A.M.): Thanks, Gavin. That means we can't open the Orchid Pavilion when the gates open at 10:00 A.M. When do you think it will be ready for visitors?",
+              "translationJa": "ソニア・デルガド（9:16）：ありがとう、ギャビン。ということは、10時の開園時には蘭のパビリオンを開けられませんね。来園者を迎えられそうになるのは何時ごろだと思いますか。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g4",
+              "text": "Gavin Cho (9:17 A.M.): Around 11:30 A.M. should be realistic once I test the new valve and run the floor fans.",
+              "translationJa": "ギャビン・チョウ（9:17）：新しいバルブの動作を確認して床用送風機を回せば、11時30分ごろが現実的だと思います。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g5",
+              "text": "Tomasz Kowalski (9:18 A.M.): I'll take care of the signs. I'll place directional boards at the ticket booth and guide morning guests toward the Fern Courtyard while repairs are underway.",
+              "translationJa": "トマシュ・コワルスキ（9:18）：案内表示は僕が対応します。修理が進んでいる間、チケット売り場に誘導板を置いて、午前の来園者をシダの中庭へ案内します。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g6",
+              "text": "Priya Nair (9:21 A.M.): Great. Should we also cancel the 1:00 P.M. guided orchid tour, or keep it on the schedule?",
+              "translationJa": "プリヤ・ナイール（9:21）：助かります。13時からの蘭のガイドツアーも中止すべきでしょうか、それとも予定通り残しますか。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g7",
+              "text": "Gavin Cho (9:22 A.M.): Keep it on the schedule—the pavilion will be completely dry well before 1:00 P.M.",
+              "translationJa": "ギャビン・チョウ（9:22）：予定通り残してください。13時よりずっと前にパビリオンは完全に乾きます。"
+            },
+            {
+              "id": "m03-p7-s08-d1-g8",
+              "text": "Priya Nair (9:24 A.M.): Perfect. I'll post a brief notice on our website and social media pages right now so morning visitors know about the temporary closure.",
+              "translationJa": "プリヤ・ナイール（9:24）：完璧です。午前の来園者に一時閉鎖が伝わるよう、今すぐウェブサイトとSNSページに簡潔なお知らせを掲載します。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q164",
+          "number": 164,
+          "stem": "Why is the Orchid Pavilion temporarily closed?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "New orchids are being delivered."
+            },
+            {
+              "id": "B",
+              "text": "The stone walkway is being repaved."
+            },
+            {
+              "id": "C",
+              "text": "A misting valve is leaking water."
+            },
+            {
+              "id": "D",
+              "text": "The heating system has lost power."
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s08-d1-g1",
+              "keyPoint": "One of the overhead misting valves is leaking steadily onto the walkway."
+            }
+          ],
+          "explanationJa": "9時12分のデルガド氏の発言に、頭上のミスト用バルブの1つから通路へ水が漏れており、修理と床の乾燥のために10時の開園に間に合わないと記されています。",
+          "translationJa": {
+            "text": "蘭のパビリオンが一時閉鎖されるのはなぜですか。",
+            "choices": {
+              "A": "新しい蘭が搬入されているため",
+              "B": "石畳の通路が再舗装されているため",
+              "C": "ミスト用バルブから水が漏れているため",
+              "D": "暖房設備の電源が落ちたため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "新しい蘭の搬入作業についてはチャット内で一切言及されていません。",
+            "B": "石畳の床を乾かす必要はありますが、通路を再舗装しているわけではありません。",
+            "C": "One of the overhead misting valves is leaking steadily onto the walkway と一致する正解です。",
+            "D": "給水ラインを止めた記述はありますが、暖房設備の停電については触れられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "walkthrough",
+              "meaningJa": "事前の見回り点検"
+            },
+            {
+              "term": "misting valve",
+              "meaningJa": "ミスト（噴霧）用バルブ"
+            },
+            {
+              "term": "shut off",
+              "meaningJa": "（水道・電源などを）止める"
+            }
+          ]
+        },
+        {
+          "id": "m03-q165",
+          "number": 165,
+          "stem": "At 9:18 A.M., what does Mr. Kowalski mean when he writes, \"I'll take care of the signs\"?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "He will order new plant labels for the pavilion."
+            },
+            {
+              "id": "B",
+              "text": "He will set up directional notices for visitors."
+            },
+            {
+              "id": "C",
+              "text": "He will repair a broken sign near the shed."
+            },
+            {
+              "id": "D",
+              "text": "He will remove outdated posters from the lobby."
+            }
+          ],
+          "answerId": "B",
+          "skill": "発言意図",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s08-d1-g5",
+              "keyPoint": "I'll take care of the signs. I'll place directional boards at the ticket booth and guide morning guests toward the Fern Courtyard while repairs are underway."
+            }
+          ],
+          "explanationJa": "9時18分の発言の直後に、チケット売り場に誘導板（directional boards）を設置して午前の来園者をシダの中庭へ案内すると具体的に説明しています。",
+          "translationJa": {
+            "text": "9時18分にコワルスキ氏が「案内表示は僕が対応します」と書いたのはどういう意味ですか。",
+            "choices": {
+              "A": "パビリオン用の新しい植物ラベルを注文する。",
+              "B": "来園者向けの誘導案内を設置する。",
+              "C": "小屋の近くにある壊れた看板を修理する。",
+              "D": "ロビーから古いポスターを撤去する。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "植物の名札を発注する話ではなく、一時閉鎖に伴う来園者誘導の話です。",
+            "B": "place directional boards at the ticket booth の言い換えとして正確に一致します。",
+            "C": "壊れているのはミスト用バルブであり、看板の修理ではありません。",
+            "D": "古いポスターの撤去についてはチャット内で言及されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "directional board",
+              "meaningJa": "誘導案内板"
+            },
+            {
+              "term": "underway",
+              "meaningJa": "進行中で、実施中で"
+            }
+          ]
+        },
+        {
+          "id": "m03-q166",
+          "number": 166,
+          "stem": "When is the Orchid Pavilion expected to reopen?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "At 11:30 A.M."
+            },
+            {
+              "id": "B",
+              "text": "At 10:00 A.M."
+            },
+            {
+              "id": "C",
+              "text": "At 1:00 P.M."
+            },
+            {
+              "id": "D",
+              "text": "Tomorrow morning"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s08-d1-g4",
+              "keyPoint": "Around 11:30 A.M. should be realistic once I test the new valve and run the floor fans."
+            }
+          ],
+          "explanationJa": "9時17分のチョウ氏の返答で、新しいバルブの確認と送風機での乾燥が終わる11時30分ごろに再開できる見込みと述べられています。",
+          "translationJa": {
+            "text": "蘭のパビリオンは何時に再開する見込みですか。",
+            "choices": {
+              "A": "午前11時30分",
+              "B": "午前10時",
+              "C": "午後1時",
+              "D": "明日の朝"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "Around 11:30 A.M. should be realistic と明記されており、正解です。",
+            "B": "午前10時は植物園全体の開園時刻であり、その時点では蘭のパビリオンは開けられません。",
+            "C": "午後1時は蘭のガイドツアーの開始時刻であり、パビリオン自体はそれより前に再開します。",
+            "D": "当日午前のうちに修理と乾燥が終わる予定であり、翌朝まで閉鎖されるわけではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "realistic",
+              "meaningJa": "現実的な、無理のない"
+            },
+            {
+              "term": "temporary closure",
+              "meaningJa": "一時閉鎖"
+            }
+          ]
+        },
+        {
+          "id": "m03-q167",
+          "number": 167,
+          "stem": "What will Ms. Nair do?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Cancel the afternoon orchid tour"
+            },
+            {
+              "id": "B",
+              "text": "Bring floor fans to the pavilion"
+            },
+            {
+              "id": "C",
+              "text": "Lead guests to the Fern Courtyard"
+            },
+            {
+              "id": "D",
+              "text": "Post an online notice about the closure"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-p7-s08-d1-g8",
+              "keyPoint": "I'll post a brief notice on our website and social media pages right now so morning visitors know about the temporary closure."
+            }
+          ],
+          "explanationJa": "9時24分のナイール氏の発言に、一時閉鎖についてウェブサイトとSNSページに簡潔なお知らせを掲載すると明記されています。",
+          "translationJa": {
+            "text": "ナイール氏は何をしますか。",
+            "choices": {
+              "A": "午後の蘭ツアーを中止する",
+              "B": "パビリオンへ床用送風機を運ぶ",
+              "C": "来園者をシダの中庭へ案内する",
+              "D": "閉鎖に関するお知らせをオンラインで掲載する"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "13時のツアーを中止すべきか確認しましたが、チョウ氏の助言を受けて予定通り実施することになりました。",
+            "B": "床用送風機を回して乾燥させるのは施設担当のチョウ氏です。",
+            "C": "午前の来園者をシダの中庭へ誘導するのはコワルスキ氏の役割です。",
+            "D": "post a brief notice on our website and social media pages の言い換えとして一致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "keep ~ on the schedule",
+              "meaningJa": "〜を予定通り残す"
+            },
+            {
+              "term": "notice",
+              "meaningJa": "お知らせ、告知"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s09",
+      "part": 7,
+      "setting": "音響機器メーカーのプレスリリース。記者やポッドキャスト制作者向けの新型ポータブル録音マイクを発表する（文挿入問題を含む）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Kestrel Audio Labs"
+        },
+        {
+          "type": "person",
+          "value": "Marcus Bellamy（最高製品責任者）"
+        },
+        {
+          "type": "product",
+          "value": "Kestrel FieldMic Pro（ポータブル録音マイク）"
+        },
+        {
+          "type": "date",
+          "value": "June 3（発表日）/ June 20（先行予約締切）/ July 15（一般発売）"
+        },
+        {
+          "type": "amount",
+          "value": "定価 $249 / 先行予約価格 $219（専用キャリングケース付き） / バッテリー駆動18時間"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s09-d1",
+          "type": "press_release",
+          "header": "FOR IMMEDIATE RELEASE — June 3",
+          "headerTranslationJa": "即時公開用プレスリリース — 6月3日",
+          "title": "Kestrel Audio Labs Unveils the FieldMic Pro",
+          "titleTranslationJa": "ケストレル・オーディオ・ラボ、FieldMic Proを発表",
+          "segments": [
+            {
+              "id": "m03-p7-s09-d1-g1",
+              "text": "PORTLAND — Kestrel Audio Labs today introduced the Kestrel FieldMic Pro, a compact USB-C microphone built for journalists, documentary filmmakers, and podcast producers who record outside the studio. — [1] — Weighing just 190 grams, the aluminum housing fits easily into a jacket pocket.",
+              "translationJa": "ポートランド — ケストレル・オーディオ・ラボは本日、スタジオ外で録音を行う記者、ドキュメンタリー映像制作者、ポッドキャスト制作者向けの小型USB-Cマイク「Kestrel FieldMic Pro」を発表した。— [1] — 重さはわずか190グラムで、アルミニウム製の筐体はジャケットのポケットにも無理なく収まる。"
+            },
+            {
+              "id": "m03-p7-s09-d1-g2",
+              "text": "The FieldMic Pro features dual directional capsules with built-in wind-noise reduction and a rechargeable battery that delivers up to 18 hours of continuous recording. — [2] — In addition, a weather-sealed protective sleeve shields the unit from light rain and dust during outdoor interviews.",
+              "translationJa": "FieldMic Proは、風切り音低減機能を内蔵したデュアル指向性カプセルと、最大18時間の連続録音が可能な充電式バッテリーを備えている。— [2] — さらに、防滴仕様の保護スリーブにより、屋外インタビュー中の小雨やほこりから本体を守る。"
+            },
+            {
+              "id": "m03-p7-s09-d1-g3",
+              "text": "\"Field reporters often have to choose between audio clarity and portability,\" said Chief Product Officer Marcus Bellamy. \"We engineered the FieldMic Pro so they no longer have to compromise on either.\" — [3] —",
+              "translationJa": "「現場の記者は、音の明瞭さと携帯性のどちらかを選ばなければならないことがよくあります」と最高製品責任者のマーカス・ベラミー氏は述べた。「FieldMic Proは、そのどちらにも妥協しなくて済むよう設計しました。」— [3] —"
+            },
+            {
+              "id": "m03-p7-s09-d1-g4",
+              "text": "The Kestrel FieldMic Pro will go on sale July 15 at a retail price of $249. Customers who place a pre-order on the company's website by June 20 will pay a discounted price of $219 and receive a custom padded carrying case at no extra cost. — [4] —",
+              "translationJa": "Kestrel FieldMic Proは7月15日に小売価格249ドルで発売される。6月20日までに同社ウェブサイトで先行予約した顧客は、割引価格の219ドルで購入でき、さらに専用のパッド入りキャリングケースが追加料金なしで付属する。— [4] —"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q168",
+          "number": 168,
+          "stem": "What is the purpose of the press release?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To announce a new portable microphone"
+            },
+            {
+              "id": "B",
+              "text": "To promote a documentary film festival"
+            },
+            {
+              "id": "C",
+              "text": "To report the opening of a recording studio"
+            },
+            {
+              "id": "D",
+              "text": "To recall an older model of audio equipment"
+            }
+          ],
+          "answerId": "A",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s09-d1-g1",
+              "keyPoint": "Kestrel Audio Labs today introduced the Kestrel FieldMic Pro, a compact USB-C microphone built for journalists, documentary filmmakers, and podcast producers who record outside the studio."
+            }
+          ],
+          "explanationJa": "見出しと第1段落で、ケストレル・オーディオ・ラボが屋外録音向けの新型小型マイク「Kestrel FieldMic Pro」を発表することがプレスリリースの目的として示されています。",
+          "translationJa": {
+            "text": "このプレスリリースの目的は何ですか。",
+            "choices": {
+              "A": "新しいポータブルマイクを発表すること",
+              "B": "ドキュメンタリー映画祭を宣伝すること",
+              "C": "録音スタジオの開設を報告すること",
+              "D": "旧型の音響機器をリコールすること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "a compact USB-C microphone built for ... who record outside the studio の発表が主題であり正解です。",
+            "B": "ドキュメンタリー映像制作者が対象ユーザーとして挙げられていますが、映画祭の宣伝ではありません。",
+            "C": "スタジオ外で録音する人向けの製品であり、録音スタジオを新しく開設する話ではありません。",
+            "D": "新製品の発売告知であり、旧型製品のリコールについては一切触れられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "unveil",
+              "meaningJa": "（新製品などを）発表する、公開する"
+            },
+            {
+              "term": "housing",
+              "meaningJa": "（機器の）外装、筐体"
+            },
+            {
+              "term": "portability",
+              "meaningJa": "携帯性、持ち運びやすさ"
+            }
+          ]
+        },
+        {
+          "id": "m03-q169",
+          "number": 169,
+          "stem": "What is included with a pre-order placed by June 20?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "An extended three-year warranty"
+            },
+            {
+              "id": "B",
+              "text": "Free access to editing software"
+            },
+            {
+              "id": "C",
+              "text": "A reduced price and a carrying case"
+            },
+            {
+              "id": "D",
+              "text": "Express shipping on June 21"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s09-d1-g4",
+              "keyPoint": "Customers who place a pre-order on the company's website by June 20 will pay a discounted price of $219 and receive a custom padded carrying case at no extra cost."
+            }
+          ],
+          "explanationJa": "第4段落に、6月20日までに先行予約すると割引価格の219ドルになり、専用のパッド入りキャリングケースが無料で付くと明記されています。",
+          "translationJa": {
+            "text": "6月20日までの先行予約には何が含まれますか。",
+            "choices": {
+              "A": "3年間の延長保証",
+              "B": "編集ソフトウェアの無料利用権",
+              "C": "割引価格とキャリングケース",
+              "D": "6月21日の速達配送"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "保証期間の延長についてはプレスリリース内で一切言及されていません。",
+            "B": "編集ソフトウェアの付属や無料利用権についての記述はありません。",
+            "C": "discounted price of $219 と custom padded carrying case at no extra cost の内容と一致します。",
+            "D": "6月20日は先行予約の締切日ですが、翌21日に速達で発送されるとは書かれていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "retail price",
+              "meaningJa": "小売価格、定価"
+            },
+            {
+              "term": "pre-order",
+              "meaningJa": "先行予約、予約注文"
+            },
+            {
+              "term": "padded",
+              "meaningJa": "クッション材入りの、パッド入りの"
+            }
+          ]
+        },
+        {
+          "id": "m03-q170",
+          "number": 170,
+          "stem": "Which feature of the Kestrel FieldMic Pro is NOT mentioned?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "USB-C connectivity"
+            },
+            {
+              "id": "B",
+              "text": "Wind-noise reduction"
+            },
+            {
+              "id": "C",
+              "text": "A weather-sealed sleeve"
+            },
+            {
+              "id": "D",
+              "text": "Wireless Bluetooth streaming"
+            }
+          ],
+          "answerId": "D",
+          "skill": "NOT問題",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s09-d1-g1",
+              "keyPoint": "a compact USB-C microphone"
+            },
+            {
+              "ref": "m03-p7-s09-d1-g2",
+              "keyPoint": "built-in wind-noise reduction ... a weather-sealed protective sleeve"
+            }
+          ],
+          "explanationJa": "USB-C接続（第1段落）、風切り音低減機能（第2段落）、防滴保護スリーブ（第2段落）はいずれも明記されていますが、Bluetoothによるワイヤレス配信については言及がありません。",
+          "translationJa": {
+            "text": "Kestrel FieldMic Proの特徴として言及されていないものはどれですか。",
+            "choices": {
+              "A": "USB-C接続",
+              "B": "風切り音低減機能",
+              "C": "防滴仕様のスリーブ",
+              "D": "ワイヤレスBluetoothストリーミング"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "第1段落に a compact USB-C microphone と明記されているため、NOT問題の正解ではありません。",
+            "B": "第2段落に built-in wind-noise reduction と明記されているため、除外されます。",
+            "C": "第2段落に a weather-sealed protective sleeve と明記されているため、除外されます。",
+            "D": "ワイヤレスBluetoothによるストリーミング機能は本文のどこにも記載されていないため正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "weather-sealed",
+              "meaningJa": "防滴・防塵仕様の"
+            },
+            {
+              "term": "shield",
+              "meaningJa": "〜を保護する、守る"
+            }
+          ]
+        },
+        {
+          "id": "m03-q171",
+          "number": 171,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This extended battery life allows journalists to record full-day conferences without recharging.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m03-p7-s09-d1-g2",
+              "keyPoint": "a rechargeable battery that delivers up to 18 hours of continuous recording. — [2] —"
+            }
+          ],
+          "explanationJa": "挿入文の主語である This extended battery life（この長いバッテリー駆動時間）は、直前の文にある「最大18時間の連続録音が可能な充電式バッテリー」を直接受けています。したがって [2] が最も自然です。",
+          "translationJa": {
+            "text": "次の文は [1]〜[4] のどの位置に入れるのが最も適切ですか。\n「この長いバッテリー駆動時間により、記者は充電なしで終日の会議を録音できる。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1] の直前では製品の対象ユーザーを紹介しており、バッテリー駆動時間についてはまだ触れられていません。",
+            "B": "[2] の直前で最大18時間の連続録音が可能な充電式バッテリーを説明しており、This extended battery life が自然につながります。",
+            "C": "[3] は最高製品責任者のコメントの直後であり、バッテリー駆動時間ではなく音質と携帯性の両立の話題です。",
+            "D": "[4] は発売日と先行予約特典の段落の末尾であり、バッテリー性能の補足を入れる位置として不自然です。"
+          },
+          "vocabulary": [
+            {
+              "term": "continuous",
+              "meaningJa": "連続した、途切れない"
+            },
+            {
+              "term": "compromise",
+              "meaningJa": "妥協する"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m03-p7-s10",
+      "part": 7,
+      "setting": "リネン供給会社からホテル総支配人へのビジネスレター。誤配送のお詫び、翌朝の特別便による再配送、10月請求書の割引、再発防止策を伝える。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Vanguard Linen Supply（差出人）/ Crestview Inn（宛先）"
+        },
+        {
+          "type": "person",
+          "value": "Hannah Lindstrom（顧客サービス部長）/ Rafael Mendoza（Crestview Inn 総支配人）"
+        },
+        {
+          "type": "date",
+          "value": "October 6（手紙の日付）/ October 2（誤配送日）/ October 7 午前8時（特別便配送期限）"
+        },
+        {
+          "type": "amount",
+          "value": "バスタオル80枚・ハンドタオル60枚（本来注文）/ 10月請求書から15%割引"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m03-p7-s10-d1",
+          "type": "letter",
+          "header": "October 6\nMr. Rafael Mendoza\nGeneral Manager, Crestview Inn\n412 Cedar Ridge Road\nBurlington, VT 05401",
+          "headerTranslationJa": "10月6日\nラファエル・メンドーサ様\nクレストビュー・イン 総支配人\nバーモント州バーリントン シダー・リッジ・ロード 412",
+          "segments": [
+            {
+              "id": "m03-p7-s10-d1-g1",
+              "text": "Dear Mr. Mendoza,\nI am writing to sincerely apologize for the mix-up with your October 2 linen delivery. During morning loading at our warehouse, your order of 80 bath towels and 60 hand towels was inadvertently swapped with a shipment of bed sheets intended for another hotel.",
+              "translationJa": "メンドーサ様\n10月2日のリネン配送における取り違えにつきまして、心よりお詫び申し上げます。弊社倉庫での朝の積み込み作業中、貴館からご注文いただいたバスタオル80枚とハンドタオル60枚が、誤って別ホテル向けのシーツ類の出荷分と入れ替わってしまいました。"
+            },
+            {
+              "id": "m03-p7-s10-d1-g2",
+              "text": "To resolve this promptly, we have arranged a dedicated courier to deliver your correct bath and hand towels to Crestview Inn by 8:00 A.M. tomorrow, October 7, at no delivery charge. Our driver will also collect the misdelivered bed sheets during the same visit.",
+              "translationJa": "この問題を速やかに解決するため、明日10月7日の午前8時までに、正しいバスタオルとハンドタオルを配送料無料の専用便でクレストビュー・インへお届けするよう手配いたしました。その際、誤って配送されたシーツ類も弊社のドライバーが同時に回収いたします。"
+            },
+            {
+              "id": "m03-p7-s10-d1-g3",
+              "text": "As a gesture of apology for the inconvenience to your housekeeping team, Vanguard Linen Supply will apply a 15 percent discount to your October monthly invoice. In addition, we have updated our packing procedure so that every bundle is scanned against its destination barcode before leaving the loading dock.",
+              "translationJa": "貴館のハウスキーピング部門の皆様にご不便をおかけしたお詫びとして、バンガード・リネン・サプライは10月分の月次請求書に15%の割引を適用いたします。さらに、出荷ドックを離れる前にすべての束を配送先バーコードと照合してスキャンするよう、梱包手順を改定いたしました。"
+            },
+            {
+              "id": "m03-p7-s10-d1-g4",
+              "text": "We value our long-standing partnership with Crestview Inn. If you need to adjust tomorrow's delivery window or have any other questions, please call me directly at 802-555-0194 or e-mail hlindstrom@vanguardlinen.com.\n\nSincerely,\nHannah Lindstrom\nCustomer Relations Manager\nVanguard Linen Supply",
+              "translationJa": "クレストビュー・インとの長年にわたるパートナーシップを大切にしております。明日の配送時間帯の調整が必要な場合や、その他ご不明な点がございましたら、直通電話（802-555-0194）またはメール（hlindstrom@vanguardlinen.com）にて私まで直接ご連絡ください。\n\n敬具\nハンナ・リンドストロム\n顧客サービス部長\nバンガード・リネン・サプライ"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m03-q172",
+          "number": 172,
+          "stem": "Why did Ms. Lindstrom write the letter?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To propose a new linen rental contract"
+            },
+            {
+              "id": "B",
+              "text": "To confirm a change in warehouse hours"
+            },
+            {
+              "id": "C",
+              "text": "To apologize for a delivery error and outline the fix"
+            },
+            {
+              "id": "D",
+              "text": "To request payment for an overdue October invoice"
+            }
+          ],
+          "answerId": "C",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s10-d1-g1",
+              "keyPoint": "I am writing to sincerely apologize for the mix-up with your October 2 linen delivery."
+            },
+            {
+              "ref": "m03-p7-s10-d1-g2",
+              "keyPoint": "To resolve this promptly, we have arranged a dedicated courier to deliver your correct bath and hand towels"
+            }
+          ],
+          "explanationJa": "第1段落で10月2日の配送ミスに対する謝罪を述べ、第2〜3段落で翌朝の特別便による再配送や割引などの対応策を説明しています。",
+          "translationJa": {
+            "text": "リンドストロム氏がこの手紙を書いた理由は何ですか。",
+            "choices": {
+              "A": "新しいリネンレンタル契約を提案するため",
+              "B": "倉庫の営業時間変更を確認するため",
+              "C": "配送ミスを謝罪し対応策を説明するため",
+              "D": "延滞している10月分請求書の支払いを求めるため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "長年の取引関係には触れていますが、新しい契約の提案が目的ではありません。",
+            "B": "倉庫での朝の積み込み時のミスに言及していますが、営業時間変更の通知ではありません。",
+            "C": "apologize for the mix-up と To resolve this promptly の内容に合致する正解です。",
+            "D": "10月分の請求書は延滞ではなく、お詫びとして15%割引が適用されると書かれています。"
+          },
+          "vocabulary": [
+            {
+              "term": "mix-up",
+              "meaningJa": "取り違え、手違い"
+            },
+            {
+              "term": "inadvertently",
+              "meaningJa": "うっかり、誤って"
+            },
+            {
+              "term": "dedicated courier",
+              "meaningJa": "専用便、専属の配送業者"
+            }
+          ]
+        },
+        {
+          "id": "m03-q173",
+          "number": 173,
+          "stem": "What was mistakenly delivered to Crestview Inn on October 2?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Damaged bath towels"
+            },
+            {
+              "id": "B",
+              "text": "Bed sheets for another hotel"
+            },
+            {
+              "id": "C",
+              "text": "Extra hand towels"
+            },
+            {
+              "id": "D",
+              "text": "Tablecloths for a banquet"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m03-p7-s10-d1-g1",
+              "keyPoint": "your order of 80 bath towels and 60 hand towels was inadvertently swapped with a shipment of bed sheets intended for another hotel."
+            }
+          ],
+          "explanationJa": "第1段落に、バスタオル80枚とハンドタオル60枚の注文が、別ホテル向けのシーツ類（bed sheets intended for another hotel）と入れ替わってしまったと明記されています。",
+          "translationJa": {
+            "text": "10月2日にクレストビュー・インへ誤って配送されたものは何ですか。",
+            "choices": {
+              "A": "破損したバスタオル",
+              "B": "別のホテル向けのシーツ類",
+              "C": "余分なハンドタオル",
+              "D": "宴会用のテーブルクロス"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "バスタオルは本来届くはずだった品目であり、破損していたという記述はありません。",
+            "B": "a shipment of bed sheets intended for another hotel と完全に一致する正解です。",
+            "C": "ハンドタオル60枚も本来注文していた品目であり、余分に届いたわけではありません。",
+            "D": "テーブルクロスや宴会については手紙の中で一切触れられていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "swap",
+              "meaningJa": "〜を取り替える、入れ替える"
+            },
+            {
+              "term": "misdelivered",
+              "meaningJa": "誤配送された"
+            }
+          ]
+        },
+        {
+          "id": "m03-q174",
+          "number": 174,
+          "stem": "What compensation is Vanguard Linen Supply offering?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A 15 percent discount on the October invoice"
+            },
+            {
+              "id": "B",
+              "text": "Free laundry service for the rest of the year"
+            },
+            {
+              "id": "C",
+              "text": "A full refund for the September order"
+            },
+            {
+              "id": "D",
+              "text": "Complimentary extra sets of bed sheets"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s10-d1-g3",
+              "keyPoint": "Vanguard Linen Supply will apply a 15 percent discount to your October monthly invoice."
+            }
+          ],
+          "explanationJa": "第3段落に、お詫びとして10月分の月次請求書に15%割引を適用すると明記されています。",
+          "translationJa": {
+            "text": "バンガード・リネン・サプライはどのような補償を申し出ていますか。",
+            "choices": {
+              "A": "10月分の請求書に対する15%割引",
+              "B": "年内残りの期間の無料クリーニングサービス",
+              "C": "9月分の注文に対する全額返金",
+              "D": "無料の追加シーツセット"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "apply a 15 percent discount to your October monthly invoice と一致する正解です。",
+            "B": "年内無料のクリーニングサービスについては手紙に記載がありません。",
+            "C": "対象は10月分の請求書への15%割引であり、9月分の全額返金ではありません。",
+            "D": "誤配送されたシーツ類はドライバーが回収する予定であり、無料で進呈するものではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "gesture of apology",
+              "meaningJa": "お詫びのしるし"
+            },
+            {
+              "term": "invoice",
+              "meaningJa": "請求書"
+            },
+            {
+              "term": "loading dock",
+              "meaningJa": "荷積み・荷降ろし場、出荷ドック"
+            }
+          ]
+        },
+        {
+          "id": "m03-q175",
+          "number": 175,
+          "stem": "What should Mr. Mendoza do if he needs to adjust the delivery time?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Update the order on the company's website"
+            },
+            {
+              "id": "B",
+              "text": "Leave a note for the morning driver"
+            },
+            {
+              "id": "C",
+              "text": "Contact Ms. Lindstrom by phone or e-mail"
+            },
+            {
+              "id": "D",
+              "text": "Call the warehouse loading dock directly"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m03-p7-s10-d1-g4",
+              "keyPoint": "If you need to adjust tomorrow's delivery window or have any other questions, please call me directly at 802-555-0194 or e-mail hlindstrom@vanguardlinen.com."
+            }
+          ],
+          "explanationJa": "第4段落に、明日の配送時間帯を調整する必要がある場合は、リンドストロム氏へ直接電話するかメールで連絡してほしいと書かれています。",
+          "translationJa": {
+            "text": "配送時間を調整する必要がある場合、メンドーサ氏は何をすべきですか。",
+            "choices": {
+              "A": "同社のウェブサイトで注文を更新する",
+              "B": "朝のドライバー宛てにメモを残す",
+              "C": "リンドストロム氏に電話またはメールで連絡する",
+              "D": "倉庫の出荷ドックへ直接電話する"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ウェブサイト上で配送時間を変更する手続きについては記載されていません。",
+            "B": "ドライバーへメモを残す指示はなく、事前にリンドストロム氏へ連絡するよう案内しています。",
+            "C": "call me directly at 802-555-0194 or e-mail hlindstrom@vanguardlinen.com と一致する正解です。",
+            "D": "連絡先は倉庫の出荷ドックではなく、顧客サービス部長のリンドストロム氏本人です。"
+          },
+          "vocabulary": [
+            {
+              "term": "long-standing",
+              "meaningJa": "長年にわたる"
+            },
+            {
+              "term": "delivery window",
+              "meaningJa": "配送時間帯"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
