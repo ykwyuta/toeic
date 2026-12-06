@@ -1,0 +1,36 @@
+@1|調理場|写真描写・動作|easy|シェフがまな板の上で野菜を切っている。|A chef in a white jacket and dark apron stands at a stainless-steel kitchen counter, slicing a bright red bell pepper with a kitchen knife on a wooden cutting board. Both hands are clearly visible, one holding the pepper and the other gripping the knife handle. Clean bright commercial kitchen background. No stove flames, no washing dishes, no serving customers, no bowls being stacked.
++ A chef is slicing a vegetable on a cutting board.|シェフがまな板の上で野菜を切っている。|白い調理服のシェフが包丁で木製のまな板の上のパプリカを切っています。
+- A chef is washing dishes in a sink.|シェフが流しで皿を洗っている。|調理台の前で野菜を切っており、流しで皿を洗う場面ではありません。
+- A chef is carrying a tray to a table.|シェフがテーブルへ盆を運んでいる。|調理台の前に立っており、盆を運んでいる様子はありません。
+- A chef is stacking bowls on a shelf.|シェフが棚にボウルを積み重ねている。|手にあるのは包丁と野菜で、ボウルを積み上げてはいません。
+% slice=薄く切る|cutting board=まな板|wash dishes=皿を洗う|stack=積み重ねる
+@2|空港ロビー|写真描写・動作|easy|男性がスーツケースを引いて広いロビーを歩いている。|A man in a dark blazer and casual trousers walks across a bright, wide airport terminal lobby with polished stone floors, pulling a wheeled carry-on suitcase behind him by its extended handle. Clear full-body side view in natural daylight from tall glass windows. No seated passengers nearby, no boarding pass being scanned, no backpack, no luggage stacked on a cart.
++ A man is pulling a suitcase across a lobby.|男性がスーツケースを引いてロビーを横切っている。|男性がキャスター付きスーツケースの取っ手を引いて広いロビーを歩いています。
+- A man is sitting on a bench reading a magazine.|男性がベンチに座って雑誌を読んでいる。|男性は立って歩いており、ベンチに座っていません。
+- A man is loading luggage onto a cart.|男性が荷物をカートに載せている。|スーツケースを直接引いており、カートは写っていません。
+- A man is waiting in line at a ticket counter.|男性がチケットカウンターで列に並んでいる。|広い通路を歩いており、カウンターの列には並んでいません。
+% pull=引く|suitcase=スーツケース|across=～を横切って|wait in line=列に並ぶ
+@3|ギャラリー|写真描写・配置|easy|白い壁に額入りの絵が一列に掛けられている。|An empty, quiet modern art gallery room with pale wood floors and a wide white wall. Four medium-sized framed landscape paintings are hung neatly in a single horizontal row at eye level along the white wall. Soft even gallery lighting. No visitors, no sculptures on pedestals, no paintings leaning on the floor, no ladders or tools.
++ Several framed paintings are hung in a row on a wall.|額入りの絵が数点、壁に一列に掛けられている。|白い壁の同じ高さに4枚の額装された絵画が横一列に並んでいます。
+- Some paintings are leaning against a wall on the floor.|何枚かの絵が床の上で壁に立てかけられている。|絵はすべて壁の高い位置に掛けられており、床には置かれていません。
+- Visitors are admiring artwork in a gallery.|来館者たちがギャラリーで美術品を鑑賞している。|室内は無人であり、来館者は写っていません。
+- A worker is taking a picture down from a wall.|作業員が壁から絵を下ろしている。|室内には人がおらず、絵を外す作業は行われていません。
+% framed=額に入った|in a row=一列に|lean against=～に立てかける|take down=下ろす
+@4|パン屋・店舗|写真描写・人物間の動作|medium|店員がカウンター越しに客へ紙袋を手渡している。|Inside a bright neighborhood bakery, a female clerk in a beige apron stands behind a wooden display counter handing a small brown paper bag to a male customer standing on the other side. Both hands reach across the counter as the bag is passed. Neutral daylight, clear eye-level view. No cash register screen being tapped, no coffee being poured, no sweeping, no customers seated at tables.
++ A clerk is handing a paper bag to a customer.|店員が客に紙袋を手渡している。|カウンター越しにエプロン姿の店員が客へ茶色の紙袋を渡しています。
+- A customer is paying with coins at a register.|客がレジで小銭を使って支払っている。|やり取りされているのは紙袋で、小銭を出す場面ではありません。
+- A clerk is arranging pastries on a tray.|店員がトレイに焼き菓子を並べている。|店員は客に向かって紙袋を差し出しており、菓子を並べていません。
+- A customer is carrying a large cardboard box.|客が大きな段ボール箱を運んでいる。|受け取っているのは小さな紙袋で、段ボール箱ではありません。
+% hand=手渡す|paper bag=紙袋|display counter=陳列カウンター|arrange=並べる
+@5|自転車修理店|写真描写・動作|medium|整備士がスタンドに固定した自転車の車輪を点検している。|Inside a clean, well-lit bicycle repair workshop, a technician in a dark blue polo shirt stands beside a red commuter bicycle mounted on a metal repair stand, inspecting and adjusting the rear wheel with both hands. Tools hang neatly on a pegboard behind. Clear side view. No riding a bicycle, no pumping a car tire, no painting a frame, no customers present.
++ A technician is inspecting a bicycle wheel.|整備士が自転車の車輪を点検している。|修理スタンドに載せた自転車の後輪に整備士が両手を当てて確認しています。
+- A person is riding a bicycle down a street.|人が通りを自転車で走っている。|屋内の修理工房でスタンドに固定されており、走ってはいません。
+- A mechanic is changing a tire on a car.|整備士が車のタイヤを交換している。|作業対象は自転車であり、自動車は写っていません。
+- A worker is painting a metal fence.|作業員が金属製の柵を塗っている。|自転車の整備をしており、塗装作業ではありません。
+% technician=技術者・整備士|inspect=点検する|repair stand=修理用スタンド|wheel=車輪
+@6|広場|写真描写・状態|medium|石造りの噴水の周りに鉢植えの花が並んでいる。|A peaceful sunlit cobblestone plaza in the morning. A tiered stone water fountain sits in the center with calm water in its basin, surrounded neatly by a circle of terracotta flowerpots filled with blooming red and yellow flowers. No people, no umbrellas, no vehicles, no benches piled up.
++ Potted flowers are arranged around a stone fountain.|鉢植えの花が石造りの噴水の周りに並べられている。|中央の石の噴水を囲むように、花の咲いた植木鉢が円形に置かれています。
+- People are throwing coins into a fountain.|人々が噴水に硬貨を投げ入れている。|広場には人が一人も写っていません。
+- A fountain is being cleaned by maintenance workers.|噴水が清掃作業員によって掃除されている。|作業員の姿はなく、清掃作業は行われていません。
+- Some cars are parked beside a stone plaza.|何台かの車が石畳の広場の横に駐車されている。|車は写っておらず、噴水と鉢植えの花が見えます。
+% potted=鉢植えの|arrange=並べる|fountain=噴水|cobblestone=石畳の

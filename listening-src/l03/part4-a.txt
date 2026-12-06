@@ -1,0 +1,110 @@
+@71|眼鏡店からの留守番電話
+: f|Hello, Ms. Alvarez. This is Diane calling from Clearview Optical. I'm pleased to let you know that your new reading glasses have arrived and are ready to be picked up.|もしもし、アルヴァレス様。クリアビュー眼鏡店のダイアンです。ご注文の新しい老眼鏡が届き、お渡しの準備が整いましたのでご連絡いたしました。
+: f|We've also set aside the complimentary travel case and cleaning cloth that come with your frame. If you'd like us to adjust the nose pads on your older pair, feel free to bring them along when you stop by.|フレームに付属する無料の携帯用ケースとクリーニングクロスもご用意しております。以前お使いの眼鏡の鼻パッドの調整をご希望でしたら、ご来店の際にぜひ一緒にお持ちください。
+: f|Our store is open until seven o'clock this Thursday evening, and until five on other weekdays. Please give us a call at 555-0148 if you need us to hold the order past next week. Thank you.|当店は今週木曜日の夜は7時まで、その他の平日は5時まで営業しております。来週以降もお取り置きが必要な場合は、555-0148までお電話ください。よろしくお願いいたします。
+? 71|目的|easy|t1|Why is the speaker calling?|話し手は何のために電話をしていますか。
++ To inform a customer that an order is ready.|注文の品が準備できたことを顧客に知らせるため。|新しい老眼鏡が届き、受け取りの準備が整ったと伝えています。
+- To confirm an eye examination appointment.|視力検査の予約を確認するため。|検査の予約確認ではなく、注文した眼鏡の到着連絡です。
+- To ask for a missing prescription.|不足している処方箋を求めるため。|処方箋が不足しているという話は出ていません。
+- To announce a store relocation.|店舗の移転を知らせるため。|店舗の移転ではなく、商品受け取りと営業時間の案内です。
+% reading glasses=老眼鏡|pick up=受け取る|optical=眼鏡の・光学の
+? 72|詳細|medium|t2|What does the speaker say the listener can bring to the store?|話し手は、聞き手が店に何を持ってきてもよいと言っていますか。
++ An older pair of glasses.|以前使っていた眼鏡。|以前お使いの眼鏡の鼻パッドを調整してほしい場合は、来店の際に持ってきてよいと述べています。
+- A printed receipt.|印刷された領収書。|領収書の持参については触れていません。
+- A spare cleaning cloth.|予備のクリーニングクロス。|クリーニングクロスは店側が無料で用意するものです。
+- A membership card.|会員証。|会員証の話は出ていません。
+% complimentary=無料の|adjust=調整する|stop by=立ち寄る
+? 73|依頼内容|easy|t3|When should the listener call the store?|聞き手はどのようなときに店へ電話すべきですか。
++ If she cannot pick up the order by next week.|来週までに注文品を受け取れない場合。|来週以降もお取り置きが必要な場合は電話するよう案内しています。
+- If she wants to visit on Thursday evening.|木曜日の夜に来店したい場合。|木曜日の夜は7時まで営業しているという案内だけで、予約電話は求めていません。
+- If she prefers a different travel case.|別の携帯用ケースを希望する場合。|ケースの変更についての案内はありません。
+- If she needs directions to the store.|店への道順が必要な場合。|道順についての言及はありません。
+% hold=取り置く|weekday=平日|past=～を過ぎて
+@74|市立図書館の利用案内
+: m|Welcome to the Brookside Public Library orientation. My name is Marcus, and I'll walk you through a few services available with your new library card.|ブルックサイド市立図書館のオリエンテーションへようこそ。私はマーカスと申します。新しい図書館カードで利用できるサービスをいくつかご紹介します。
+: m|On the second floor, we have six quiet study rooms equipped with power outlets and whiteboards. Because they're popular with local students and remote workers, you'll need to reserve a room through our Web site up to three days in advance.|2階には電源コンセントとホワイトボードを備えた静かな学習室が6室あります。地域の学生やリモートワーカーに人気のため、ご利用の3日前までに当館のウェブサイトから予約する必要があります。
+: m|When you're ready to return borrowed books outside of regular hours, simply place them in the blue drop box next to the east entrance. You can also download our free mobile app to read digital magazines from home.|営業時間外に借りた本を返却される際は、東口横の青い返却ボックスに入れてください。また、無料のモバイルアプリをダウンロードすれば、自宅から電子雑誌を読むこともできます。
+? 74|場所|easy|t1|Where is the orientation taking place?|このオリエンテーションはどこで行われていますか。
++ At a public library.|公立図書館。|ブルックサイド市立図書館のオリエンテーションだと述べ、図書館カードのサービスを説明しています。
+- At a university bookstore.|大学の書店。|学生の利用に触れていますが、本の販売ではなく貸出を行う図書館です。
+- At a coworking office.|コワーキングオフィス。|リモートワーカーの利用に触れていますが、施設自体は市立図書館です。
+- At a community theater.|地域の劇場。|劇場や公演に関する言及はありません。
+% orientation=利用案内・オリエンテーション|walk ~ through ...=～に…を一通り説明する|available=利用できる
+? 75|詳細|medium|t2|How can visitors book a quiet study room?|来館者はどのようにして静かな学習室を予約できますか。
++ By using the library's Web site.|図書館のウェブサイトを使って。|利用の3日前までに当館のウェブサイトから予約する必要があると言っています。
+- By calling the front desk.|受付に電話をして。|電話予約については述べられていません。
+- By signing a sheet on the second floor.|2階の用紙に記入して。|2階にあるのは学習室であり、用紙記入での予約ではありません。
+- By using the mobile app.|モバイルアプリを使って。|モバイルアプリは電子雑誌を読むためのものとして紹介されています。
+% power outlet=電源コンセント|in advance=前もって|remote worker=リモートワーカー
+? 76|詳細|easy|t3|What is located near the east entrance?|東口の近くには何がありますか。
++ A book return box.|本の返却ボックス。|営業時間外に本を返却するための青い返却ボックスが東口の横にあると述べています。
+- A magazine rack.|雑誌の棚。|雑誌はアプリで読む電子雑誌として言及されています。
+- A bike parking area.|駐輪場。|自転車や駐輪場の話は出ていません。
+- A coffee kiosk.|コーヒー売店。|飲み物や売店の話は出ていません。
+% outside of regular hours=営業時間外に|drop box=返却ボックス|digital magazine=電子雑誌
+@77|フィットネススタジオのラジオ広告
+: g|Looking for a fresh way to stay active this spring? Come visit Meadowbrook Movement Studio this Sunday for our annual open house from ten in the morning until four in the afternoon.|この春、体を動かす新しい方法をお探しですか。今週日曜日の午前10時から午後4時まで開催される、メドウブルック・ムーブメント・スタジオの毎年恒例のオープンハウスにぜひお越しください。
+: g|Throughout the day, our certified instructors will lead free thirty-minute trial classes in pilates, stretching, and indoor cycling. Guests who sign up for a three-month membership during the event will receive twenty percent off the standard rate.|当日は終日、資格を持つインストラクターがピラティス、ストレッチ、インドアサイクリングの30分間無料体験クラスを行います。イベント中に3か月会員にお申し込みいただいた方には、通常料金から20％割引いたします。
+: g|No prior experience is needed, and athletic shoes can be rented at the front desk. Free parking is available in the lot directly behind our building on Oak Avenue. We hope to see you there!|事前の経験は不要で、運動靴は受付でレンタルできます。オーク通り沿いの当ビル裏手にある駐車場を無料でご利用いただけます。皆さまのお越しをお待ちしております。
+? 77|広告対象|easy|t1|What is being advertised?|何が宣伝されていますか。
++ An open house at a fitness studio.|フィットネススタジオのオープンハウス。|メドウブルック・ムーブメント・スタジオのオープンハウスへの来場を呼びかけています。
+- A sale at a sporting goods store.|スポーツ用品店のセール。|運動靴のレンタルはありますが、用品の販売店ではありません。
+- A city marathon event.|市民マラソン大会。|マラソンや屋外レースの話は出ていません。
+- A nutrition workshop.|栄養に関するワークショップ。|食事や栄養の講座ではなく、運動クラスの体験イベントです。
+% stay active=活動的に過ごす|open house=施設公開イベント|certified=資格を持つ
+? 78|特典|medium|t2|What benefit is offered to guests who sign up during the event?|イベント中に申し込んだ来場者にはどんな特典がありますか。
++ A discount on a three-month membership.|3か月会員の割引。|イベント中に3か月会員に申し込むと通常料金から20％割引になると述べています。
+- Free athletic shoes to keep.|持ち帰り用の無料運動靴。|運動靴は受付でレンタルできるだけで、無料進呈ではありません。
+- A private training session.|個別トレーニングのセッション。|体験クラスはありますが、個別指導の特典は述べられていません。
+- A complimentary guest pass.|無料のゲストパス。|ゲストパスについての言及はありません。
+% trial class=体験クラス|sign up for=～に申し込む|standard rate=通常料金
+? 79|詳細|easy|t3|Where can visitors park their cars?|来場者はどこに車を停められますか。
++ Behind the studio building.|スタジオの建物の裏手。|オーク通り沿いのビル裏手にある駐車場が無料で利用できると言っています。
+- In an underground garage.|地下駐車場。|地下駐車場という説明はありません。
+- Across the street on Oak Avenue.|オーク通りの向かい側。|ビルの向かい側ではなく、ビルの裏手です。
+- Next to a public park.|公園の隣。|公園についての言及はありません。
+% prior experience=事前の経験|front desk=受付|directly behind=～のすぐ裏手に
+@80|在庫管理システム更新の社内連絡
+: b|Good morning, everyone. Before we begin our shift, I have a quick update about the inventory tracking software we use across the warehouse. Starting next Monday, we'll switch to the updated version.|皆さん、おはようございます。シフトを始める前に、倉庫全体で使っている在庫管理ソフトについての短い連絡があります。来週の月曜日から、更新版に切り替えます。
+: b|The new screen layout looks a bit different, so IT has already created a practice account for every staff member. Let's not wait until Friday afternoon to test our logins. The sooner you check your access, the easier it will be to fix any glitches.|新しい画面レイアウトは少し見た目が異なるため、IT部門が全スタッフ分の練習用アカウントをすでに作成しています。ログインのテストを金曜日の午後まで待つのはやめましょう。アクセス確認が早いほど、不具合の修正も楽になります。
+: b|If you run into any error messages or cannot sign in, please write your name and employee number on the sheet posted beside the break room door, and IT will follow up with you directly. Thanks, everyone.|エラーメッセージが出たりサインインできなかったりした場合は、休憩室のドア横に貼られた用紙に氏名と社員番号を記入してください。IT部門から直接連絡が入ります。よろしくお願いします。
+? 80|主題|easy|t1|What is the announcement mainly about?|この連絡は主に何についてですか。
++ A change to warehouse software.|倉庫用ソフトの変更。|倉庫全体で使っている在庫管理ソフトが来週月曜日に更新版へ切り替わることを伝えています。
+- A new shift schedule.|新しいシフト表。|シフト開始前の連絡ですが、シフト変更の話ではありません。
+- The hiring of IT staff.|ITスタッフの採用。|IT部門がサポートすると述べていますが、採用の話ではありません。
+- A renovation of the break room.|休憩室の改装。|休憩室は用紙が貼られている場所として言及されているだけです。
+% inventory=在庫|warehouse=倉庫|switch to=～に切り替える
+? 81|発言意図|hard|t2|What does the speaker mean when he says, "Let's not wait until Friday afternoon to test our logins"?|話し手が「ログインのテストを金曜日の午後まで待つのはやめましょう」と言うとき、何を意図していますか。
++ Staff should check their accounts early.|スタッフは早めにアカウントを確認すべきだ。|直前まで先延ばしにせず早めにアクセスを確認すれば、不具合の修正が楽になると伝えています。
+- The software will be offline on Friday.|金曜日はソフトがオフラインになる。|金曜日にシステムが停止するという説明はありません。
+- Friday shifts have been shortened.|金曜日のシフトが短縮された。|シフト時間の変更についての話ではありません。
+- The IT team does not work on Fridays.|ITチームは金曜日に勤務していない。|IT部門の勤務曜日の話ではなく、直前確認を避けるよう促しています。
+% layout=配置・レイアウト|glitch=不具合|access=アクセス・利用権限
+? 82|次の行動|medium|t3|What should employees do if they have trouble signing in?|サインインに問題がある場合、従業員は何をすべきですか。
++ Add their information to a posted list.|掲示されたリストに自分の情報を記入する。|休憩室のドア横に貼られた用紙に氏名と社員番号を記入するよう指示しています。
+- Send an e-mail to the warehouse manager.|倉庫マネージャーにメールを送る。|メール連絡ではなく、用紙への記入を求めています。
+- Visit the IT office after their shift.|シフト後にIT部門のオフィスを訪ねる。|オフィスを訪ねるのではなく、用紙に書けばIT部門から直接連絡が来ます。
+- Reset their password on Monday morning.|月曜日の朝にパスワードを再設定する。|月曜日は切り替え当日であり、事前確認の段階での対処法とは異なります。
+% run into=（問題などに）出くわす|employee number=社員番号|follow up with=～に追跡連絡をする
+@83|地域ビジネスサミットの開会挨拶
+: f|Good morning, and welcome to the annual Harborview Business Summit. I'm Nora Patel, chair of this year's organizing committee. We're thrilled to see so many local business owners and entrepreneurs gathered here today.|おはようございます。毎年恒例のハーバービュー・ビジネスサミットへようこそ。今年の実行委員長を務めますノラ・パテルです。本日、これほど多くの地元経営者や起業家の皆さまにお集まりいただき大変うれしく思います。
+: f|Before we begin, I have one quick room change to share. Because registration exceeded our expectations this year, our ten o'clock keynote presentation has been moved from the Cedar Ballroom to the Main Auditorium on the first floor.|開始前に、会場変更のお知らせが1点あります。今年は参加登録が予想を上回ったため、10時からの基調講演はシダー・ボールルームから1階のメイン講堂へ変更となりました。
+: f|Also, please remember to pick up your complimentary lunch voucher at the registration desk before noon. Our staff will be happy to assist you if you need a printed schedule or directions to any breakout room. Have a wonderful day!|また、正午までに受付デスクで無料の昼食券をお受け取りください。印刷されたスケジュールや分科会会場への道順が必要な場合は、スタッフが喜んでご案内します。どうぞ素晴らしい一日をお過ごしください。
+? 83|イベント|easy|t1|What kind of event is being held?|どのようなイベントが開催されていますか。
++ A regional business conference.|地域のビジネス会議。|ハーバービュー・ビジネスサミットで、地元の経営者や起業家が集まっていると述べています。
+- A job fair for recent graduates.|新卒者向けの就職説明会。|就職活動や新卒者についての言及はありません。
+- A charity fundraising dinner.|チャリティー募金夕食会。|朝の開会挨拶であり、夕食会や募金の話ではありません。
+- A product launch party.|新製品発表パーティー。|新製品発表ではなく、基調講演や分科会があるサミットです。
+% organizing committee=実行委員会|entrepreneur=起業家|thrilled=大変うれしい
+? 84|変更点|medium|t2|Why was the keynote presentation moved to a different room?|基調講演が別の会場に移されたのはなぜですか。
++ More people registered than expected.|予想より多くの人が登録したため。|参加登録が予想を上回ったため、メイン講堂へ移動したと説明しています。
+- The audio equipment in the ballroom failed.|ボールルームの音響機器が故障したため。|機材の故障についての言及はありません。
+- The original room is being painted.|元の部屋が塗装工事中のため。|工事や改装の話は出ていません。
+- The speaker requested a smaller space.|講演者がより狭い空間を希望したため。|登録者が多かったためであり、狭い部屋への移動ではありません。
+% exceed=～を上回る|keynote presentation=基調講演|auditorium=講堂
+? 85|依頼内容|easy|t3|What are attendees reminded to do before noon?|参加者は正午までに何をするよう念押しされていますか。
++ Collect a lunch voucher.|昼食券を受け取る。|正午までに受付デスクで無料の昼食券を受け取るよう案内しています。
+- Submit a feedback form.|アンケート用紙を提出する。|アンケート提出についての言及はありません。
+- Choose a breakout room online.|分科会会場をオンラインで選ぶ。|分科会会場への道順はスタッフが案内すると述べていますが、オンライン選択の話はありません。
+- Check in at the Main Auditorium.|メイン講堂で受付を済ませる。|受付デスクは昼食券を受け取る場所であり、講堂での受付ではありません。
+% voucher=引換券・クーポン|registration desk=受付デスク|breakout room=分科会会場

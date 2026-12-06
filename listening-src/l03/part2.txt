@@ -1,0 +1,125 @@
+@7|オフィス|場所|easy|Where did you put the extra printer paper?|予備のコピー用紙はどこに置きましたか。
++ On the bottom shelf in the supply closet.|備品棚の一番下の段にあります。|Where に対し、備品棚の段という具体的な場所を答えています。
+- We printed fifty copies.|50部印刷しました。|printer と printed の連想ですが、印刷枚数の話で場所を答えていません。
+- About ten minutes ago.|10分ほど前です。|時間の答えで、Where が尋ねる場所になっていません。
+% extra=予備の・余分の|bottom shelf=一番下の段|supply closet=備品棚・備品室
+@8|人事|人物|easy|Who is leading the orientation for the new interns?|新しいインターン向けのオリエンテーションは誰が進行しますか。
++ Ms. Patel from human resources.|人事部のパテルさんです。|Who に対し、担当者の名前と部署を具体的に答えています。
+- In the main auditorium.|メイン講堂でです。|場所の答えで、Who が尋ねる人物になっていません。
+- Next Tuesday morning.|来週の火曜日の朝です。|時期の答えで、担当者を答えていません。
+% lead=進行する・率いる|orientation=オリエンテーション・新入社員研修|human resources=人事部
+@9|出張|時期|easy|When does the express train to Kyoto depart?|京都行きの特急列車はいつ出発しますか。
++ In about fifteen minutes.|あと15分ほどで出ます。|When に対し、出発までの時間で答えています。in ＋期間で「～後に」を表します。
+- From platform six.|6番ホームからです。|出発する場所の答えで、時刻になっていません。
+- Yes, it's a direct train.|はい、直通列車です。|When の疑問文には Yes / No で答えません。
+% express train=特急列車|depart=出発する|platform=（駅の）ホーム
+@10|会議|内容|easy|What was discussed at the quarterly sales review?|四半期の営業レビューでは何が話し合われましたか。
++ Mostly our targets for the next three months.|主に次の3か月間の目標についてです。|What に対し、会議で話し合われた内容を答えています。
+- At the downtown branch.|中心街の支店でです。|場所の答えで、議題の内容になっていません。
+- The sales team attended.|営業チームが出席しました。|出席者の答えで、話し合われた内容ではありません。
+% quarterly=四半期の|review=検討会・見直し|target=目標
+@11|施設|頻度|easy|How often is the air conditioning system inspected?|空調設備はどのくらいの頻度で点検されますか。
++ Twice a year, in spring and fall.|春と秋の年2回です。|How often（頻度）に対し、年2回と具体的に答えています。
+- The technician arrived early.|技術者が早く到着しました。|点検する人の到着の話で、頻度を答えていません。
+- It's too cold in this room.|この部屋は寒すぎます。|空調の連想ですが、点検の頻度とは関係ありません。
+% how often=どのくらいの頻度で|air conditioning system=空調設備|inspect=点検する
+@12|店舗|理由|easy|Why did the café close early yesterday?|そのカフェは昨日なぜ早く閉まったのですか。
++ They had a plumbing problem in the kitchen.|厨房で配管のトラブルがあったそうです。|Why に対し、早く閉めた理由を具体的に説明しています。
+- Yes, I had coffee there.|はい、そこでコーヒーを飲みました。|Why の疑問文には Yes / No で答えません。
+- It's close to the station.|駅の近くです。|close（閉まる）と close（近い）のつづりの同じひっかけです。
+% close early=早く閉まる|plumbing=配管|kitchen=厨房
+@13|イベント|Yes/No・間接応答|medium|Have the invitations for the awards dinner been mailed yet?|表彰式夕食会の招待状はもう郵送されましたか。
++ They're still at the print shop.|まだ印刷所にあるんです。|Yes / No を使わず、まだ印刷所にあると答えることで、郵送されていないことを伝えています。
+- No, I didn't win an award.|いいえ、賞は取りませんでした。|awards を繰り返したひっかけで、招待状の郵送とは関係ありません。
+- At the Grandview Hotel.|グランドビューホテルでです。|会場の場所の答えで、郵送されたかどうかに答えていません。
+% invitation=招待状|awards dinner=表彰式夕食会|print shop=印刷所
+@14|オフィス|選択|easy|Which conference room did you reserve for the workshop?|ワークショップ用にどの会議室を予約しましたか。
++ The one on the third floor with the projector.|プロジェクターがある3階の部屋です。|Which に対し、どの会議室かを特定して答えています。
+- For about two hours.|2時間ほどです。|予約時間の長さの答えで、どの部屋かになっていません。
+- I'll reserve a table for four.|4人用のテーブルを予約します。|reserve を繰り返していますが、レストラン予約の話で会議室ではありません。
+% conference room=会議室|reserve=予約する|projector=プロジェクター
+@15|事務|依頼|easy|Could you proofread this press release before noon?|正午までにこのプレスリリースを校正していただけますか。
++ Sure, e-mail it to me right away.|もちろんです、今すぐメールで送ってください。|依頼を快諾し、原稿を送るよう伝えています。
+- I read the newspaper every morning.|毎朝新聞を読みます。|proofread と read の連想で、依頼への応答になっていません。
+- It was released last month.|先月公開されました。|release を繰り返していますが、過去の公開の話で校正の依頼に答えていません。
+% proofread=校正する|press release=プレスリリース・報道発表資料|right away=すぐに
+@16|業務|提案|medium|Why don't we hire a temporary assistant for the busy season?|繁忙期に向けて臨時のアシスタントを雇いませんか。
++ Good idea. Let's check the staffing budget first.|いい考えですね。まず人件費の予算を確認しましょう。|Why don't we ...? の提案に賛成し、次の手順を示しています。
+- Because sales always rise in December.|12月はいつも売上が伸びるからです。|Why don't we を理由を尋ねる質問と取り違えた応答です。
+- She was hired two years ago.|彼女は2年前に雇われました。|hire を繰り返した過去の話で、提案に答えていません。
+% temporary=臨時の・一時的な|busy season=繁忙期|staffing budget=人件費予算
+@17|飲食|二者択一|easy|Would you like to sit indoors or on the patio?|店内のお席とパティオのお席のどちらになさいますか。
++ The patio would be lovely today.|今日はパティオがいいですね。|二者択一の質問に、片方を選んで答えています。
+- Yes, I'd like the lunch special.|はい、日替わりランチをお願いします。|二者択一に Yes で答えており、料理の注文になっています。
+- Around twelve fifteen.|12時15分ごろです。|時刻の答えで、席の希望を答えていません。
+% indoors=室内に・店内に|patio=パティオ・中庭席|lovely=すてきな・心地よい
+@18|顧客対応|内容|medium|What is the warranty period on this cordless vacuum?|このコードレス掃除機の保証期間はどのくらいですか。
++ It's covered for two full years.|丸2年間保証されます。|保証期間を尋ねる What に対し、be covered for ...（～間保証される）と言い換えて答えています。
+- It comes in silver and white.|シルバーと白があります。|色の種類の説明で、保証期間を答えていません。
+- You can pay by credit card.|クレジットカードでお支払いいただけます。|支払い方法の説明で、保証期間とは関係ありません。
+% warranty period=保証期間|cordless=コードレスの|be covered for=～の間保証される
+@19|プロジェクト|付加疑問|medium|Mr. Lindholm approved the revised floor plan, didn't he?|リンドホルムさんは修正後の間取り図を承認しましたよね。
++ He asked for one more change to the lobby.|ロビーにもう1か所修正を求めました。|付加疑問の確認に対し、まだ承認しておらず追加修正を求めたと事実を伝えています。
+- On the second floor.|2階です。|floor plan の floor に反応した場所の答えで、承認の確認になっていません。
+- Yes, I plan to go tomorrow.|はい、明日行く予定です。|plan を動詞で繰り返したひっかけで、間取り図の承認とは関係ありません。
+% approve=承認する|revised=修正された|floor plan=間取り図・平面図
+@20|経理|金額|easy|How much does the annual software subscription cost?|そのソフトウェアの年間利用料はいくらですか。
++ Four hundred dollars per user.|1ユーザーあたり400ドルです。|How much（金額）に対し、1人あたりの料金で答えています。
+- It runs on both laptops and tablets.|ノートパソコンとタブレットの両方で動きます。|対応機器の説明で、金額を答えていません。
+- We renewed it in January.|1月に更新しました。|更新時期の答えで、料金を答えていません。
+% annual=年間の|subscription=定期利用・サブスクリプション|per user=1ユーザーあたり
+@21|物流|時期・間接応答|medium|When will the replacement parts arrive at the warehouse?|交換部品はいつ倉庫に届きますか。
++ The supplier hasn't sent a tracking number yet.|仕入先がまだ追跡番号を送ってきていないんです。|到着時期を直接答えず、追跡番号が来ていないため分からないと間接的に伝えています。
+- At the north loading dock.|北側の荷降ろし場です。|場所の答えで、到着時期になっていません。
+- Part of the order was missing.|注文の一部が不足していました。|parts と part の音のひっかけで、到着時期を答えていません。
+% replacement parts=交換部品|warehouse=倉庫|tracking number=追跡番号
+@22|施設|場所・間接応答|hard|Where can I get a visitor badge for my guest?|来客用の入館証はどこでもらえますか。
++ The security guard at the front desk handles those.|正面受付の警備員が担当しています。|場所そのものではなく、担当者と居場所を伝えることで手続き先を示しています。
+- Yes, he's visiting from Zurich.|はい、チューリッヒから来訪しています。|Where の疑問文に Yes で答えており、場所になっていません。
+- For about three hours.|3時間ほどです。|滞在時間の答えで、入館証をもらう場所ではありません。
+% visitor badge=来客用入館証|security guard=警備員|handle=担当する・処理する
+@23|IT|Yes/No・確認|medium|Did you remember to back up the client database?|顧客データベースのバックアップを忘れずに行いましたか。
++ Yes, it finished running about an hour ago.|はい、1時間ほど前に処理が終わりました。|Yes で答え、バックアップが完了した時刻を添えています。
+- I'll be back in my office soon.|すぐオフィスに戻ります。|back up（バックアップする）と be back（戻る）のひっかけです。
+- The client called this morning.|顧客から今朝電話がありました。|client を繰り返していますが、バックアップの有無に答えていません。
+% remember to do=忘れずに～する|back up=バックアップする|database=データベース
+@24|旅行|申し出|easy|Would you like me to call a taxi to the airport?|空港までのタクシーをお呼びしましょうか。
++ Thanks, that would be a big help.|ありがとうございます、とても助かります。|申し出にお礼を言って受け入れています。
+- The flight was delayed by an hour.|便が1時間遅れました。|空港の連想ですが、タクシーを呼ぶ申し出に答えていません。
+- I called him yesterday afternoon.|昨日の午後、彼に電話しました。|call を「電話する」の意味で使ったひっかけです。
+% Would you like me to ...?=～しましょうか|a big help=大きな助け|be delayed=遅れる
+@25|社内|人物・間接応答|hard|Who should I contact about repairing the break-room refrigerator?|休憩室の冷蔵庫の修理については誰に連絡すればいいですか。
++ You can submit a request through the building portal.|ビルのポータルサイトから依頼を送信できますよ。|個人の名前ではなく、連絡の代わりに使える手続き手段を案内する自然な間接応答です。
+- It's been making a strange noise.|変な音がしているんです。|冷蔵庫の症状の説明で、連絡先を答えていません。
+- During our lunch break.|昼休みの間です。|break-room の break に反応した時間の答えです。
+% contact=連絡する|break room=休憩室|submit a request=依頼を送信する
+@26|会議|否定疑問|medium|Isn't the marketing director joining us for the presentation?|マーケティング部長は発表に同席されないのですか。
++ Her train from Montreal was delayed.|モントリオールからの電車が遅れているんです。|同席していない理由を述べることで、今は来ていないことを伝える自然な応答です。
+- Yes, the presentation slides are ready.|はい、発表のスライドは準備できています。|発表の準備の話で、部長が同席するかどうかには答えていません。
+- She directed a great campaign.|彼女は素晴らしいキャンペーンを指揮しました。|director と directed の音のひっかけです。
+% marketing director=マーケティング部長|join=参加する・同席する|be delayed=遅れる
+@27|オフィス|提案|medium|Shall we move the desks closer to the windows for more light?|もっと光が入るように、机を窓の近くに動かしませんか。
++ Let's check where the power outlets are first.|まず電源コンセントの位置を確認しましょう。|提案をすぐ断らず、実現のために先に確認すべき条件を挙げています。
+- It's a very light package.|とても軽い荷物です。|light（光）を「軽い」の意味で使ったひっかけです。
+- We moved into this building last year.|昨年このビルに引っ越しました。|move を「引っ越す」の意味で使ったひっかけです。
+% Shall we ...?=～しませんか|power outlet=電源コンセント|move into=～に引っ越す
+@28|製造|理由・間接応答|hard|Why was the morning shipment held at the factory?|朝の出荷はなぜ工場で止められたのですか。
++ Quality control spotted a labeling error.|品質管理部がラベル表示の誤りを見つけたんです。|出荷が止まった理由を、品質管理部の発見という事実で説明しています。
+- By delivery van.|配達用バンでです。|配送手段の答えで、止められた理由になっていません。
+- Please hold the door open.|ドアを開けたままにしておいてください。|held（止める）と hold（押さえる）の連想ひっかけです。
+% shipment=出荷・発送品|quality control=品質管理|spot=見つける
+@29|人事|発言への応答・間接応答|hard|The new scheduling software is taking longer to learn than I expected.|新しいシフト管理ソフトは思ったより習得に時間がかかっています。
++ Ms. Nakamura is hosting a quick tutorial this afternoon.|ナカムラさんが今日の午後に短い講習会を開きますよ。|困っているという発言に対し、解決に役立つ講習会の情報を提供する自然な応答です。
+- Yes, my schedule is full on Friday.|はい、金曜日は予定がいっぱいです。|scheduling と schedule の連想で、ソフトの習得とは無関係です。
+- It's longer than the old table.|古いテーブルより長いです。|longer を物理的な長さで使ったひっかけです。
+% scheduling software=予定・シフト管理ソフト|host=主催する・開く|tutorial=講習会・入門講座
+@30|顧客対応|依頼|medium|Would you mind lowering the volume on the lobby monitor?|ロビーのモニターの音量を下げていただけますか。
++ Not at all. I'll adjust it right now.|かまいませんよ。今すぐ調整します。|Would you mind ...? に対し Not at all（かまわない）で応じ、すぐ対応すると伝えています。
+- The lower level is under renovation.|下の階は改装中です。|lowering と lower の音のひっかけです。
+- Yes, we monitor sales every week.|はい、毎週売上を監視しています。|monitor を動詞「監視する」で使ったひっかけです。
+% lower=下げる|volume=音量|adjust=調整する
+@31|営業|Yes/No・間接応答|hard|Are we offering a discount for returning customers this month?|今月はリピーター顧客向けに割引を実施しますか。
++ That hasn't been finalized by the regional manager yet.|地域部長がまだ最終決定していないんです。|Yes / No で断定せず、まだ決まっていないと伝える自然な間接応答です。
+- He returned the form this morning.|彼は今朝その用紙を返却しました。|returning（リピーターの）と returned（返却した）のひっかけです。
+- About fifteen percent off.|約15パーセント引きです。|割引率の答えで、今月実施するかどうかの確認に噛み合っていません。
+% returning customer=リピーター顧客|finalize=最終決定する|regional manager=地域部長

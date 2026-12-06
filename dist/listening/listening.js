@@ -5,6 +5,7 @@ const $ = (selector) => document.querySelector(selector);
 const releases = {
   l01: { path: './r1/', title: '第1回' },
   l02: { path: './l02/r1/', title: '第2回' },
+  l03: { path: './l03/r1/', title: '第3回' },
 };
 const examKey = Object.hasOwn(releases, new URLSearchParams(location.search).get('exam'))
   ? new URLSearchParams(location.search).get('exam') : 'l01';

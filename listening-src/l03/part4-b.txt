@@ -1,0 +1,128 @@
+@86|地元ベーカリーのラジオ広告
+: f|Looking for fresh bread and pastries this autumn? Stop by Alder Creek Bakery on Elm Street. Every morning, our bakers prepare sourdough loaves, fruit tarts, and cinnamon rolls using ingredients from local farms.|この秋、焼きたてのパンや焼き菓子をお探しですか。エルム通りのアルダー・クリーク・ベーカリーにぜひお立ち寄りください。毎朝、パン職人が地元の農場の食材を使って、サワードウのパンやフルーツタルト、シナモンロールを焼き上げています。
+: f|Starting this month, we also offer free neighborhood delivery on orders over thirty dollars, making it easy to treat your office or family. Our new seasonal menu features spiced pumpkin muffins and roasted apple pies.|今月から、30ドル以上のご注文で近隣への無料配達も始めましたので、職場やご家族へのお差し入れにも便利です。新しい季節限定メニューには、スパイス香るパンプキンマフィンと焼きリンゴのパイをご用意しています。
+: f|Visit aldercreekbakery.com to place an order online, and enter the code AUTUMN at checkout to receive ten percent off your first order. Alder Creek Bakery is open daily from six-thirty in the morning.|オンライン注文はaldercreekbakery.comへアクセスし、会計時にコードAUTUMNを入力すると初回注文が10％割引になります。アルダー・クリーク・ベーカリーは毎日朝6時30分から営業しています。
+? 86|広告の対象|easy|t1|What kind of business is being advertised?|どのような店が宣伝されていますか。
++ A bakery.|ベーカリー。|焼きたてのパンや焼き菓子を作るアルダー・クリーク・ベーカリーの広告です。
+- A local farm.|地元の農場。|地元の農場は食材の仕入れ先として出てくるだけで、広告の主役ではありません。
+- A delivery company.|配達会社。|配達サービスはベーカリーが始めた特典で、配達専門の会社ではありません。
+- A coffee shop.|コーヒー店。|パンや焼き菓子は紹介されていますが、コーヒー店の広告ではありません。
+% pastry=焼き菓子|ingredient=食材・材料|local farm=地元の農場
+? 87|詳細|medium|t2|What is new at the business this month?|この店で今月から新しく始まったことは何ですか。
++ Free delivery for qualifying orders.|条件を満たす注文への無料配達。|今月から30ドル以上の注文で近隣への無料配達を始めたと案内しています。
+- Extended evening hours.|夜間の営業時間延長。|毎日朝6時30分から営業しているとはありますが、夜間延長の話はありません。
+- A second store location.|2号店の開店。|エルム通りの店舗のみが紹介されています。
+- Weekend baking classes.|週末のパン作り教室。|教室の開催については述べられていません。
+% neighborhood=近隣|seasonal menu=季節限定メニュー|feature=～を目玉にする
+? 88|行動|easy|t3|How can listeners get a discount on their first order?|聞き手は初回注文で割引を受けるためにどうすればよいですか。
++ By entering a code online.|オンラインでコードを入力する。|ウェブサイトで注文し、会計時にコードAUTUMNを入力すると初回注文が10％割引になると言っています。
+- By visiting before seven o'clock.|7時前に来店する。|朝6時30分開店とありますが、早朝割引の話はありません。
+- By buying a seasonal pie.|季節限定のパイを買う。|季節メニューの紹介はありますが、割引の条件ではありません。
+- By calling the store directly.|店に直接電話をかける。|オンライン注文でのコード入力が条件です。
+% place an order=注文する|at checkout=会計時に|daily=毎日
+@89|オフィス移転の社内説明
+: m|Good morning, everyone. Before we wrap up today's staff meeting, I want to go over a few details about our move to the new Meridian Logistics office next Monday.|皆さん、おはようございます。本日の定例会議を終える前に、来週月曜日のメリディアン・ロジスティクス新オフィスへの移転についていくつか詳細を確認します。
+: m|All of our desks and computers will be transported by the moving crew over the weekend. Please pack your personal items in the cardboard boxes stacked near the break room and write your name on each box by Friday afternoon. And remember, we're getting two new high-speed printers on the second floor—you've all seen how long the line gets at our current printer on Friday mornings.|机とパソコンはすべて週末に引越し業者が運びます。私物は休憩室の近くに積んである段ボール箱に詰め、金曜日の午後までに各箱に名前を書いてください。それから、2階に新しい高速プリンターが2台入ります。金曜日の朝に今のプリンターの前がどれだけ混むか、皆さんご存じですよね。
+: m|Finally, new building access badges will be handed out at the reception desk on Monday morning starting at eight o'clock. Please bring your old badge so we can collect it.|最後に、新しい入館証は月曜日の朝8時から受付で配布します。回収しますので、古い入館証をご持参ください。
+? 89|話題|easy|t1|What is the speaker mainly discussing?|話し手は主に何について話していますか。
++ Preparations for an office relocation.|オフィス移転の準備。|来週月曜日の新オフィスへの移転に関する詳細や準備手順を説明しています。move を relocation と言い換えています。
+- A change in work hours.|勤務時間の変更。|月曜朝8時は入館証配布の開始時刻で、勤務時間の変更ではありません。
+- The hiring of a moving crew.|引越し業者の採用。|業者が週末に運ぶとはありますが、採用の話ではありません。
+- A new security policy.|新しいセキュリティ方針。|入館証の交換は移転に伴う手続きで、方針変更が主題ではありません。
+% wrap up=終える|go over=確認する|relocation=移転
+? 90|発言意図|hard|t2|Why does the speaker say, “you've all seen how long the line gets at our current printer on Friday mornings”?|話し手はなぜ「金曜日の朝に今のプリンターの前がどれだけ混むか、皆さんご存じですよね」と言っていますか。
++ To explain why the new printers will be helpful.|新しいプリンターが役立つ理由を説明するため。|今のプリンターが混雑していることに触れ、2階に高速プリンターが2台増えることの利点を伝えています。
+- To ask employees to print documents earlier.|書類を早めに印刷するよう依頼するため。|印刷のタイミングを変えるよう求めているわけではありません。
+- To report that the current printer is broken.|現在のプリンターが故障していると報告するため。|混雑しているだけで、故障しているとは言っていません。
+- To announce a change to the Friday schedule.|金曜日の予定変更を知らせるため。|金曜日の午後は箱詰めの締切ですが、予定変更の話ではありません。
+% moving crew=引越し業者|personal item=私物|high-speed=高速の
+? 91|行動|medium|t3|What are employees asked to bring on Monday morning?|従業員は月曜日の朝に何を持ってくるよう求められていますか。
++ Their old access badges.|古い入館証。|新しい入館証と引き換えに回収するため、古い入館証を持参するよう言っています。
+- Their laptop computers.|ノートパソコン。|パソコンは週末に引越し業者が運びます。
+- Their packed cardboard boxes.|荷物を詰めた段ボール箱。|箱は金曜日の午後までに名前を書いておくだけで、月曜朝に持参するものではありません。
+- A list of office supplies.|事務用品の一覧。|事務用品の一覧については触れられていません。
+% access badge=入館証|hand out=配布する|reception desk=受付
+@92|科学館の展示実演スケジュール変更〔図表〕
+# Today's Gallery Demonstrations|本日の展示室実演
+= Time|時間; Gallery|展示室; Topic|テーマ
+= 10:30 A.M.|午前10時30分; East Hall|東ホール; Solar Energy|太陽エネルギー
+= 11:30 A.M.|午前11時30分; North Hall|北ホール; Ocean Currents|海流
+= 1:00 P.M.|午後1時; South Hall|南ホール; Robotics|ロボット工学
+= 2:30 P.M.|午後2時30分; West Hall|西ホール; Weather Patterns|気象パターン
+: g|Welcome to the Harborview Science Museum! Before you explore our exhibits, I'd like to share a quick update to today's live demonstration schedule.|ハーバービュー科学館へようこそ。展示をご覧になる前に、本日のライブ実演スケジュールに関する変更を簡単にお知らせします。
+: g|Due to a routine equipment check in the South Hall, the demonstration scheduled there has been moved to the East Hall. The start time remains the same, so you won't need to adjust your plans.|南ホールで定期的な機器点検を行うため、そこで予定されていた実演は東ホールへ移動しました。開始時間は変わりませんので、ご予定を調整していただく必要はありません。
+: g|Also, if you'd like to borrow a free audio guide, they're available at the information counter right behind me. Enjoy your visit!|また、無料の音声ガイドを借りたい方は、すぐ後ろの案内カウンターでご用意しています。どうぞ見学をお楽しみください。
+? 92|場所|easy|t1|Where is the announcement being made?|この案内はどこで行われていますか。
++ At a science museum.|科学館。|ハーバービュー科学館への来館者に向けた館内案内です。
+- At a university lecture hall.|大学の講義室。|展示や音声ガイドの案内があり、大学ではありません。
+- At an electronics store.|家電量販店。|機器点検は展示室の話で、販売店ではありません。
+- At a weather station.|気象台。|気象パターンは実演のテーマの一つにすぎません。
+% exhibit=展示|demonstration=実演|update=最新情報・変更のお知らせ
+? 93|図表照合・テーマ|medium|t2,r3c2,r3c3|Look at the schedule. Which demonstration topic has been moved to a different gallery?|スケジュールを見てください。どのテーマの実演が別の展示室へ移動しましたか。
++ Robotics.|ロボット工学。|音声で南ホール予定の実演が東ホールへ移動したと案内しており、表で南ホールのテーマはロボット工学です。
+- Solar Energy.|太陽エネルギー。|東ホールで予定されているテーマで、移動先ですが移動した実演ではありません。
+- Ocean Currents.|海流。|北ホールの実演で、変更の案内はありません。
+- Weather Patterns.|気象パターン。|西ホールの実演で、変更の案内はありません。
+% due to=～のため|routine=定期的な|adjust=調整する
+? 94|詳細|easy|t3|What can visitors get for free at the information counter?|来館者は案内カウンターで何を無料で借りられますか。
++ Audio guides.|音声ガイド。|無料の音声ガイドをすぐ後ろの案内カウンターで借りられると案内しています。
+- Printed maps.|印刷された地図。|地図の配布については触れられていません。
+- Event tickets.|イベントのチケット。|チケットの話は出ていません。
+- Souvenir badges.|記念バッジ。|記念品の話はありません。
+% borrow=借りる|audio guide=音声ガイド|information counter=案内カウンター
+@95|家電修理プラン変更の留守番電話〔図表〕
+# Service Plan Options|サービスプラン一覧
+= Plan|プラン; Annual Fee|年会費; Response Time|対応時間
+= Basic|ベーシック; $60|60ドル; 72 hours|72時間以内
+= Standard|スタンダード; $95|95ドル; 48 hours|48時間以内
+= Plus|プラス; $130|130ドル; 24 hours|24時間以内
+= Premier|プレミア; $180|180ドル; Same day|当日中
+: b|Hello, Ms. Sato. This is David from Crestline Appliance Care calling about the message you left on our Web site earlier today.|こんにちは、佐藤さん。クレストライン・アプライアンス・ケアのデビッドです。本日先ほど当社ウェブサイトに残していただいたメッセージについてお電話しました。
+: b|I checked your account and confirmed that you're currently on the plan with a forty-eight-hour response time. Since you asked about upgrading to the next tier up for faster service, I've prepared the updated paperwork for you.|アカウントを確認したところ、現在は48時間以内の対応時間のプランにご加入いただいています。より迅速な対応のため、1つ上のプランへのアップグレードについてお問い合わせいただきましたので、更新手続きの書類をご用意しました。
+: b|There's no extra fee to switch mid-year—you'll only pay the difference in the annual rate. Please call me back at 555-0148 before five o'clock today so we can finalize the change before your refrigerator inspection next week.|年度途中の切り替えに追加手数料はかからず、年会費の差額のみのお支払いとなります。来週の冷蔵庫の点検前に変更を確定できるよう、本日5時までに555-0148へ折り返しお電話ください。
+? 95|目的|easy|t1|Why is the speaker calling Ms. Sato?|話し手はなぜ佐藤さんに電話をしていますか。
++ To follow up on an online inquiry.|オンラインでの問い合わせに対応するため。|ウェブサイトに残されたプラン変更のメッセージについて折り返し連絡しています。
+- To reschedule a delivery.|配達の日程を変更するため。|来週あるのは冷蔵庫の点検で、配達の日程変更ではありません。
+- To apologize for a billing error.|請求ミスを謝罪するため。|請求ミスの話は出ていません。
+- To offer a new refrigerator model.|冷蔵庫の新機種を勧めるため。|新機種の販売ではなく、修理サービスプランの案内です。
+% appliance=家電製品|confirm=確認する|paperwork=手続き書類
+? 96|図表照合・料金|medium|t2,r2c3,r3c1,r3c2|Look at the chart. What is the annual fee for the plan Ms. Sato asked about upgrading to?|表を見てください。佐藤さんがアップグレードを問い合わせたプランの年会費はいくらですか。
++ $130.|130ドル。|音声で現在48時間以内対応のプラン（表のスタンダード）におり、1つ上のプランへのアップグレードを問い合わせたと述べています。表でその1つ上はプラスで、年会費は130ドルです。
+- $60.|60ドル。|ベーシックプランの年会費で、現在より下のプランです。
+- $95.|95ドル。|現在加入しているスタンダードプランの年会費です。
+- $180.|180ドル。|プレミアプランの年会費で、1つ上ではなく2つ上のプランです。
+% upgrade=アップグレードする|next tier up=1つ上のランク|difference=差額
+? 97|行動|easy|t3|What does the speaker ask Ms. Sato to do before five o'clock?|話し手は佐藤さんに5時までに何をするよう頼んでいますか。
++ Return his phone call.|折り返し電話をかける。|変更を確定するため、本日5時までに555-0148へ折り返し電話するよう頼んでいます。
+- Visit the service center.|サービスセンターへ行く。|来店の依頼はありません。
+- Pay for the inspection online.|点検代をオンラインで支払う。|支払いは年会費の差額で、5時までのオンライン決済は求められていません。
+- Send a photo of her refrigerator.|冷蔵庫の写真を送る。|写真の送付については触れられていません。
+% mid-year=年度途中の|finalize=確定する|inspection=点検
+@98|地域マラソンのボランティア説明会〔図表〕
+# Volunteer Check-In Stations|ボランティア集合場所
+= Station|場所; Role|担当; Coordinator|責任者
+= Main Gate|正門; Registration|受付; Nadia|ナディア
+= Oak Bridge|オーク橋; Water Table|給水所; Kenji|ケンジ
+= Bandstand|野外音楽堂; Bag Drop|手荷物預かり; Sofia|ソフィア
+= Finish Arch|ゴールアーチ; Medal Handout|メダル配布; Owen|オーウェン
+: f|Thank you all for helping out at this year's Silverpine Park Five-K Charity Run. We're expecting more than six hundred runners on Saturday morning, so your support really makes a difference.|今年のシルバーパイン公園5キロ・チャリティーランにご協力いただき、ありがとうございます。土曜日の朝は600人以上のランナーが参加する見込みですので、皆さんのサポートが本当に大きな力になります。
+: f|Please check the station list on your handout to see who your coordinator is. Anyone assigned to hand out water bottles should arrive fifteen minutes early at six-forty-five to help set up the folding tables along the course.|配布資料の集合場所一覧で、ご自身の責任者を確認してください。水筒（水のボトル）の配布を担当する方は、コース沿いの折りたたみテーブルの設営を手伝うため、15分早い6時45分に到着してください。
+: f|When you arrive, stop by the Main Gate first to pick up your bright green volunteer vest and a meal voucher for lunch. Let's have a safe and fun event!|到着したら、まずは正門に立ち寄って、明るい緑色のボランティア用ベストと昼食の食事券を受け取ってください。安全で楽しいイベントにしましょう。
+? 98|聞き手|easy|t1|Who most likely are the listeners?|聞き手は誰である可能性が高いですか。
++ Event volunteers.|イベントのボランティア。|チャリティーランに協力するボランティアに向けた事前説明です。
+- Marathon runners.|マラソンのランナー。|600人以上のランナーを迎える側のスタッフに向けた話です。
+- Park maintenance workers.|公園の整備作業員。|イベント当日の運営ボランティアへの案内で、通常の整備員ではありません。
+- Local business sponsors.|地元企業のスポンサー。|スポンサーではなく、当日作業をするボランティアです。
+% charity run=チャリティーラン|make a difference=大きな力になる|handout=配布資料
+? 99|図表照合・場所|medium|t2,r2c1,r2c2|Look at the table. Where should the volunteers who need to arrive early report?|表を見てください。早めに到着する必要があるボランティアはどこに集合すべきですか。
++ At Oak Bridge.|オーク橋。|音声で水のボトルを配布する担当者は15分早く到着するよう言っており、表で給水所（Water Table）の場所はオーク橋です。
+- At the Main Gate.|正門。|正門は受付の場所で、ベストを受け取るために全員が立ち寄る場所ですが、早出の対象は給水所担当です。
+- At the Bandstand.|野外音楽堂。|手荷物預かりの場所で、早出の指示は出ていません。
+- At the Finish Arch.|ゴールアーチ。|メダル配布の場所で、早出の指示は出ていません。
+% assign=割り当てる|folding table=折りたたみテーブル|along the course=コース沿いに
+? 100|詳細|easy|t3|What will volunteers pick up at the Main Gate?|ボランティアは正門で何を受け取りますか。
++ A vest and a meal voucher.|ベストと食事券。|到着したらまず正門で明るい緑色のボランティア用ベストと昼食の食事券を受け取るよう案内しています。
+- Boxes of water bottles.|水ボトルの箱。|水ボトルの箱を正門で受け取るという指示はありません。
+- A list of runners.|ランナーの名簿。|名簿の受け取りについては触れられていません。
+- Race medals.|大会のメダル。|メダルはゴールアーチで配布するものです。
+% stop by=立ち寄る|vest=ベスト・チョッキ|meal voucher=食事券

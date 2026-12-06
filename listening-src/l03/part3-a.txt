@@ -1,0 +1,170 @@
+@32|オフィス複合機の修理依頼
+: f|Hello, this is Hannah Cho at Greystone Consulting. Our third-floor multifunction printer keeps jamming whenever we try to print double-sided documents. We need it fixed before tomorrow's board meeting.|もしもし、グレイストーン・コンサルティングのハンナ・チョーです。3階の複合機が、両面印刷をしようとするたびに紙詰まりを起こしています。明日の取締役会までに直してもらう必要があります。
+: m|I'm sorry to hear that. Let me check our technicians' schedules. Everyone is booked this morning, but we have someone finishing a job near your office around two o'clock.|それは申し訳ありません。技術者の予定を確認いたします。午前中は全員予定が詰まっていますが、2時ごろに御社の近くで作業を終える者がおります。
+: f|Two o'clock would be great. Should I leave the error code on the screen for the technician?|2時で助かります。技術者のために、エラーコードを画面に表示したままにしておいたほうがいいですか。
+: m|That won't be necessary, since the machine stores a log automatically. Just make sure the area around the printer is clear so our technician can open the side panels easily.|機械が自動的に履歴を保存しますので、その必要はありません。技術者が側面のパネルを開けやすいよう、複合機の周りを片づけておいてください。
+: f|Understood. I'll let the front desk know to expect someone at two.|承知しました。2時に来客があることを受付に伝えておきます。
+? 32|目的|easy|t1|Why is the woman calling?|女性はなぜ電話をしていますか。
++ To request a repair for office equipment.|オフィス機器の修理を依頼するため。|3階の複合機が両面印刷のたびに紙詰まりを起こしており、明日の取締役会までに直してほしいと冒頭で述べています。
+- To order paper for a board meeting.|取締役会用の用紙を注文するため。|取締役会の話は出ますが、用紙の注文ではなく複合機の修理依頼です。
+- To cancel a service appointment.|修理の予約を取り消すため。|予約を取り消すのではなく、これから技術者の訪問を予約しています。
+- To ask about buying a new printer.|新しいプリンターの購入について尋ねるため。|故障した複合機の修理を求めており、買い替えの相談ではありません。
+% multifunction printer=複合機|jam=（紙などが）詰まる|double-sided=両面の
+? 33|詳細・時間|medium|t2|When can a technician arrive at the woman's office?|技術者はいつ女性の会社に到着できますか。
++ At around 2:00 P.M.|午後2時ごろ。|午前中は全員予定が詰まっているが、2時ごろに近くで作業を終える技術者がいると男性が述べています。
+- Later this morning.|今日の午前中。|午前中は全員予約でいっぱいだと説明しています。
+- Tomorrow morning.|明日の朝。|明日は取締役会の日ですが、技術者の訪問は今日の午後2時ごろです。
+- After the board meeting.|取締役会の後。|女性は取締役会より前に直す必要があると述べています。
+% technician=技術者|be booked=予約が詰まっている|finish a job=作業を終える
+? 34|依頼内容|medium|t4|What does the man ask the woman to do?|男性は女性に何をするよう頼んでいますか。
++ Clear the space around the printer.|複合機の周りを片づける。|側面のパネルを開けやすいように、複合機の周りを空けておくよう頼んでいます。
+- Write down the error code.|エラーコードを書き留める。|機械が自動で履歴を保存するため、画面に残す必要はないと答えています。
+- Turn off the machine before noon.|正午までに機械の電源を切る。|電源を切るという指示は出てきません。
+- Meet the technician at the front desk.|受付で技術者を出迎える。|女性が受付に伝えておくと述べていますが、男性が頼んだことではありません。
+% store a log=履歴を保存する|clear=片づける・空ける|side panel=側面のパネル
+@35|植物園の特別展示ツアー
+: g|Welcome to Harborview Botanical Garden. How may I help you today?|ハーバービュー植物園へようこそ。本日はどのようなご用件でしょうか。
+: b|Hi, I saw a poster for the guided orchid exhibition tour. I'd like to join the eleven o'clock group if there's still room.|こんにちは。ランの特別展示ガイドツアーのポスターを見ました。まだ空きがあれば、11時の回に参加したいのですが。
+: g|I'm afraid the eleven o'clock tour just filled up, sir. However, we still have a few spots left for the one-thirty tour, and it covers the exact same greenhouses.|恐れ入りますが、11時のツアーはちょうど満員になってしまいました。ただ、1時半の回にはまだ少し空きがあり、まったく同じ温室を巡ります。
+: b|One-thirty works fine. I can have lunch at the garden café first. Do I need a separate ticket for the tour?|1時半で大丈夫です。先に園内のカフェで昼食をとれますね。ツアーには別のチケットが必要ですか。
+: g|Yes, it's six dollars in addition to general admission. Once you pay here, please pick up a green wristband at the main greenhouse entrance ten minutes before the tour starts.|はい、一般入園料に加えて6ドルかかります。こちらでお支払いいただいたら、ツアー開始10分前にメイン温室の入口で緑色のリストバンドをお受け取りください。
+? 35|場所|easy|t1|Where most likely are the speakers?|話し手たちはどこにいる可能性が最も高いですか。
++ At a botanical garden.|植物園。|女性が Harborview Botanical Garden へようこそと挨拶し、ランの展示や温室の話をしています。
+- At a flower shop.|花屋。|ランや温室の話は出ますが、一般入園料やガイドツアーがある植物園です。
+- At a city museum.|市立博物館。|特別展示ツアーはありますが、舞台は植物園の温室です。
+- At a restaurant.|レストラン。|男性が園内のカフェで昼食をとる予定に触れていますが、会話の場所は植物園の案内所です。
+% botanical garden=植物園|guided tour=ガイド付きツアー|greenhouse=温室
+? 36|問題|easy|t2,t3|Why can the man not join the 11:00 A.M. tour?|男性はなぜ午前11時のツアーに参加できませんか。
++ All the spots are taken.|定員がすべて埋まっている。|女性が11時のツアーはちょうど満員になった（just filled up）と説明しています。
+- The greenhouse is closed for cleaning.|温室が清掃のため閉鎖されている。|温室の閉鎖や清掃についての言及はありません。
+- He arrived too late to check in.|受付に間に合うよう到着できなかった。|遅刻ではなく、満員であることが理由です。
+- He forgot to bring his admission ticket.|入園券を持参し忘れた。|チケットを忘れたという発言はなく、これからツアー券を購入します。
+% fill up=満員になる|spot=空き・枠|general admission=一般入園料
+? 37|依頼内容|medium|t5|What does the woman instruct the man to do before the tour?|女性はツアーの前に何をするよう男性に指示していますか。
++ Collect a wristband at the greenhouse entrance.|温室の入口でリストバンドを受け取る。|ツアー開始10分前にメイン温室の入口で緑色のリストバンドを受け取るよう指示しています。
+- Reserve a table at the garden café.|園内カフェの席を予約する。|カフェで昼食をとるのは男性の予定であり、女性の指示ではありません。
+- Download an audio guide on his phone.|スマートフォンに音声ガイドをダウンロードする。|音声ガイドについての言及はありません。
+- Show his receipt at the gift shop.|売店で領収書を見せる。|売店や領収書についての指示はありません。
+% in addition to=～に加えて|pick up=受け取る|entrance=入口
+@38|新製品のパッケージデザイン確認〔3人〕
+: f|Thanks for meeting, everyone. The printer sent over the sample boxes for our new chamomile tea line. Overall the colors look great, don't you think?|みんな集まってくれてありがとう。印刷会社から新しいカモミールティーの試作箱が届いたよ。全体的に色合いはすごくいいと思わない？
+: g|They do, especially the gold border. One thing I noticed, though, is that the ingredient list on the back panel is pretty hard to read. The font seems smaller than what we approved.|そうですね、特に金の縁取りがいいです。ただ一つ気になったのは、裏面の原材料表示がかなり読みにくいことです。承認したものより文字が小さく見えます。
+: m|Let me see that. You're right—some of the letters are barely legible. If we send this to production, we might run into labeling compliance issues.|見せてください。本当ですね、文字の一部がほとんど読めません。このまま製造に回したら、表示規定の順守で問題が起きるかもしれません。
+: f|Good catch. Do you think the print vendor can adjust the layout and still meet Friday's deadline?|よく気づいてくれたね。印刷業者はレイアウトを修正しつつ、金曜日の納期に間に合わせられると思う？
+: m|I wouldn't count on it. They already have a tight schedule this week.|あまり期待しないほうがいいと思います。今週はすでに予定が詰まっていますから。
+: g|I'll call our account rep right now and ask for a revised timeline.|今すぐ担当営業に電話して、修正後のスケジュールを確認します。
+? 38|問題|easy|t2,t3|What problem do the speakers identify with the sample boxes?|話し手たちは試作箱についてどのような問題を見つけていますか。
++ Some text on the back is too small.|裏面の文字の一部が小さすぎる。|裏面の原材料表示が読みにくく、文字がほとんど読めない（barely legible）と述べています。
+- The gold border is the wrong color.|金の縁取りの色が間違っている。|色合いや金の縁取りは高く評価されています。
+- The wrong tea flavor is printed on the front.|表面の茶葉の風味が間違っている。|カモミールティーの表記ミスについての言及はありません。
+- Too few sample boxes were delivered.|届いた試作箱の数が少なすぎる。|数量不足についての不満は出てきません。
+% sample box=試作箱|ingredient list=原材料表示|barely legible=ほとんど判読できない
+? 39|発言意図|hard|t4,t5|What does the man mean when he says, “I wouldn't count on it”?|男性が「あまり期待しないほうがいいと思います」と言うとき、どういう意味ですか。
++ The vendor will probably miss Friday's deadline.|業者はおそらく金曜日の納期に間に合わないだろう。|レイアウト修正をしても金曜日の納期に間に合うかという質問に対し、今週は予定が詰まっているため難しいと示唆しています。
+- The printer will refuse to fix the layout.|印刷会社はレイアウトの修正を断るだろう。|修正を断るとは言っておらず、納期に間に合う見込みが薄いことを述べています。
+- The team should switch to a different vendor.|チームは別の業者に切り替えるべきだ。|業者の変更は提案していません。
+- The labeling rules are unlikely to change.|表示規定は変わりそうにない。|話題は表示規定の変更ではなく、金曜日の納期に間に合うかどうかです。
+% compliance=順守・適合|count on=～を当てにする|tight schedule=詰まった予定
+? 40|次の行動|medium|t6|What will the second woman do next?|2人目の女性は次に何をしますか。
++ Contact the print vendor's representative.|印刷業者の担当者に連絡する。|今すぐ担当営業（account rep）に電話して、修正後のスケジュールを尋ねると言っています。
+- Redesign the gold border.|金の縁取りをデザインし直す。|金の縁取りは好評で、修正対象ではありません。
+- Check the labeling regulations.|表示規定を確認する。|表示規定への懸念は男性が述べましたが、女性が確認するとは言していません。
+- Postpone the product launch.|新製品の発売を延期する。|発売延期の決定まではしておらず、まずは業者に日程を確認します。
+% account rep=担当営業|revised timeline=修正後のスケジュール|good catch=よく気づいたね
+@41|レンタカーの返却延長
+: m|Hi, I rented a compact sedan from your downtown branch yesterday, under the name Kevin Ortiz. My return flight was just pushed back to tomorrow evening because of a storm, so I'd like to keep the car for one extra day.|もしもし、昨日ダウンタウン支店でコンパクトセダンを借りたケビン・オルティスです。嵐のせいで帰りの便が明日の夕方に変更されたので、車をもう1日延長したいのですが。
+: g|Let me pull up your reservation, Mr. Ortiz. Yes, we can extend your rental through tomorrow at seven P.M. at the same daily rate.|ご予約を確認いたします、オルティス様。はい、同じ1日あたりの料金で、明日の午後7時まで延長できます。
+: m|Great. Also, since I'll be heading straight to the airport, would it be possible to drop the car off at your airport location instead of downtown?|よかったです。それから、そのまま空港へ向かうので、ダウンタウンではなく空港の店舗に返却することはできますか。
+: g|Certainly. Please note that there's a twenty-five-dollar one-way drop-off fee for returning to a different branch. Would you like me to update the agreement?|かしこまりました。別の支店への返却には、乗り捨て料金として25ドルかかりますのでご了承ください。契約内容を更新いたしましょうか。
+: m|Yes, please go ahead. That's still easier than taking a taxi.|はい、お願いします。それでもタクシーに乗るより楽ですから。
+? 41|理由|easy|t1|Why does the man want to extend his car rental?|男性はなぜレンタカーの延長を希望していますか。
++ His flight was rescheduled.|フライトの予定が変更された。|嵐のせいで帰りの便が明日の夕方に繰り下げられた（pushed back）と説明しています。
+- His business meeting was extended.|商談が延長された。|会議や商談についての言及はありません。
+- He wants to visit another city.|別の都市を訪れたい。|別の都市へ行く予定は述べていません。
+- His own car is still in the repair shop.|自分の車がまだ修理工場にある。|自分の車の修理ではなく、フライト変更が理由です。
+% compact sedan=小型セダン|push back=（予定を）繰り下げる|extend=延長する
+? 42|詳細・条件|medium|t3,t4|What will the man have to pay extra for?|男性は何に対して追加料金を支払う必要がありますか。
++ Returning the car to a different branch.|車を別の支店に返却すること。|ダウンタウンではなく空港支店に返却するため、25ドルの乗り捨て料金（one-way drop-off fee）がかかります。
+- Upgrading to a larger vehicle.|より大きな車へのアップグレード。|車種の変更はしていません。
+- Adding a second driver.|2人目の運転手の追加。|別の運転手についての言及はありません。
+- Picking up the car after business hours.|営業時間外の車の受け取り。|車はすでに借りており、営業時間外の受け取りではありません。
+% drop off=（車などを）返却する・降ろす|one-way drop-off fee=乗り捨て料金|agreement=契約書
+? 43|詳細|easy|t2|What does the woman say about the daily rental rate?|女性は1日あたりのレンタル料金について何と言っていますか。
++ It will stay the same.|同じ料金のままである。|同じ1日あたりの料金（at the same daily rate）で明日の午後7時まで延長できると述べています。
+- It will be discounted by twenty percent.|20パーセント割引になる。|割引についての言及はありません。
+- It is higher on weekends.|週末は高くなる。|週末料金の話は出てきません。
+- It includes airport parking.|空港の駐車料金が含まれる。|駐車料金についての言及はありません。
+% pull up=（画面に）呼び出す|daily rate=1日あたりの料金|go ahead=進める
+@44|社員食堂のメニュー見直し
+: f|David, have you had a chance to look at the results of last week's employee cafeteria survey?|デビッド、先週の社員食堂アンケートの結果を見る時間はあった？
+: b|Yes, I read through the summary this morning. Most people are happy with the food quality, but a lot of staff asked for more grab-and-go salad boxes and extended lunch hours.|うん、今朝まとめに目を通したよ。料理の質には大半の人が満足しているけど、持ち帰りやすいサラダボックスを増やしてほしいという声と、昼食の営業時間を延ばしてほしいという声が多かったね。
+: f|Do you think we can stay open until two-thirty instead of two?|2時ではなく2時半まで営業を延ばせそうかな？
+: b|With our current kitchen staffing, extending hours would be tough right now. What we can do immediately is add three new grab-and-go salad options starting next Monday.|今の厨房の人員体制だと、営業時間の延長は今は厳しいんだ。すぐにできるのは、来週の月曜日から持ち帰り用のサラダを3種類追加することだね。
+: f|That's a good start. I'll post an announcement on the company intranet so everyone knows about the new options.|いい一歩だね。新しいメニューについてみんなに知らせるため、社内イントラネットにお知らせを載せておくよ。
+? 44|話題|easy|t1,t2|What are the speakers mainly discussing?|話し手たちは主に何について話していますか。
++ Feedback on the company cafeteria.|社員食堂に関する意見・要望。|先週の社員食堂アンケートの結果と、それに基づく改善策について話し合っています。
+- Hiring new kitchen staff.|新しい厨房スタッフの採用。|人員体制の厳しさには触れていますが、採用計画の議論ではありません。
+- Planning a company picnic.|社内ピクニックの計画。|ピクニックの話題は出てきません。
+- Renovating the dining area.|食堂エリアの改装。|施設の改装ではなく、メニューと営業時間についての話です。
+% survey=アンケート調査|grab-and-go=手軽に持ち帰れる|extended hours=延長された営業時間
+? 45|問題・理由|medium|t4|Why can the cafeteria not extend its lunch hours right now?|食堂はなぜ今すぐ昼食の営業時間を延長できませんか。
++ There are not enough kitchen staff.|厨房の人員が十分ではない。|現在の厨房の人員体制（current kitchen staffing）では延長は厳しいと男性が説明しています。
+- The food suppliers deliver too late.|食材業者の配達が遅すぎる。|食材の配達についての言及はありません。
+- The dining room is used for afternoon meetings.|食堂が午後の会議に使われている。|会議利用の話は出てきません。
+- The budget for utilities was reduced.|光熱費の予算が削減された。|予算や光熱費については触れていません。
+% staffing=人員配置|tough=厳しい・難しい|option=選択肢・メニュー
+? 46|次の行動|medium|t5|What will the woman do next?|女性は次に何をしますか。
++ Share an update on the internal Web site.|社内ウェブサイトで最新情報を共有する。|新しいサラダメニューを知らせるため、社内イントラネットにお知らせを投稿する（post an announcement）と言っています。
+- Send out a second survey.|2回目のアンケートを送る。|追加のアンケートについては述べていません。
+- Taste-test the new salads.|新しいサラダを試食する。|試食の話は出てきません。
+- Meet with the kitchen manager.|厨房の責任者と面談する。|男性自身が厨房側の状況を把握しており、別の責任者と面談する予定はありません。
+% post an announcement=お知らせを投稿する|intranet=社内ネットワーク（イントラネット）|a good start=いい一歩・良いスタート
+@47|倉庫の在庫確認と出荷対応〔3人〕
+: b|Hold on, everyone. We're loading the order for Crestline Home Goods, and I only count eight crates of ceramic mugs. The packing slip says ten.|ちょっと待って、みんな。クレストライン・ホームグッズ向けの注文を積み込んでいるんだけど、陶器のマグカップの木箱が8箱しか見当たらない。梱包明細には10箱とあるんだ。
+: f|Let me check the inventory tracker. Oh, I see what happened. When we reorganized the shelves yesterday, two crates from that batch were moved to aisle B.|在庫管理システムを確認しますね。あ、分かりました。昨日棚を整理したとき、そのロットの2箱がB通路に移されていました。
+: m|The delivery truck is supposed to leave in fifteen minutes. Can we get those two crates to the loading dock in time?|配送トラックは15分後に出発する予定です。その2箱を時間までに荷積み場へ運べますか。
+: b|Aisle B is right across from the dock. Should be a piece of cake.|B通路は荷積み場のすぐ向かいだよ。朝飯前さ。
+: f|I'll grab a pallet jack and bring them over right now.|パレットジャッキを持ってきて、今すぐ運びます。
+: m|Thanks. I'll let the driver know we'll be ready in five minutes.|ありがとう。運転手にはあと5分で準備ができると伝えておきます。
+? 47|問題|easy|t1|What problem does the first man report?|1人目の男性はどのような問題を報告していますか。
++ Two crates are missing from a shipment.|出荷品から木箱が2箱見当たらない。|梱包明細では10箱なのに、陶器のマグカップの木箱が8箱しか数えられないと報告しています。
+- Several ceramic mugs are broken.|陶器のマグカップがいくつか割れている。|破損についての報告はありません。
+- The delivery truck arrived late.|配送トラックの到着が遅れた。|トラックは15分後に出発予定で、遅着ではありません。
+- The packing slip has the wrong address.|梱包明細の住所が間違っている。|明細と現物の数量が合わない問題で、住所の誤りではありません。
+% crate=木箱・輸送用箱|packing slip=梱包明細書|inventory tracker=在庫管理システム
+? 48|詳細・理由|medium|t2|Why were the two crates in aisle B?|なぜその2箱はB通路にありましたか。
++ The shelves were reorganized the day before.|前日に棚が整理された。|昨日棚を整理した際（When we reorganized the shelves yesterday）にB通路へ移されたと女性が説明しています。
+- The client requested a separate delivery.|顧客が別便での配送を希望した。|顧客の要望ではなく、倉庫内の棚整理が原因です。
+- The boxes were returned by another customer.|別の顧客から返品された箱だった。|返品についての言及はありません。
+- The loading dock was under repair.|荷積み場が修理中だった。|荷積み場の修理の話は出てきません。
+% reorganize=整理し直す|batch=ロット・一括生産分|aisle=通路
+? 49|発言意図|hard|t3,t4|What does the first man imply when he says, “Should be a piece of cake”?|1人目の男性が「朝飯前さ」と言うとき、何を示唆していますか。
++ Moving the crates in time will be easy.|時間までに木箱を運ぶのは簡単だろう。|15分後の出発に間に合うか尋ねられ、B通路は荷積み場のすぐ向かいだから楽に間に合うという意味で述べています。
+- The team deserves a break after loading.|積み込みの後にチームは休憩すべきだ。|休憩についての提案ではありません。
+- The crates are very light to carry.|木箱は運ぶのにとても軽い。|重さではなく、距離が近くて時間内に運ぶのが容易であることを言っています。
+- The driver will not mind waiting.|運転手は待つのを気にしないだろう。|運転手の気持ちではなく、作業の容易さを述べています。
+% loading dock=荷積み場|a piece of cake=とても簡単なこと・朝飯前|pallet jack=パレットジャッキ（運搬機）
+@50|屋外音楽フェスティバルの音響手配
+: g|Hi, Marcus. I'm calling to finalize the audio equipment for Saturday's Lakeside Music Festival. We still need four main speakers and six wireless microphones.|こんにちは、マーカス。土曜日のレイクサイド音楽フェスティバルの音響機材を最終確定しようと思って電話しました。メインスピーカー4台とワイヤレスマイク6本は変わらず必要です。
+: m|Got it. I checked the weekend weather forecast this morning, and there's a chance of light rain on Saturday afternoon. I strongly recommend adding weather-resistant covers for the speakers.|了解しました。今朝、週末の天気予報を確認したところ、土曜日の午後に小雨の可能性があるようです。スピーカー用に耐候性カバーを追加することを強くお勧めします。
+: g|Good idea—let's definitely include those. Will your crew arrive at eight A.M. to set up?|いい考えですね、ぜひ含めてください。スタッフの方は設営のために午前8時に到着されますか。
+: m|Yes, we'll be there at eight. Could you e-mail me the updated site map today so my team can see where the power outlets are located?|はい、8時に伺います。電源コンセントの位置をチームが確認できるよう、更新された会場地図を今日中にメールで送っていただけますか。
+: g|Sure, I'll send it over right after we hang up.|もちろんです、電話を切ったらすぐに送ります。
+? 50|話題|easy|t1|What event are the speakers preparing for?|話し手たちはどのようなイベントの準備をしていますか。
++ An outdoor music festival.|屋外の音楽フェスティバル。|土曜日のレイクサイド音楽フェスティバル（Lakeside Music Festival）の音響機材を手配しており、天気予報を気にしています。
+- A charity auction.|チャリティーオークション。|オークションについての言及はありません。
+- A corporate award ceremony.|企業の表彰式。|音楽フェスティバルであり、表彰式ではありません。
+- A film screening.|映画の上映会。|音響機材は音楽フェスティバル用で、映画上映ではありません。
+% finalize=最終確定する|audio equipment=音響機材|wireless microphone=ワイヤレスマイク
+? 51|提案内容|medium|t2|What does the man recommend adding to the order?|男性は注文に何を追加することを勧めていますか。
++ Protective covers for the speakers.|スピーカー用の保護カバー。|土曜午後に小雨の可能性があるため、スピーカー用の耐候性カバー（weather-resistant covers）の追加を勧めています。
+- Extra wireless microphones.|追加のワイヤレスマイク。|マイクは6本のままで、追加は勧めていません。
+- A backup power generator.|予備の発電機。|電源コンセントの位置確認は頼んでいますが、発電機の追加は提案していません。
+- A larger stage tent.|より大きなステージ用テント。|テントについての言及はありません。
+% weather forecast=天気予報|weather-resistant=耐候性の・雨風に強い|strongly recommend=強く勧める
+? 52|依頼内容|medium|t4|What does the man ask the woman to send him?|男性は女性に何を送るよう頼んでいますか。
++ A map of the festival grounds.|フェスティバル会場の地図。|電源コンセントの位置を確認するため、更新された会場地図（updated site map）をメールで送ってほしいと頼んでいます。
+- A list of performers.|出演者の一覧。|出演者リストについての言及はありません。
+- A signed rental contract.|署名済みのレンタル契約書。|契約書の送付は求められていません。
+- A schedule of sound checks.|サウンドチェックの予定表。|予定表ではなく、電源位置の分かる会場地図です。
+% site map=会場地図|power outlet=電源コンセント|hang up=電話を切る

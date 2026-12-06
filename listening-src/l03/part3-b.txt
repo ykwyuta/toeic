@@ -1,0 +1,167 @@
+@53|社内研修の動画撮影
+: f|Hi, Ben. Do you have a minute to talk about the new-hire training video we're filming tomorrow? I want to make sure the conference room on the third floor is ready.|こんにちは、ベン。明日撮影する新入社員向けの研修動画について、少し話す時間はありますか。3階の会議室の準備ができているか確認したいんです。
+: m|Actually, I checked that room this morning, and the air-conditioning vent is making a loud humming noise. Our microphones will definitely pick it up.|実は今朝その部屋を確認したのですが、空調の吹き出し口から大きなうなり音がしているんです。マイクが間違いなく拾ってしまいます。
+: f|Oh, that's not good. Could we move the shoot to the studio on the fifth floor instead?|ああ、それは困りましたね。代わりに5階のスタジオに撮影を移せますか。
+: m|I already checked the schedule, and the studio is free from two to five tomorrow afternoon. We just need to confirm the presentation slides before we start filming.|すでに予定を確認しましたが、スタジオは明日の午後2時から5時まで空いています。撮影を始める前に、プレゼン用のスライドを確定させるだけで大丈夫です。
+: f|I can have those ready by noon.|それは正午までに準備できますよ。
+: m|Great. Then I'll book the studio and set up the lighting right after lunch.|すばらしい。では、スタジオを予約して、昼食後すぐに照明をセッティングします。
+? 53|目的|easy|t1|Why is the woman speaking to the man?|女性はなぜ男性に話しかけていますか。
++ To prepare for a video shoot.|動画撮影の準備をするため。|明日撮影する新入社員向け研修動画について、部屋の準備を確認したいと冒頭で述べています。
+- To report a broken microphone.|マイクの故障を報告するため。|マイクは空調の音を拾ってしまうという文脈で出るだけで、故障の報告ではありません。
+- To schedule a new-hire orientation.|新入社員オリエンテーションの日程を決めるため。|新入社員向けの動画撮影の話であり、オリエンテーション自体の日程調整ではありません。
+- To request repairs to an air conditioner.|空調の修理を依頼するため。|空調の騒音は男性が指摘していますが、修理を依頼する目的で話しかけたわけではありません。
+% new-hire=新入社員|conference room=会議室|video shoot=動画撮影
+? 54|問題点|medium|t2|What problem does the man mention about the third-floor room?|男性は3階の部屋についてどんな問題を述べていますか。
++ An air-conditioning vent is noisy.|空調の吹き出し口がうるさい。|空調の吹き出し口から大きなうなり音がしており、マイクが拾ってしまうと述べています。
+- The lighting is too dim for filming.|照明が撮影には暗すぎる。|照明は5階のスタジオでセッティングする話として出るだけで、3階の問題ではありません。
+- Another team has already booked it.|別のチームがすでに予約している。|予約状況を確認したのは5階のスタジオで、3階が予約済みだという話はありません。
+- It is too small for the equipment.|機材を置くには狭すぎる。|部屋の広さについての発言はありません。
+% air-conditioning vent=空調の吹き出し口|humming noise=うなり音|pick up=（音を）拾う
+? 55|発言意図|medium|t4,t5|What does the woman mean when she says, “I can have those ready by noon”?|女性が「それは正午までに準備できますよ」と言うのはどういう意味ですか。
++ She will finish the slides before the afternoon shoot.|午後の撮影前にスライドを仕上げられる。|撮影前にプレゼン用スライドを確定させる必要があるという男性の発言を受け、正午までに用意できると答えています。
+- She will reserve the fifth-floor studio by lunchtime.|昼食までに5階のスタジオを予約する。|スタジオの予約をするのは男性です。
+- She will set up the cameras before two o'clock.|2時前にカメラを設置する。|機材や照明の準備をするのは男性で、女性の担当ではありません。
+- She will send the finished video tomorrow morning.|完成した動画を明日の朝に送る。|撮影自体が明日の午後なので、朝に動画を送ることはできません。
+% presentation slides=プレゼン用スライド|by noon=正午までに|confirm=確定する・確認する
+@56|展示会ブースの設営準備〔3人〕
+: m|Thanks for meeting, everyone. The regional trade show opens in two days, so let's check our booth preparations for Kestrel Home Goods.|皆さん、集まってくれてありがとう。地域の展示会が2日後に始まるので、ケストレル・ホーム・グッズのブース準備を確認しましょう。
+: f|I picked up the printed brochures and the large banner from the print shop this morning. They're stacked by the loading dock.|今朝、印刷所から印刷済みのパンフレットと大型バナーを受け取ってきました。搬入口のそばに積んであります。
+: m|Nice work, Hannah. David, how are the product samples looking?|よくやってくれました、ハンナ。デイビッド、製品サンプルの状況はどうですか。
+: b|Most of them are packed, including the new coffee makers. One problem, though—the demo blender is missing its power cord, and we don't have a spare in the warehouse.|新しいコーヒーメーカーを含め、ほとんどは梱包済みです。ただ1つ問題があって、実演用のブレンダーの電源コードが見当たらず、倉庫にも予備がないんです。
+: m|We definitely need that blender working for the live demonstrations. Can we buy a replacement cord locally?|実演販売のために、そのブレンダーはどうしても動かせる状態にする必要があります。地元の店で交換用のコードを買えますか。
+: b|Yes, the electronics supply store on Oak Street carries that exact model. I'll drive over there right after this meeting.|はい、オーク通りの電器資材店でまさにその型番を扱っています。この会議のすぐ後に車で行ってきます。
+? 56|詳細|easy|t1|What event are the speakers preparing for?|話し手たちはどんなイベントの準備をしていますか。
++ A trade show.|展示会。|2日後に始まる地域の展示会のブース準備を確認していると冒頭で述べています。
+- A store grand opening.|店舗のグランドオープン。|店舗の開店ではなく、展示会への出展準備です。
+- A warehouse inspection.|倉庫の点検。|倉庫は予備のコードがない場所として出てくるだけです。
+- A print shop tour.|印刷所の見学。|印刷所はパンフレットやバナーを受け取った場所です。
+% trade show=展示会|booth=ブース・展示小間|loading dock=搬入口
+? 57|問題点|medium|t4|What issue does David mention?|デイビッドはどんな問題を述べていますか。
++ A sample appliance is missing a part.|サンプル家電の部品が足りない。|実演用ブレンダーの電源コードが見当たらず、倉庫に予備もないと述べています。
+- The brochures were printed incorrectly.|パンフレットの印刷に誤りがあった。|パンフレットはハンナが受け取っており、印刷ミスの話はありません。
+- The coffee makers have not arrived yet.|コーヒーメーカーがまだ届いていない。|新しいコーヒーメーカーはすでに梱包済みだと述べています。
+- The booth banner is too large.|ブースのバナーが大きすぎる。|大型バナーを用意したとは言っていますが、大きすぎるという問題はありません。
+% power cord=電源コード|spare=予備|live demonstration=実演
+? 58|次の行動|easy|t5,t6|What will David most likely do next?|デイビッドはこの後おそらく何をしますか。
++ Go to a local store to buy a cord.|地元の店へコードを買いに行く。|会議のすぐ後にオーク通りの電器資材店へ車で行って交換用コードを買うと述べています。
+- Help Hannah carry the brochures.|ハンナがパンフレットを運ぶのを手伝う。|パンフレットを運ぶという発言はありません。
+- Contact the trade show organizers.|展示会の主催者に連絡する。|主催者への連絡の話は出ていません。
+- Pack the remaining coffee makers.|残りのコーヒーメーカーを梱包する。|コーヒーメーカーはすでに梱包済みです。
+% replacement=交換用の品|carry=（商品を）取り扱っている|drive over=車で行く
+@59|ホテルの会議室予約の変更
+: g|Hello, Harborview Inn Events? My name is Claire Sato. I reserved the Maple Room for our company's dinner next Thursday, and I'm calling because our guest count just went up from forty to seventy.|もしもし、ハーバービュー・インのイベント担当でしょうか。クレア・サトウと申します。来週木曜日の社内夕食会でメープル・ルームを予約しているのですが、参加人数が40人から70人に増えたためお電話しました。
+: b|Let me pull up your reservation, Ms. Sato. Yes, the Maple Room only seats up to fifty people, so you'll definitely need a larger space.|ご予約を確認いたします、サトウ様。はい、メープル・ルームは最大50名様までですので、確かに広いスペースが必要ですね。
+: g|Could we switch to the Grand Ballroom instead? I saw photos of it on your Web site.|代わりにグランド・ボールルームに変更できますか。ウェブサイトで写真を見ました。
+: b|That room is already booked for a wedding.|そちらのお部屋はすでに結婚式のご予約が入っております。
+: g|Oh, I see. Is there any other space available for seventy guests that evening?|ああ、そうですか。その晩に70名が入れるほかのスペースは空いていますか。
+: b|Actually, both the Cedar and Birch Rooms are free. They're right next to each other, and we can open the folding wall between them to seat up to eighty. I'll e-mail you the combined floor plan right away.|実は、シダー・ルームとバーチ・ルームの両方が空いております。隣り合っていますので、間の可動式の壁を開ければ80名様までお座りいただけます。連結した間取り図をすぐにメールでお送りします。
+? 59|目的|easy|t1|Why is the woman calling?|女性はなぜ電話をしていますか。
++ To move an event to a larger room.|イベントをより広い部屋に移すため。|参加人数が40人から70人に増えたため、予約した部屋の変更を相談しています。
+- To cancel a dinner reservation.|夕食会の予約を取り消すため。|予約の取り消しではなく、人数の増加に伴う部屋の変更です。
+- To ask about catering menu options.|ケータリングのメニューについて尋ねるため。|料理やメニューの話は出ていません。
+- To confirm the start time of a wedding.|結婚式の開始時刻を確認するため。|結婚式はグランド・ボールルームの別予約として男性が挙げただけです。
+% guest count=参加人数|pull up=（画面に）呼び出す|seat=～人を収容する
+? 60|発言意図|medium|t3,t4|What does the man mean when he says, “That room is already booked for a wedding”?|男性が「そちらのお部屋はすでに結婚式のご予約が入っております」と言うのはどういう意味ですか。
++ The woman cannot reserve the Grand Ballroom.|女性はグランド・ボールルームを予約できない。|グランド・ボールルームに変更できるかという女性の質問に対し、すでに別予約があるため使えないと断っています。
+- The hotel has no rooms available next Thursday.|来週木曜日はホテルのどの部屋も空いていない。|直後にシダーとバーチの2部屋が空いていると案内しています。
+- The dinner will need to be moved to another date.|夕食会を別の日に移す必要がある。|日付の変更ではなく、別の部屋を連結して使う案を出しています。
+- The woman should contact the wedding planner.|女性はウェディングプランナーに連絡すべきである。|ウェディングプランナーに連絡する話はありません。
+% switch to=～に変更する|already booked=すでに予約済みで|available=利用可能な
+? 61|次の行動|easy|t6|What does the man say he will e-mail the woman?|男性は女性に何をメールで送ると言っていますか。
++ A floor plan of the combined rooms.|連結した部屋の間取り図。|2部屋の間の壁を開けた連結状態の間取り図をすぐにメールで送ると述べています。
+- Photos of the Maple Room.|メープル・ルームの写真。|女性が見たのはグランド・ボールルームの写真で、送るのは間取り図です。
+- A list of available dates.|空いている日程の一覧。|日程は来週木曜日のままで、日程一覧を送る話はありません。
+- A revised invoice for the dinner.|夕食会の修正版請求書。|料金や請求書の話は出ていません。
+% folding wall=可動式の壁・間仕切り|combined=連結した・合わせた|floor plan=間取り図
+@62|社用バンの修理工場選び〔図表〕
+# Auto Repair Shop Estimates|自動車修理工場の見積もり
+= Shop|修理工場; Estimate|見積額; Ready By|完了予定
+= Cedar Garage|シダー・ガレージ; $420|420ドル; Friday|金曜日
+= Northside Auto|ノースサイド・オート; $490|490ドル; Wednesday|水曜日
+= Pinehurst Motors|パインハースト・モーターズ; $560|560ドル; Tuesday|火曜日
+= Valley Service|バレー・サービス; $380|380ドル; Next Monday|来週月曜日
+: m|The delivery van's brakes have been squeaking all morning, so I called four local repair shops for estimates. Here's what they quoted me.|配達用バンのブレーキが午前中ずっときしんでいるので、地元の修理工場4社に見積もりを電話で聞きました。提示された内容がこれです。
+: g|Thanks for checking. Remember, we have that large floral delivery to the hotel on Thursday morning, so we really need the van back before then.|確認ありがとう。木曜日の朝にホテルへの大きな生花配達があるのを忘れないで。だから、その前にはどうしてもバンを戻してもらう必要があるわ。
+: m|Right, so that rules out the two cheapest options. Between the other two, the fastest one is over our five-hundred-dollar limit for repairs without the owner's signature.|そうですね、すると一番安い2社は除外されます。残りの2社のうち、一番早いところはオーナーの署名なしで出せる修理費の上限500ドルを超えています。
+: g|And the owner is out of town until next week, so we can't get her approval in time. Let's go with the other one that finishes before Thursday.|しかもオーナーは来週まで出張中だから、間に合うように承認をもらえないわ。木曜日前に終わるもう一方の工場にしましょう。
+: m|Sounds good. I'll call them now to book a drop-off time for this afternoon.|了解しました。今日の午後に持ち込める時間を予約するため、今から電話します。
+? 62|問題点|easy|t1|What is wrong with the delivery van?|配達用バンにはどんな不具合がありますか。
++ Its brakes are making a noise.|ブレーキから異音がしている。|配達用バンのブレーキが午前中ずっときしんでいると男性が述べています。
+- One of its tires is flat.|タイヤの1つがパンクしている。|タイヤについての言及はありません。
+- Its engine will not start.|エンジンがかからない。|エンジンの不具合は述べていません。
+- Its cooling system is leaking.|冷却装置から液漏れしている。|冷却装置の話は出ていません。
+% squeak=きしむ音を立てる|quote=（見積額を）提示する|rule out=除外する
+? 63|図表照合・修理工場|medium|t2,t3,t4,r2c1,r2c2,r2c3|Look at the table. Which repair shop will the speakers most likely choose?|表を見てください。話し手たちはどの修理工場を選ぶと考えられますか。
++ Northside Auto.|ノースサイド・オート。|木曜日の朝までにバンが必要なので、金曜と来週月曜の2社は除外されます。さらに500ドルを超える工場は承認が間に合わないため除外され、水曜完了で490ドルのノースサイド・オートになります。
+- Cedar Garage.|シダー・ガレージ。|420ドルと予算内ですが、完了予定が金曜日のため木曜朝の配達に間に合いません。
+- Pinehurst Motors.|パインハースト・モーターズ。|火曜完了で最も早いですが、560ドルで500ドルの上限を超えています。
+- Valley Service.|バレー・サービス。|380ドルで最も安いですが、完了予定が来週月曜日のため間に合いません。
+% limit=上限|approval=承認|out of town=出張中で・町を離れて
+? 64|次の行動|easy|t5|What will the man do next?|男性はこの後何をしますか。
++ Schedule a time to drop off the van.|バンを持ち込む時間を予約する。|今日の午後に持ち込む時間を予約するため、今から修理工場に電話すると述べています。
+- Call the owner for approval.|承認を得るためにオーナーに電話する。|オーナーは出張中で承認が間に合わないため、承認不要の工場を選んでいます。
+- Deliver the flowers to the hotel.|ホテルへ花を配達する。|ホテルへの配達は木曜日の朝の予定です。
+- Ask another shop for an estimate.|別の工場に見積もりを頼む。|すでに4社から見積もりを取って決定しています。
+% drop-off=（車などの）持ち込み・預け入れ|book=予約する|go with=～に決める
+@65|地域センターの講座スケジュール調整〔3人・図表〕
+# Community Center Saturday Rooms|地域センター土曜日の部屋
+= Room|部屋; Capacity|定員; Equipment|設備
+= Room 102|102号室; 15 people|15人; Whiteboard|ホワイトボード
+= Room 204|204号室; 30 people|30人; Projector|プロジェクター
+= Room 210|210号室; 25 people|25人; Sink & counters|流し台・作業台
+= Hall B|Bホール; 60 people|60人; Stage & microphone|ステージ・マイク
+: f|Kenji, Maya—let's finalize the room for Saturday afternoon's watercolor painting workshop. How many people have signed up so far?|ケンジ、マヤ、土曜日の午後の水彩画ワークショップの部屋を確定しましょう。今のところ何人が申し込んでいますか。
+: m|Twenty-two people are registered, and registration closed yesterday, so that's our final headcount.|22名が登録していて、昨日で受付を締め切ったので、それが最終人数です。
+: f|All right, so our smallest room won't fit everyone. Maya, did the instructor mention any special setup needs?|わかりました。では一番小さい部屋には全員入りませんね。マヤ、講師から特別な設備の要望はありましたか。
+: g|Yes. She said participants will need access to running water to rinse their brushes and refill water cups, plus counter space to lay out supplies.|はい。参加者が筆を洗ったり水入れを補充したりするのに水道が必要で、さらに画材を広げる作業台も欲しいと言っていました。
+: f|That makes the choice easy, then. Maya, could you e-mail the instructor to let her know the room number and confirm that the tables will be set up by one o'clock?|それなら選ぶのは簡単ですね。マヤ、講師に部屋番号をメールで知らせて、1時までにテーブルを並べておくと伝えてもらえますか。
+: g|Sure, I'll send that message right now.|はい、今すぐそのメールを送ります。
+? 65|詳細|easy|t1|What type of event are the speakers planning?|話し手たちはどんなイベントを計画していますか。
++ A painting workshop.|絵画のワークショップ。|土曜日の午後の水彩画ワークショップの部屋を確定しようと冒頭で述べています。
+- A photography lecture.|写真の講演会。|写真や講演会の話は出ていません。
+- A cooking demonstration.|料理の実演。|流し台や作業台の話は出ますが、筆を洗うためのもので料理ではありません。
+- A music recital.|音楽の発表会。|ステージやマイクは表にありますが、音楽イベントではありません。
+% watercolor painting=水彩画|headcount=参加人数|finalize=確定する
+? 66|図表照合・部屋|medium|t2,t4,r3c1,r3c2,r3c3|Look at the table. Which room will the workshop most likely be held in?|表を見てください。ワークショップはどの部屋で開かれると考えられますか。
++ Room 210.|210号室。|最終人数は22人で、講師は水道（流し台）と作業台を要望しています。表で定員25人かつ「流し台・作業台」があるのは210号室です。
+- Room 102.|102号室。|定員が15人で22人入らず、設備もホワイトボードのみです。
+- Room 204.|204号室。|定員は30人で足りますが、設備はプロジェクターで流し台がありません。
+- Hall B.|Bホール。|定員は60人ですが、設備はステージとマイクで水道・作業台がありません。
+% running water=水道|rinse=すすぐ・洗う|lay out=広げる・並べる
+? 67|依頼内容|easy|t5,t6|What is Maya asked to do?|マヤは何をするよう頼まれていますか。
++ Notify the instructor of the room number.|講師に部屋番号を知らせる。|講師に部屋番号と1時までのテーブル設営をメールで伝えるよう頼まれています。
+- Extend the registration deadline.|申込締切を延長する。|受付は昨日締め切っており、延長の話はありません。
+- Purchase additional paint brushes.|絵筆を追加購入する。|筆は洗う話として出るだけで、購入の依頼はありません。
+- Set up the tables before one o'clock.|1時前にテーブルを並べる。|1時までに並べておくと講師に「伝える」よう頼まれており、マヤ自身が並べるとは言っていません。
+% notify=知らせる|set up=設営する・並べる|sign up=申し込む
+@68|コーヒー豆の定期配送プラン〔図表〕
+# Roastery Subscription Plans|ロースタリー定期配送プラン
+= Plan|プラン; Bags per Month|月間袋数; Monthly Fee|月額料金
+= Starter|スターター; 4 bags|4袋; $56|56ドル
+= Studio|スタジオ; 8 bags|8袋; $104|104ドル
+= Office Plus|オフィス・プラス; 12 bags|12袋; $144|144ドル
+= Enterprise|エンタープライズ; 20 bags|20袋; $220|220ドル
+: b|Hi, I'm calling from Alder Architecture. We're currently on your Studio coffee subscription, and I'd like to upgrade our plan starting next month.|こんにちは、アルダー建築事務所からお電話しています。現在そちらのスタジオ・プランでコーヒーの定期配送を利用しているのですが、来月からプランを上げたいんです。
+: f|I'd be happy to help with that. Has your office been going through your eight bags faster lately?|喜んでお手伝いします。最近はオフィスで8袋を消費するのが早くなっていますか。
+: b|Yes, we hired ten new designers last month, so we've been running out by the third week. Moving up one tier should be plenty for now.|ええ、先月新しくデザイナーを10人採用したので、第3週にはなくなってしまうんです。今は1段階上げれば十分だと思います。
+: f|Got it—I'll switch your account to that plan for next month's shipment. Would you like to keep the same medium-roast blend?|承知しました。来月の発送分からそのプランに切り替えますね。ブレンドは同じ中煎りのままでよろしいですか。
+: b|Actually, several people have asked for decaf as well. Can we mix different blends in the same monthly box?|実は、カフェインレスも欲しいという人が何人かいるんです。同じ月の箱に違うブレンドを混ぜることはできますか。
+: f|Certainly. Just log in to your account on our Web site and update your blend preferences before the twenty-fifth of the month.|もちろんです。毎月25日までに当社のウェブサイトでアカウントにログインし、ブレンドの希望を更新していただくだけです。
+? 68|理由|easy|t3|Why does the man want to upgrade his office's subscription?|男性はなぜ職場の定期配送プランを上げたいのですか。
++ The company has hired more staff.|会社がスタッフを増員した。|先月新しくデザイナーを10人採用したため、第3週にはコーヒーがなくなってしまうと述べています。
+- The current coffee blend is out of stock.|現在のブレンドが在庫切れである。|在庫切れの話は出ていません。
+- The office is opening a second branch.|オフィスが2つ目の支店を開く。|支店の開設ではなく、新しいデザイナーの採用です。
+- The roastery is offering a seasonal discount.|ロースタリーが季節割引を実施している。|割引についての言及はありません。
+% upgrade=上位プランに変更する|go through=使い切る・消費する|run out=切らす・なくなる
+? 69|図表照合・料金|hard|t1,t3,r2c1,r3c1,r3c2,r3c3|Look at the table. How much will the man's office pay per month under the new plan?|表を見てください。新しいプランでは、男性の職場は毎月いくら支払いますか。
++ $144.|144ドル。|現在は8袋のスタジオ・プランで、そこから1段階上げる（Moving up one tier）と言っています。表でスタジオの1つ上は12袋のオフィス・プラスで、月額144ドルです。
+- $56.|56ドル。|4袋のスターター・プランの料金で、現在より少ないプランです。
+- $104.|104ドル。|現在契約しているスタジオ・プランの料金です。
+- $220.|220ドル。|20袋のエンタープライズ・プランの料金で、2段階上のプランになります。
+% tier=段階・等級|shipment=発送（分）|subscription=定期購入・定期配送
+? 70|方法|medium|t5,t6|How can the man select different coffee blends for next month?|男性はどうすれば来月分の違うコーヒーブレンドを選べますか。
++ By updating his account online.|オンラインでアカウント情報を更新する。|毎月25日までにウェブサイトでアカウントにログインし、ブレンドの希望を更新するよう女性が案内しています。
+- By calling the roastery on the twenty-fifth.|25日にロースタリーへ電話する。|電話ではなくウェブサイトからの更新で、25日は締切日です。
+- By leaving a note for the delivery driver.|配達員にメモを残す。|配達員へのメモの話は出ていません。
+- By visiting the roastery in person.|ロースタリーに直接足を運ぶ。|来店する必要はなく、オンラインで手続きできます。
+% decaf=カフェインレス（コーヒー）|preference=希望・好み|log in=ログインする
