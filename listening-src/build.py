@@ -29,7 +29,7 @@ EXAMS = {
     "l03": {
         "examId": "listening-03", "prefix": "l03", "seed": 13579, "source": SOURCE / "l03",
         "release": ROOT / "dist/listening/l03/r1",
-        "parts": {2: ("part2.txt",), 3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
+        "parts": {1: ("part1.txt",), 2: ("part2.txt",), 3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
     },
 }
 VOICES = {

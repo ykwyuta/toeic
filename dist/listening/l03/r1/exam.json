@@ -3,6 +3,884 @@
   "revision": 1,
   "parts": [
     {
+      "part": 1,
+      "sets": [
+        {
+          "setId": "s001",
+          "part": 1,
+          "setting": "調理場",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s001.mp3",
+              "startMs": 0,
+              "scriptSha256": "75311031b7ebdc947754ce88553532f518525a6f2361c2c1567f3bf25bd1c926",
+              "durationMs": 37570,
+              "masterSha256": "33d854e6da99225baf20eb0f0a7d5ff78f5e4570ae92126c003a52e905171698",
+              "sha256": "7626cf454981bc58849a57a1febf9cafe5bffad39e19831ac2f2b611bd671606"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q001.webp",
+              "altJa": "問題1の写真",
+              "descriptionJa": "シェフがまな板の上で野菜を切っている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A chef in a white jacket and dark apron stands at a stainless-steel kitchen counter, slicing a bright red bell pepper with a kitchen knife on a wooden cutting board. Both hands are clearly visible, one holding the pepper and the other gripping the knife handle. Clean bright commercial kitchen background. No stove flames, no washing dishes, no serving customers, no bowls being stacked. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "3f4be147636905338c8094372206efe2e748cbe3f7f3d63aaa29a51c08ed919e"
+            }
+          },
+          "items": [
+            {
+              "id": "l03-q001",
+              "number": 1,
+              "stem": "",
+              "skill": "写真描写・動作",
+              "difficulty": "easy",
+              "answerId": "A",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A chef is slicing a vegetable on a cutting board."
+                },
+                {
+                  "id": "B",
+                  "text": "A chef is washing dishes in a sink."
+                },
+                {
+                  "id": "C",
+                  "text": "A chef is stacking bowls on a shelf."
+                },
+                {
+                  "id": "D",
+                  "text": "A chef is carrying a tray to a table."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "白い調理服のシェフが包丁で木製のまな板の上のパプリカを切っています。"
+                }
+              ],
+              "explanationJa": "白い調理服のシェフが包丁で木製のまな板の上のパプリカを切っています。",
+              "translationJa": {
+                "stem": "シェフがまな板の上で野菜を切っている。",
+                "choices": {
+                  "A": "シェフがまな板の上で野菜を切っている。",
+                  "B": "シェフが流しで皿を洗っている。",
+                  "C": "シェフが棚にボウルを積み重ねている。",
+                  "D": "シェフがテーブルへ盆を運んでいる。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "白い調理服のシェフが包丁で木製のまな板の上のパプリカを切っています。",
+                "B": "調理台の前で野菜を切っており、流しで皿を洗う場面ではありません。",
+                "C": "手にあるのは包丁と野菜で、ボウルを積み上げてはいません。",
+                "D": "調理台の前に立っており、盆を運んでいる様子はありません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "slice",
+                  "meaningJa": "薄く切る"
+                },
+                {
+                  "term": "cutting board",
+                  "meaningJa": "まな板"
+                },
+                {
+                  "term": "wash dishes",
+                  "meaningJa": "皿を洗う"
+                },
+                {
+                  "term": "stack",
+                  "meaningJa": "積み重ねる"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "intro",
+              "type": "instruction",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Part one. For each photograph, listen to four descriptions. Mark the letter of the description that fits the photograph best.",
+              "translationJa": "写真ごとに4つの描写を聞き、写真に最も合う描写を選んでください。",
+              "pauseAfterMs": 1900
+            },
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 1.",
+              "translationJa": "第1問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A chef is slicing a vegetable on a cutting board.",
+              "translationJa": "シェフがまな板の上で野菜を切っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A chef is washing dishes in a sink.",
+              "translationJa": "シェフが流しで皿を洗っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A chef is stacking bowls on a shelf.",
+              "translationJa": "シェフが棚にボウルを積み重ねている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A chef is carrying a tray to a table.",
+              "translationJa": "シェフがテーブルへ盆を運んでいる。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s002",
+          "part": 1,
+          "setting": "空港ロビー",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s002.mp3",
+              "startMs": 37570,
+              "scriptSha256": "9074322def67562d5e48389051719e999dc89176770a5dcd5ed4f1c6e838f0f1",
+              "durationMs": 27170,
+              "masterSha256": "d51ac124f93b7a0f8169e2e54c8a927f1d97779678e8b89d378a7aa58433718d",
+              "sha256": "3afeb2d7bb635fc158b85629b698066575e98c9ab30713a9237ff9ea22cefe53"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q002.webp",
+              "altJa": "問題2の写真",
+              "descriptionJa": "男性がスーツケースを引いて広いロビーを歩いている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A man in a dark blazer and casual trousers walks across a bright, wide airport terminal lobby with polished stone floors, pulling a wheeled carry-on suitcase behind him by its extended handle. Clear full-body side view in natural daylight from tall glass windows. No seated passengers nearby, no boarding pass being scanned, no backpack, no luggage stacked on a cart. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "d34a63fd428ec674d76ddfe73e40377b553c9bff981efda9866ea2d500c67f4a"
+            }
+          },
+          "items": [
+            {
+              "id": "l03-q002",
+              "number": 2,
+              "stem": "",
+              "skill": "写真描写・動作",
+              "difficulty": "easy",
+              "answerId": "C",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A man is sitting on a bench reading a magazine."
+                },
+                {
+                  "id": "B",
+                  "text": "A man is loading luggage onto a cart."
+                },
+                {
+                  "id": "C",
+                  "text": "A man is pulling a suitcase across a lobby."
+                },
+                {
+                  "id": "D",
+                  "text": "A man is waiting in line at a ticket counter."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "男性がキャスター付きスーツケースの取っ手を引いて広いロビーを歩いています。"
+                }
+              ],
+              "explanationJa": "男性がキャスター付きスーツケースの取っ手を引いて広いロビーを歩いています。",
+              "translationJa": {
+                "stem": "男性がスーツケースを引いて広いロビーを歩いている。",
+                "choices": {
+                  "A": "男性がベンチに座って雑誌を読んでいる。",
+                  "B": "男性が荷物をカートに載せている。",
+                  "C": "男性がスーツケースを引いてロビーを横切っている。",
+                  "D": "男性がチケットカウンターで列に並んでいる。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "男性は立って歩いており、ベンチに座っていません。",
+                "B": "スーツケースを直接引いており、カートは写っていません。",
+                "C": "男性がキャスター付きスーツケースの取っ手を引いて広いロビーを歩いています。",
+                "D": "広い通路を歩いており、カウンターの列には並んでいません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "pull",
+                  "meaningJa": "引く"
+                },
+                {
+                  "term": "suitcase",
+                  "meaningJa": "スーツケース"
+                },
+                {
+                  "term": "across",
+                  "meaningJa": "～を横切って"
+                },
+                {
+                  "term": "wait in line",
+                  "meaningJa": "列に並ぶ"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 2.",
+              "translationJa": "第2問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A man is sitting on a bench reading a magazine.",
+              "translationJa": "男性がベンチに座って雑誌を読んでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A man is loading luggage onto a cart.",
+              "translationJa": "男性が荷物をカートに載せている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A man is pulling a suitcase across a lobby.",
+              "translationJa": "男性がスーツケースを引いてロビーを横切っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A man is waiting in line at a ticket counter.",
+              "translationJa": "男性がチケットカウンターで列に並んでいる。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s003",
+          "part": 1,
+          "setting": "ギャラリー",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s003.mp3",
+              "startMs": 64740,
+              "scriptSha256": "878265b92c3529eba988139ff1f19603c3161a6fffb491ea3a1fdb9ed69733f7",
+              "durationMs": 28245,
+              "masterSha256": "23cfc6d439d4f62349e47881920ffbee2245440b2f232143df097f78d2f9ed18",
+              "sha256": "0525e7635cc41bd51f726f3d772ea262e089377e1ca688b13c1a19f7fcc6aaa3"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q003.webp",
+              "altJa": "問題3の写真",
+              "descriptionJa": "白い壁に額入りの絵が一列に掛けられている。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. An empty, quiet modern art gallery room with pale wood floors and a wide white wall. Four medium-sized framed landscape paintings are hung neatly in a single horizontal row at eye level along the white wall. Soft even gallery lighting. No visitors, no sculptures on pedestals, no paintings leaning on the floor, no ladders or tools. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "22e82ee17cd91aafd86387c5614dec92cc06f8817f318ed0d353bf7129bdbecc"
+            }
+          },
+          "items": [
+            {
+              "id": "l03-q003",
+              "number": 3,
+              "stem": "",
+              "skill": "写真描写・配置",
+              "difficulty": "easy",
+              "answerId": "B",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "Some paintings are leaning against a wall on the floor."
+                },
+                {
+                  "id": "B",
+                  "text": "Several framed paintings are hung in a row on a wall."
+                },
+                {
+                  "id": "C",
+                  "text": "Visitors are admiring artwork in a gallery."
+                },
+                {
+                  "id": "D",
+                  "text": "A worker is taking a picture down from a wall."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "白い壁の同じ高さに4枚の額装された絵画が横一列に並んでいます。"
+                }
+              ],
+              "explanationJa": "白い壁の同じ高さに4枚の額装された絵画が横一列に並んでいます。",
+              "translationJa": {
+                "stem": "白い壁に額入りの絵が一列に掛けられている。",
+                "choices": {
+                  "A": "何枚かの絵が床の上で壁に立てかけられている。",
+                  "B": "額入りの絵が数点、壁に一列に掛けられている。",
+                  "C": "来館者たちがギャラリーで美術品を鑑賞している。",
+                  "D": "作業員が壁から絵を下ろしている。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "絵はすべて壁の高い位置に掛けられており、床には置かれていません。",
+                "B": "白い壁の同じ高さに4枚の額装された絵画が横一列に並んでいます。",
+                "C": "室内は無人であり、来館者は写っていません。",
+                "D": "室内には人がおらず、絵を外す作業は行われていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "framed",
+                  "meaningJa": "額に入った"
+                },
+                {
+                  "term": "in a row",
+                  "meaningJa": "一列に"
+                },
+                {
+                  "term": "lean against",
+                  "meaningJa": "～に立てかける"
+                },
+                {
+                  "term": "take down",
+                  "meaningJa": "下ろす"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 3.",
+              "translationJa": "第3問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, Some paintings are leaning against a wall on the floor.",
+              "translationJa": "何枚かの絵が床の上で壁に立てかけられている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, Several framed paintings are hung in a row on a wall.",
+              "translationJa": "額入りの絵が数点、壁に一列に掛けられている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, Visitors are admiring artwork in a gallery.",
+              "translationJa": "来館者たちがギャラリーで美術品を鑑賞している。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A worker is taking a picture down from a wall.",
+              "translationJa": "作業員が壁から絵を下ろしている。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s004",
+          "part": 1,
+          "setting": "パン屋・店舗",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s004.mp3",
+              "startMs": 92985,
+              "scriptSha256": "305ad343dc709977b550570f85be0e0cf0cad44cd8c7f323baebaedc5475c749",
+              "durationMs": 27770,
+              "masterSha256": "b417a621f40037cc50845494bb09a429d645ef0a0d528b9f201edfcfcbcfc0ef",
+              "sha256": "6925f03de5dd91478701015488466256cf4571f77dbec09afc01d28c74ab7c04"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q004.webp",
+              "altJa": "問題4の写真",
+              "descriptionJa": "店員がカウンター越しに客へ紙袋を手渡している。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. Inside a bright neighborhood bakery, a female clerk in a beige apron stands behind a wooden display counter handing a small brown paper bag to a male customer standing on the other side. Both hands reach across the counter as the bag is passed. Neutral daylight, clear eye-level view. No cash register screen being tapped, no coffee being poured, no sweeping, no customers seated at tables. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "5b072fd5c41961dc01c7377b061f43c8c002fb7f507b0680c73f1322489cab96"
+            }
+          },
+          "items": [
+            {
+              "id": "l03-q004",
+              "number": 4,
+              "stem": "",
+              "skill": "写真描写・人物間の動作",
+              "difficulty": "medium",
+              "answerId": "D",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A customer is carrying a large cardboard box."
+                },
+                {
+                  "id": "B",
+                  "text": "A customer is paying with coins at a register."
+                },
+                {
+                  "id": "C",
+                  "text": "A clerk is arranging pastries on a tray."
+                },
+                {
+                  "id": "D",
+                  "text": "A clerk is handing a paper bag to a customer."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "カウンター越しにエプロン姿の店員が客へ茶色の紙袋を渡しています。"
+                }
+              ],
+              "explanationJa": "カウンター越しにエプロン姿の店員が客へ茶色の紙袋を渡しています。",
+              "translationJa": {
+                "stem": "店員がカウンター越しに客へ紙袋を手渡している。",
+                "choices": {
+                  "A": "客が大きな段ボール箱を運んでいる。",
+                  "B": "客がレジで小銭を使って支払っている。",
+                  "C": "店員がトレイに焼き菓子を並べている。",
+                  "D": "店員が客に紙袋を手渡している。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "受け取っているのは小さな紙袋で、段ボール箱ではありません。",
+                "B": "やり取りされているのは紙袋で、小銭を出す場面ではありません。",
+                "C": "店員は客に向かって紙袋を差し出しており、菓子を並べていません。",
+                "D": "カウンター越しにエプロン姿の店員が客へ茶色の紙袋を渡しています。"
+              },
+              "vocabulary": [
+                {
+                  "term": "hand",
+                  "meaningJa": "手渡す"
+                },
+                {
+                  "term": "paper bag",
+                  "meaningJa": "紙袋"
+                },
+                {
+                  "term": "display counter",
+                  "meaningJa": "陳列カウンター"
+                },
+                {
+                  "term": "arrange",
+                  "meaningJa": "並べる"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 4.",
+              "translationJa": "第4問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A customer is carrying a large cardboard box.",
+              "translationJa": "客が大きな段ボール箱を運んでいる。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A customer is paying with coins at a register.",
+              "translationJa": "客がレジで小銭を使って支払っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A clerk is arranging pastries on a tray.",
+              "translationJa": "店員がトレイに焼き菓子を並べている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A clerk is handing a paper bag to a customer.",
+              "translationJa": "店員が客に紙袋を手渡している。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s005",
+          "part": 1,
+          "setting": "自転車修理店",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s005.mp3",
+              "startMs": 120755,
+              "scriptSha256": "1fb3b694d52aa848eb751e0172fe63479a764d2698ce2c500784dd2e460b4637",
+              "durationMs": 27120,
+              "masterSha256": "9d4a7c8bbf069b3aeb5282b6dff519767dd0d3e70310165dbbd4459880b0e3a7",
+              "sha256": "0abc93f26ccaa6f96a9d5ee4b5088df0cdb8f3dbbda33ad27f4a4559389313fc"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q005.webp",
+              "altJa": "問題5の写真",
+              "descriptionJa": "整備士がスタンドに固定した自転車の車輪を点検している。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. Inside a clean, well-lit bicycle repair workshop, a technician in a dark blue polo shirt stands beside a red commuter bicycle mounted on a metal repair stand, inspecting and adjusting the rear wheel with both hands. Tools hang neatly on a pegboard behind. Clear side view. No riding a bicycle, no pumping a car tire, no painting a frame, no customers present. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "c38731d821d19d25deb53ccfe01189e400c01b0db7fffcde35590fa3c2e4af2b"
+            }
+          },
+          "items": [
+            {
+              "id": "l03-q005",
+              "number": 5,
+              "stem": "",
+              "skill": "写真描写・動作",
+              "difficulty": "medium",
+              "answerId": "A",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A technician is inspecting a bicycle wheel."
+                },
+                {
+                  "id": "B",
+                  "text": "A worker is painting a metal fence."
+                },
+                {
+                  "id": "C",
+                  "text": "A person is riding a bicycle down a street."
+                },
+                {
+                  "id": "D",
+                  "text": "A mechanic is changing a tire on a car."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "修理スタンドに載せた自転車の後輪に整備士が両手を当てて確認しています。"
+                }
+              ],
+              "explanationJa": "修理スタンドに載せた自転車の後輪に整備士が両手を当てて確認しています。",
+              "translationJa": {
+                "stem": "整備士がスタンドに固定した自転車の車輪を点検している。",
+                "choices": {
+                  "A": "整備士が自転車の車輪を点検している。",
+                  "B": "作業員が金属製の柵を塗っている。",
+                  "C": "人が通りを自転車で走っている。",
+                  "D": "整備士が車のタイヤを交換している。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "修理スタンドに載せた自転車の後輪に整備士が両手を当てて確認しています。",
+                "B": "自転車の整備をしており、塗装作業ではありません。",
+                "C": "屋内の修理工房でスタンドに固定されており、走ってはいません。",
+                "D": "作業対象は自転車であり、自動車は写っていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "technician",
+                  "meaningJa": "技術者・整備士"
+                },
+                {
+                  "term": "inspect",
+                  "meaningJa": "点検する"
+                },
+                {
+                  "term": "repair stand",
+                  "meaningJa": "修理用スタンド"
+                },
+                {
+                  "term": "wheel",
+                  "meaningJa": "車輪"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 5.",
+              "translationJa": "第5問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A technician is inspecting a bicycle wheel.",
+              "translationJa": "整備士が自転車の車輪を点検している。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, A worker is painting a metal fence.",
+              "translationJa": "作業員が金属製の柵を塗っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, A person is riding a bicycle down a street.",
+              "translationJa": "人が通りを自転車で走っている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, A mechanic is changing a tire on a car.",
+              "translationJa": "整備士が車のタイヤを交換している。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        },
+        {
+          "setId": "s006",
+          "part": 1,
+          "setting": "広場",
+          "passages": [],
+          "media": {
+            "audio": {
+              "src": "audio/s006.mp3",
+              "startMs": 147875,
+              "scriptSha256": "39564c09efcd64742909d3a165e72f97af6ee7b1e475c1eee0e7d69048a8de52",
+              "durationMs": 28020,
+              "masterSha256": "7dfbea0226664721a01ef510fcbc593d94657ddcd06c305272b73bf5df31553d",
+              "sha256": "b58550ce4332e4894720fcc3eb4b2d09a2e84ae099a89c2e05b01dc1de7758a8"
+            },
+            "photo": {
+              "id": "photo",
+              "src": "photos/q006.webp",
+              "altJa": "問題6の写真",
+              "descriptionJa": "石造りの噴水の周りに鉢植えの花が並んでいる。",
+              "revision": 1,
+              "generator": "Codex ImageGen",
+              "prompt": "Use case: photorealistic-natural. Create one original landscape 3:2 editorial photograph for an English listening assessment. A peaceful sunlit cobblestone plaza in the morning. A tiered stone water fountain sits in the center with calm water in its basin, surrounded neatly by a circle of terracotta flowerpots filled with blooming red and yellow flowers. No people, no umbrellas, no vehicles, no benches piled up. Neutral daylight and natural colors, with the key objects clearly visible even at phone size. No legible lettering, no logos, no watermarks, no borders.",
+              "reviewer": "Codex",
+              "sha256": "022be7eee168d956e5273f2719e2298189efe77e661b5647b748de2216173233"
+            }
+          },
+          "items": [
+            {
+              "id": "l03-q006",
+              "number": 6,
+              "stem": "",
+              "skill": "写真描写・状態",
+              "difficulty": "medium",
+              "answerId": "B",
+              "choices": [
+                {
+                  "id": "A",
+                  "text": "A fountain is being cleaned by maintenance workers."
+                },
+                {
+                  "id": "B",
+                  "text": "Potted flowers are arranged around a stone fountain."
+                },
+                {
+                  "id": "C",
+                  "text": "Some cars are parked beside a stone plaza."
+                },
+                {
+                  "id": "D",
+                  "text": "People are throwing coins into a fountain."
+                }
+              ],
+              "evidence": [
+                {
+                  "refIds": [
+                    "photo"
+                  ],
+                  "detailJa": "中央の石の噴水を囲むように、花の咲いた植木鉢が円形に置かれています。"
+                }
+              ],
+              "explanationJa": "中央の石の噴水を囲むように、花の咲いた植木鉢が円形に置かれています。",
+              "translationJa": {
+                "stem": "石造りの噴水の周りに鉢植えの花が並んでいる。",
+                "choices": {
+                  "A": "噴水が清掃作業員によって掃除されている。",
+                  "B": "鉢植えの花が石造りの噴水の周りに並べられている。",
+                  "C": "何台かの車が石畳の広場の横に駐車されている。",
+                  "D": "人々が噴水に硬貨を投げ入れている。"
+                }
+              },
+              "choiceExplanationsJa": {
+                "A": "作業員の姿はなく、清掃作業は行われていません。",
+                "B": "中央の石の噴水を囲むように、花の咲いた植木鉢が円形に置かれています。",
+                "C": "車は写っておらず、噴水と鉢植えの花が見えます。",
+                "D": "広場には人が一人も写っていません。"
+              },
+              "vocabulary": [
+                {
+                  "term": "potted",
+                  "meaningJa": "鉢植えの"
+                },
+                {
+                  "term": "arrange",
+                  "meaningJa": "並べる"
+                },
+                {
+                  "term": "fountain",
+                  "meaningJa": "噴水"
+                },
+                {
+                  "term": "cobblestone",
+                  "meaningJa": "石畳の"
+                }
+              ]
+            }
+          ],
+          "audioScript": [
+            {
+              "id": "label",
+              "type": "label",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Number 6.",
+              "translationJa": "第6問",
+              "pauseAfterMs": 750
+            },
+            {
+              "id": "option-A",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice A, A fountain is being cleaned by maintenance workers.",
+              "translationJa": "噴水が清掃作業員によって掃除されている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-B",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice B, Potted flowers are arranged around a stone fountain.",
+              "translationJa": "鉢植えの花が石造りの噴水の周りに並べられている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-C",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice C, Some cars are parked beside a stone plaza.",
+              "translationJa": "何台かの車が石畳の広場の横に駐車されている。",
+              "pauseAfterMs": 640
+            },
+            {
+              "id": "option-D",
+              "type": "choice",
+              "speakerId": "bf_emma",
+              "locale": "en-GB",
+              "spokenText": "Choice D, People are throwing coins into a fountain.",
+              "translationJa": "人々が噴水に硬貨を投げ入れている。",
+              "pauseAfterMs": 7300
+            }
+          ]
+        }
+      ]
+    },
+    {
       "part": 2,
       "sets": [
         {
@@ -23,7 +901,7 @@
           "media": {
             "audio": {
               "src": "audio/s007.mp3",
-              "startMs": 0,
+              "startMs": 175895,
               "scriptSha256": "382c163b6814ecd1df29d2a9c519cffcab510b6427061c718db8964caee498c8",
               "durationMs": 36180,
               "masterSha256": "63dcbfc1cebedd0e2c365f46c3078d17fe0f5d02a23889d80cf27ddbe5cb8cc1",
@@ -165,7 +1043,7 @@
           "media": {
             "audio": {
               "src": "audio/s008.mp3",
-              "startMs": 36180,
+              "startMs": 212075,
               "scriptSha256": "742f5c35fc1729544621fa9c13fe20865bff5390e9965307ac6944b06c72cdef",
               "durationMs": 26780,
               "masterSha256": "0af60041fd75299ced92cce7f268c790ec77e3bacf3109f04dc9e0cbf237da4e",
@@ -298,7 +1176,7 @@
           "media": {
             "audio": {
               "src": "audio/s009.mp3",
-              "startMs": 62960,
+              "startMs": 238855,
               "scriptSha256": "30f7ed38ad95f190b3967ebba54baadb9c3a3ba93607885eee218b56df53d311",
               "durationMs": 24005,
               "masterSha256": "ab1a8e70a20d870ca6defb616b7b4438447c1283d44acdaf9b4e93191919ed24",
@@ -431,7 +1309,7 @@
           "media": {
             "audio": {
               "src": "audio/s010.mp3",
-              "startMs": 86965,
+              "startMs": 262860,
               "scriptSha256": "32350c1154c9665cec1f13b7a5aa5825919b0a3f02c19bfa72c1a38f71348fdd",
               "durationMs": 25280,
               "masterSha256": "e832b376cc313220ff9ce70e9a136b62f34056fcb01015b1187fd4ae25b022bb",
@@ -564,7 +1442,7 @@
           "media": {
             "audio": {
               "src": "audio/s011.mp3",
-              "startMs": 112245,
+              "startMs": 288140,
               "scriptSha256": "30b3ab9c7a7c01373e79297896d95fe555c92a3a41749f81c5b08f8fc3e35070",
               "durationMs": 25755,
               "masterSha256": "9bf01ec78b5069997d4e36226ebc0190f0d6931da0569e329905c4e59b3b8c55",
@@ -697,7 +1575,7 @@
           "media": {
             "audio": {
               "src": "audio/s012.mp3",
-              "startMs": 138000,
+              "startMs": 313895,
               "scriptSha256": "f37122c6c94a432a18eb333f1c6f3ee4fa3d39e55683cdd93c6785723d886486",
               "durationMs": 24755,
               "masterSha256": "83bb2e2c49240041abaa4a7893ffc05f983952d25cc398016104a4a04726a4ea",
@@ -830,7 +1708,7 @@
           "media": {
             "audio": {
               "src": "audio/s013.mp3",
-              "startMs": 162755,
+              "startMs": 338650,
               "scriptSha256": "0a5c600d9fb44de96d1454bec5c31223c4a8c6d745b5a3eec4eb5714ca002609",
               "durationMs": 24705,
               "masterSha256": "3aa06389302309c393b6032dca2d9f7818c27cdc514201c942e297121a77ca6b",
@@ -963,7 +1841,7 @@
           "media": {
             "audio": {
               "src": "audio/s014.mp3",
-              "startMs": 187460,
+              "startMs": 363355,
               "scriptSha256": "38eede8a6d06c9f77781924844af8edea89a4b76c8a57ce83043e09e6d368d19",
               "durationMs": 25880,
               "masterSha256": "8fab01983d11671a8c285bec9ae392688a852e9907a0e0ce58f4067391b0c367",
@@ -1096,7 +1974,7 @@
           "media": {
             "audio": {
               "src": "audio/s015.mp3",
-              "startMs": 213340,
+              "startMs": 389235,
               "scriptSha256": "890dddf5170447bf0f936ec470c4241325392a489cfc20559560bc77539c78c7",
               "durationMs": 25630,
               "masterSha256": "167670cc8413269bf13f1e1852f41d0b7253d376a5882e0947c8d8472b1e5085",
@@ -1229,7 +2107,7 @@
           "media": {
             "audio": {
               "src": "audio/s016.mp3",
-              "startMs": 238970,
+              "startMs": 414865,
               "scriptSha256": "af611a74f1005e2f13d6a933fb14b58bb625d5bd1e592126b6d2d2e4ab169800",
               "durationMs": 29380,
               "masterSha256": "91dadf3309743f84b6857937243c645dfbb53c46f34351b56f08a6400ede1670",
@@ -1362,7 +2240,7 @@
           "media": {
             "audio": {
               "src": "audio/s017.mp3",
-              "startMs": 268350,
+              "startMs": 444245,
               "scriptSha256": "f50fc60ac49dfd1e385d044cf374094cc368711f70cc99a805b8e296610ba4c7",
               "durationMs": 24980,
               "masterSha256": "fa86d35632e2999a732070c412eb7aeb72b55d690370c3ba8ce30826970c0042",
@@ -1495,7 +2373,7 @@
           "media": {
             "audio": {
               "src": "audio/s018.mp3",
-              "startMs": 293330,
+              "startMs": 469225,
               "scriptSha256": "57502d322104391b10b6fbfcb3220d41880b484808555c9a4f5dda47c689161e",
               "durationMs": 25555,
               "masterSha256": "3856189d78875152f314838d4db4baaeb33cf9b104598c215cae64cc9605532b",
@@ -1628,7 +2506,7 @@
           "media": {
             "audio": {
               "src": "audio/s019.mp3",
-              "startMs": 318885,
+              "startMs": 494780,
               "scriptSha256": "418f228b2f95fd04c6ae4c40b91cf894c30b171015d921b5058dc138660ffb04",
               "durationMs": 27255,
               "masterSha256": "dd44b0d5bd2c62f6281d1e4d1021bbb28beee9135a1fce529295306b79e9e7a5",
@@ -1761,7 +2639,7 @@
           "media": {
             "audio": {
               "src": "audio/s020.mp3",
-              "startMs": 346140,
+              "startMs": 522035,
               "scriptSha256": "b6d24407182b1b0bfe6f130678bd1a0c2ec65916209e7b9f29cabd6af574eea2",
               "durationMs": 26555,
               "masterSha256": "a40b65a5a7033d363bd746533116f71487dd30a4ff1cbe20463166351e6a7cb6",
@@ -1894,7 +2772,7 @@
           "media": {
             "audio": {
               "src": "audio/s021.mp3",
-              "startMs": 372695,
+              "startMs": 548590,
               "scriptSha256": "0e4540fb5eed7f1b94efac9781b88d578a785290e7bcb50ec5a31f45f133518a",
               "durationMs": 25655,
               "masterSha256": "6f0ff8e889607abbef1c3129390b6b0729ddf61f755ec7b44f2598db84d38fa3",
@@ -2027,7 +2905,7 @@
           "media": {
             "audio": {
               "src": "audio/s022.mp3",
-              "startMs": 398350,
+              "startMs": 574245,
               "scriptSha256": "c00ad9b835212ada787dff17c09c483f3c6746daa88aa06651a182b128084970",
               "durationMs": 26580,
               "masterSha256": "d61227895192c870345b97c5195827a2b087956465abc50beea4320d812ec6da",
@@ -2160,7 +3038,7 @@
           "media": {
             "audio": {
               "src": "audio/s023.mp3",
-              "startMs": 424930,
+              "startMs": 600825,
               "scriptSha256": "dfc66a664e0a2a2ddaa14b7624d034235baa3c1755b16be4ef2f970738513e7c",
               "durationMs": 26080,
               "masterSha256": "d3cb64b199266b98746030b72905e64c0a8c9008eff1ae7d99ea5d870432cd3f",
@@ -2293,7 +3171,7 @@
           "media": {
             "audio": {
               "src": "audio/s024.mp3",
-              "startMs": 451010,
+              "startMs": 626905,
               "scriptSha256": "6c29c465538f65432882c16af5de70021e0ba672e573a52fd8ed64450678cfb5",
               "durationMs": 26280,
               "masterSha256": "e9917fffa7b939a36a4f8b70c7f2d1afc9da32f845ffb72db711890a8cfc2278",
@@ -2426,7 +3304,7 @@
           "media": {
             "audio": {
               "src": "audio/s025.mp3",
-              "startMs": 477290,
+              "startMs": 653185,
               "scriptSha256": "0aa6d865a40906035bc0ee5393652a3f0870d7d97e352c3a4c6e578ef768e341",
               "durationMs": 27080,
               "masterSha256": "7a2497ac0b6c9bdf091b09c033fd64238e6f59f6ea4ee19aac6bd39ff17cfc7d",
@@ -2559,7 +3437,7 @@
           "media": {
             "audio": {
               "src": "audio/s026.mp3",
-              "startMs": 504370,
+              "startMs": 680265,
               "scriptSha256": "85f5fb10f11c234c61b8799ddc8df9cf17ca6d5ae91e05930ba299d5238dd297",
               "durationMs": 27880,
               "masterSha256": "1bb6c2b3c2baafef4635aee6fdac5a4a2b602c405ee44ae18489cc9350864c37",
@@ -2692,7 +3570,7 @@
           "media": {
             "audio": {
               "src": "audio/s027.mp3",
-              "startMs": 532250,
+              "startMs": 708145,
               "scriptSha256": "52be3e1264481fd4fe0d42ce29e3a747f3e0d90c35e4f2c2cf7dd3687fe33692",
               "durationMs": 26380,
               "masterSha256": "72ce8570005a0325d04d2d64c243e1af8923b1ccac611cfe10dc232c9a7c1010",
@@ -2825,7 +3703,7 @@
           "media": {
             "audio": {
               "src": "audio/s028.mp3",
-              "startMs": 558630,
+              "startMs": 734525,
               "scriptSha256": "8df66f5573c5f5d02e30b3e3cf1bdfe7d02329d665431e8f3a9f9ccccbf535de",
               "durationMs": 25630,
               "masterSha256": "d495441054782389765172cd2019f8141ac623c51bb09a7deb9b004f4af06f9a",
@@ -2958,7 +3836,7 @@
           "media": {
             "audio": {
               "src": "audio/s029.mp3",
-              "startMs": 584260,
+              "startMs": 760155,
               "scriptSha256": "72ec6aa07aab3f590c199697b17aa51dbd7c58ec13b0874d6850355ae1b0919f",
               "durationMs": 30055,
               "masterSha256": "e030c54f3bde9e957e4eeb6b3070d63cb3e50e2e20a9019242a84022faeafaa5",
@@ -3091,7 +3969,7 @@
           "media": {
             "audio": {
               "src": "audio/s030.mp3",
-              "startMs": 614315,
+              "startMs": 790210,
               "scriptSha256": "2ea83e18760219e1957868521ff105b4aa64daeaaa59b150e401c030d030e382",
               "durationMs": 26580,
               "masterSha256": "ffaae836cde7a818284945ff5a0f39ef5c310f3537c7e40b2df5e7361128bd98",
@@ -3224,7 +4102,7 @@
           "media": {
             "audio": {
               "src": "audio/s031.mp3",
-              "startMs": 640895,
+              "startMs": 816790,
               "scriptSha256": "52a0333959a629b7bb5874e17bcdeeb607f0e3d1f9e42b81e848ebfe84497700",
               "durationMs": 27755,
               "masterSha256": "8c5f6f2f1809095648abf26e8ef1ebbc01533fa1df756c9d8f211a3326fd8d27",
@@ -3398,7 +4276,7 @@
           "media": {
             "audio": {
               "src": "audio/s032.mp3",
-              "startMs": 668650,
+              "startMs": 844545,
               "scriptSha256": "1e918653f122e403001119f233b53469671e810695da3c9e20b242b76d1fe4bc",
               "durationMs": 117400,
               "masterSha256": "0f06de73ce25ec2f5c4385e562bd6d35992fbccbac8d56f6d23f49e71d0a3467",
@@ -3746,7 +4624,7 @@
           "media": {
             "audio": {
               "src": "audio/s035.mp3",
-              "startMs": 786050,
+              "startMs": 961945,
               "scriptSha256": "ef2ffde77397d2775d315a9ba7fee4db2487a588827cc015d040222ce7c34c77",
               "durationMs": 99100,
               "masterSha256": "bb3093f98d508c7df6698a28087b37422397424455d12d516e46d14709460bde",
@@ -4095,7 +4973,7 @@
           "media": {
             "audio": {
               "src": "audio/s038.mp3",
-              "startMs": 885150,
+              "startMs": 1061045,
               "scriptSha256": "8b24178d9218d2aa184072534bea2ad89da60ca0b085213496b7f22fb9ded48b",
               "durationMs": 107785,
               "masterSha256": "dae2655303bf202b8f8051b6e4e7b071f7a23a6bc89d024fce614a36a7086836",
@@ -4445,7 +5323,7 @@
           "media": {
             "audio": {
               "src": "audio/s041.mp3",
-              "startMs": 992935,
+              "startMs": 1168830,
               "scriptSha256": "9ccf468419e14828be4364d0250a2235adc22ca1586b71cbf160a4571adcb1ba",
               "durationMs": 110475,
               "masterSha256": "6c53da04dcf011bdaf683f845f916d3b00f9c298f9685583af69eab237362498",
@@ -4785,7 +5663,7 @@
           "media": {
             "audio": {
               "src": "audio/s044.mp3",
-              "startMs": 1103410,
+              "startMs": 1279305,
               "scriptSha256": "3ba6432181e2a56be25866182f39728747bbc113ee3a4e4f9fc36ac75f8565cc",
               "durationMs": 94775,
               "masterSha256": "a8016c6e1ecfb8c726b5866b5f17c1faf15e91d64495f6c8af7e490851b23a7c",
@@ -5134,7 +6012,7 @@
           "media": {
             "audio": {
               "src": "audio/s047.mp3",
-              "startMs": 1198185,
+              "startMs": 1374080,
               "scriptSha256": "4cbf0bb9e3e1ad2166fe3f0ed9b902654321db472e0c8408a045d57af47f7035",
               "durationMs": 99585,
               "masterSha256": "74c0503de7fe32e1c866206e5b3da536c7f8158daf675d96fc9137164fbc0151",
@@ -5483,7 +6361,7 @@
           "media": {
             "audio": {
               "src": "audio/s050.mp3",
-              "startMs": 1297770,
+              "startMs": 1473665,
               "scriptSha256": "64a54eb4d70646b40ccef8886643bf8b57e41b830198ae200ed6436cd99b775b",
               "durationMs": 101525,
               "masterSha256": "697afb66952c87181170f8c275dea42fd0d3678fb78bca1884a5807e887ffa2c",
@@ -5831,7 +6709,7 @@
           "media": {
             "audio": {
               "src": "audio/s053.mp3",
-              "startMs": 1399295,
+              "startMs": 1575190,
               "scriptSha256": "592c5f98dd7bb76d859451c921d24119f0831f6de82bf9e046e0069f5e7a3843",
               "durationMs": 105410,
               "masterSha256": "7b2f37959986f10be8fbeb157e9f4608a79c56d05345fa0de2bf1cf32d99ed1b",
@@ -6189,7 +7067,7 @@
           "media": {
             "audio": {
               "src": "audio/s056.mp3",
-              "startMs": 1504705,
+              "startMs": 1680600,
               "scriptSha256": "37d065849d6143d373665d3264ae973c0236827c52b9fcc98d234b3071846c23",
               "durationMs": 104485,
               "masterSha256": "25c660320ecedb9ee57ee817895d706c0a3bcfb4bcea281e57102479e3608ed4",
@@ -6547,7 +7425,7 @@
           "media": {
             "audio": {
               "src": "audio/s059.mp3",
-              "startMs": 1609190,
+              "startMs": 1785085,
               "scriptSha256": "10bd9c2151224ffa60d52518000a64a89216ce83f18969a7acfe14ac407de668",
               "durationMs": 105160,
               "masterSha256": "3bd73191b060e5f950018ba422afab804de2ae7e19e022b83c4a8197d11c5e03",
@@ -6896,7 +7774,7 @@
           "media": {
             "audio": {
               "src": "audio/s062.mp3",
-              "startMs": 1714350,
+              "startMs": 1890245,
               "scriptSha256": "de75bfdf8246d858157bcb1564fc6cca9f3b6f1e8de251a94a1a08f2c6904e09",
               "durationMs": 104200,
               "masterSha256": "90c6fae39bd3e24b96e0e29f77a03150b3a69a37a7f4ce32afdfffa6a6a685c3",
@@ -7341,7 +8219,7 @@
           "media": {
             "audio": {
               "src": "audio/s065.mp3",
-              "startMs": 1818550,
+              "startMs": 1994445,
               "scriptSha256": "ea8f672bd0b9a91ff3d1c195693921bcca98fde8e984b8ddaba163b15a6a2ba9",
               "durationMs": 106385,
               "masterSha256": "1b721b014dfc177b6ffb2b9924c6e7b8acb7a13dbc229138e9936c2863848dab",
@@ -7795,7 +8673,7 @@
           "media": {
             "audio": {
               "src": "audio/s068.mp3",
-              "startMs": 1924935,
+              "startMs": 2100830,
               "scriptSha256": "4ae756ea1825cf8ee86e06fea503fe08896b55cd1fe074c8acc7c5db1303c197",
               "durationMs": 107860,
               "masterSha256": "1cf6c77e322928f839e7f3a24197c96afdfe3f146aa3b6e57db0250a0192b1e7",
@@ -8228,7 +9106,7 @@
           "media": {
             "audio": {
               "src": "audio/s071.mp3",
-              "startMs": 2032795,
+              "startMs": 2208690,
               "scriptSha256": "9228bfd88ddcb4edb72ac56f068e1166d6cd130925737b5b2ebf46a4d1c8b553",
               "durationMs": 106980,
               "masterSha256": "445084afc39decba16d13e79ba563d6fd550aa137810c7b93f32af7816e1c245",
@@ -8540,7 +9418,7 @@
           "media": {
             "audio": {
               "src": "audio/s074.mp3",
-              "startMs": 2139775,
+              "startMs": 2315670,
               "scriptSha256": "942718372b3d35c6276a6be0748f967c677663ad8736c5697560f5be37a34a98",
               "durationMs": 98980,
               "masterSha256": "b7ecf0bb3973c0a646b0b7368aafb335548c0f626b01b72573c6d6911df365de",
@@ -8843,7 +9721,7 @@
           "media": {
             "audio": {
               "src": "audio/s077.mp3",
-              "startMs": 2238755,
+              "startMs": 2414650,
               "scriptSha256": "6b4eabdb6d60ce483fc5f2e98e4196ba58bbd9961a721922aacc34e685417269",
               "durationMs": 95880,
               "masterSha256": "655048f1f37c9f68cd170141dc10b29e313c89f9b3a577abe4300ce57e79fd4f",
@@ -9146,7 +10024,7 @@
           "media": {
             "audio": {
               "src": "audio/s080.mp3",
-              "startMs": 2334635,
+              "startMs": 2510530,
               "scriptSha256": "aa67af9a9a7838a841f749257ed0d08f577584b3edabe2aa1b5e86b0daf570ee",
               "durationMs": 99830,
               "masterSha256": "f6b226b327a46958047a4ada8b068f281164715dbd7881cc4c00540f48dae214",
@@ -9449,7 +10327,7 @@
           "media": {
             "audio": {
               "src": "audio/s083.mp3",
-              "startMs": 2434465,
+              "startMs": 2610360,
               "scriptSha256": "2559ae2f88db8ff54d39e3843f027e7a522847e8069c1371dd3018115308d569",
               "durationMs": 99580,
               "masterSha256": "4e20c07e4dfe59a95109f5d19ddbad5ce9eac654dc55dd55d9946caba8508729",
@@ -9752,7 +10630,7 @@
           "media": {
             "audio": {
               "src": "audio/s086.mp3",
-              "startMs": 2534045,
+              "startMs": 2709940,
               "scriptSha256": "275d006de8bf3626671b959f26d42b5e23d152de31a43e51c6f2b52443731bba",
               "durationMs": 97180,
               "masterSha256": "10e8d98f95421146f0854fd00cd3c1a17f1a318073a8472fee78756d97990ace",
@@ -10055,7 +10933,7 @@
           "media": {
             "audio": {
               "src": "audio/s089.mp3",
-              "startMs": 2631225,
+              "startMs": 2807120,
               "scriptSha256": "a7bc61b6ae2ebf609262b7c5a58a8cf91c5eab1bb116f1c5f570a15399b0f3f8",
               "durationMs": 107380,
               "masterSha256": "f1c2e7e6eeb5939a11335e853a2262d526f300ae1e50517d296d00cc0c688f6c",
@@ -10358,7 +11236,7 @@
           "media": {
             "audio": {
               "src": "audio/s092.mp3",
-              "startMs": 2738605,
+              "startMs": 2914500,
               "scriptSha256": "db0082b44fa69070217b2132ea1314baaaf3c890b93a1e282fccf9f5c8ea7287",
               "durationMs": 88805,
               "masterSha256": "f8f023406beb24d3a3e3d115f992dfa954f43e9e61cba96378ae3997fb1b4f14",
@@ -10755,7 +11633,7 @@
           "media": {
             "audio": {
               "src": "audio/s095.mp3",
-              "startMs": 2827410,
+              "startMs": 3003305,
               "scriptSha256": "c80770e742bdc36baa7cdedd8871b2c4f6dec1e72b50c26409e7b1c9a1419c4f",
               "durationMs": 101930,
               "masterSha256": "0ce314338f0017cdd13dd75f0dae6c3780f379c403142c2aba289d241055ca66",
@@ -11153,7 +12031,7 @@
           "media": {
             "audio": {
               "src": "audio/s098.mp3",
-              "startMs": 2929340,
+              "startMs": 3105235,
               "scriptSha256": "28669e1449fdb9da6c965f61a30926845a801ab7cad1cfc764963f55ae22119e",
               "durationMs": 93330,
               "masterSha256": "808b56a430a296e87e948ba21d5b6cf1c97d3aeea09bc783fa36df468999590d",
@@ -11520,9 +12398,9 @@
   "media": {
     "audio": {
       "src": "audio/exam.mp3",
-      "durationMs": 3022670,
-      "masterSha256": "b817cc8e827c37be30dfcd889a62cbd2645364530ce93467c6af33852587a30a",
-      "sha256": "856a0a2ed1635999842e13d2883f336b515ae1487b4433a5a1901c72f60b76c6"
+      "durationMs": 3198565,
+      "masterSha256": "7a3c5f70b0db754f60c1d3e111dd1ffbf9a21acaf687f1c73f07319e65819dae",
+      "sha256": "2aeb41ffebfc91c74317b6d760baa68568877bf98f185aa911b19f8d4f78cdb2"
     },
     "production": {
       "model": "onnx-community/Kokoro-82M-v1.0-ONNX",
