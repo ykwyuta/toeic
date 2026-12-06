@@ -5,7 +5,8 @@
   const EXAMS = {
     m01: { label: '第1回', title: 'リーディング模擬試験 第1回（100問）', url: './r1/exam.json', mode: 'reading-mock-01' },
     m02: { label: '第2回', title: 'リーディング模擬試験 第2回（100問）', url: './m02/r1/exam.json', mode: 'reading-mock-02' },
-    m03: { label: '第3回', title: 'リーディング模擬試験 第3回（100問）', url: './m03/r1/exam.json', mode: 'reading-mock-03' }
+    m03: { label: '第3回', title: 'リーディング模擬試験 第3回（100問）', url: './m03/r1/exam.json', mode: 'reading-mock-03' },
+    m04: { label: '第4回', title: 'リーディング模擬試験 第4回（100問）', url: './m04/r1/exam.json', mode: 'reading-mock-04' }
   };
   const paramExam = new URLSearchParams(location.search).get('exam');
   const examKey = EXAMS[paramExam] ? paramExam : 'm01';

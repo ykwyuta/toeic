@@ -1,0 +1,170 @@
+@32|社内セキュリティカードの再発行
+: m|Good morning. I'm Daniel Park from the accounting department. I think I left my employee access badge at a client's office yesterday, so I need to get a replacement.|おはようございます。経理部のダニエル・パークです。昨日、取引先のオフィスに社員証の入館カードを置き忘れてしまったようなので、再発行をお願いしたいのですが。
+: f|No problem, Mr. Park. First, I'll deactivate your old card right away so no one else can use it to enter the building.|承知しました、パークさん。まず、他の人が建物に入るのに使えないよう、古いカードを今すぐ無効化しますね。
+: m|Thanks, I appreciate that. How long will it take to issue a new one?|ありがとうございます、助かります。新しいカードの発行にはどれくらいかかりますか。
+: f|Only about ten minutes. Please fill out this short replacement form at the counter, and I'll print your new badge using the photo we already have on file.|10分ほどです。カウンターでこの簡単な再発行申請書にご記入いただければ、登録済みの写真を使って新しいカードを印刷します。
+: m|Great, I'll fill this out right now.|分かりました、今すぐ記入します。
+? 32|目的|easy|t1|Why is the man speaking to the woman?|男性はなぜ女性に話しかけていますか。
++ To request a replacement access badge.|入館カードの再発行を依頼するため。|取引先に社員証の入館カードを置き忘れたため、再発行が必要だと冒頭で述べています。
+- To register a visitor from a client's office.|取引先からの来客を登録するため。|取引先のオフィスに忘れたという話であり、来客登録ではありません。
+- To report a broken security gate.|故障したセキュリティゲートを報告するため。|ゲートの故障についての言及はありません。
+- To update his department contact information.|部署の連絡先情報を更新するため。|経理部所属と名乗っていますが、連絡先の更新が目的ではありません。
+% access badge=入館カード|replacement=再発行品・交換品|accounting department=経理部
+? 33|詳細|medium|t2|What will the woman do first?|女性は最初に何をしますか。
++ Cancel the man's lost card.|男性が紛失したカードを無効にする。|他の人が建物に入れないよう、まず古いカードを今すぐ無効化する（deactivate your old card right away）と述べています。
+- Call the client's office to check for the card.|取引先に電話してカードを確認する。|取引先へ連絡するという発言はありません。
+- Take a new photograph of the man.|男性の新しい写真を撮る。|すでに登録済みの写真を使うため、新しく撮影する必要はありません。
+- Contact the head of the accounting department.|経理部長に連絡する。|上司への連絡についての言及はありません。
+% deactivate=無効化する|right away=今すぐ|issue=発行する
+? 34|依頼内容|medium|t4|What does the woman ask the man to do?|女性は男性に何をするよう頼んでいますか。
++ Complete a replacement form.|再発行申請書に記入する。|カウンターで簡単な再発行申請書に記入する（fill out this short replacement form）よう頼んでいます。
+- Pay a ten-dollar replacement fee.|10ドルの再発行手数料を支払う。|手数料についての言及はありません。
+- Return to the desk later in the afternoon.|午後の遅い時間に窓口へ戻る。|10分ほどで発行できるため、午後に戻る必要はありません。
+- Show a driver's license.|運転免許証を提示する。|身分証の提示は求められていません。
+% fill out=（書類に）記入する|on file=ファイルに保存されて・登録されて|counter=カウンター・窓口
+@35|フィットネスクラブの会員プラン変更
+: g|Welcome to Cedar Ridge Fitness. How can I help you today?|シダーリッジ・フィットネスへようこそ。本日はどのようなご用件でしょうか。
+: b|Hi, I'm currently on the weekday-only membership, but my work schedule just changed, so I can only come in on Saturdays and Sundays now. I'd like to upgrade to the all-access plan.|こんにちは。現在、平日限定の会員プランに入っているのですが、仕事の予定が変わってしまい、土日しか来られなくなりました。全日利用プランにアップグレードしたいのですが。
+: g|Certainly. The all-access plan is fifteen dollars more per month than your current plan, and it also includes weekend yoga and cycling classes at no extra charge.|かしこまりました。全日利用プランは現在のプランより月額15ドル高くなりますが、週末のヨガやサイクリングのクラスも追加料金なしでご利用いただけます。
+: b|That sounds great. Can I start using the new plan this weekend?|それはいいですね。今週末から新しいプランを使い始められますか。
+: g|Membership changes take effect on the first of next month, which is next Wednesday. However, I can give you a complimentary guest pass for this weekend.|プラン変更は来月1日、つまり来週の水曜日から適用されます。ただ、今週末用に無料のゲストパスをお渡しできますよ。
+? 35|場所|easy|t1|Where most likely are the speakers?|話し手たちはどこにいる可能性が最も高いですか。
++ At a fitness center.|フィットネスクラブ。|女性が Cedar Ridge Fitness へようこそと挨拶し、会員プランやヨガ・サイクリングのクラスについて話しています。
+- At a community college.|地域の短期大学。|クラスの話は出ますが、フィットネスクラブの運動プログラムです。
+- At a sporting goods store.|スポーツ用品店。|用品の販売ではなく、施設利用の会員プランについて話しています。
+- At a medical clinic.|診療所。|医療や診察に関する言及はありません。
+% membership=会員資格・会員プラン|upgrade=アップグレードする|all-access=全日利用可能な・全施設利用可能な
+? 36|理由|easy|t2|Why does the man want to change his membership plan?|男性はなぜ会員プランを変更したいのですか。
++ His work hours have changed.|勤務スケジュールが変わった。|仕事の予定が変わったため、土日しか通えなくなったと説明しています。
+- He wants to reduce his monthly expenses.|毎月の出費を減らしたい。|月額15ドル高いプランへのアップグレードなので、節約ではありません。
+- He is moving to a different neighborhood.|別の地域に引っ越す予定である。|引っ越しについての言及はありません。
+- He was recommended by a friend to join.|友人に入会を勧められた。|すでに入会しており、プランの変更を希望しています。
+% weekday-only=平日限定の|at no extra charge=追加料金なしで|work schedule=勤務予定
+? 37|詳細・時間|medium|t5|When will the man's new membership plan take effect?|男性の新しい会員プランはいつから適用されますか。
++ On the first day of next month.|来月の1日。|プラン変更は来月1日、来週の水曜日から適用される（take effect on the first of next month）と女性が説明しています。
+- Immediately today.|今日すぐに。|即日ではなく来月1日からで、今週末はゲストパスを使います。
+- This Saturday morning.|今週土曜日の朝。|今週末は無料ゲストパスで対応し、正式な適用は来月1日です。
+- At the end of next month.|来月の末。|月末ではなく、来月の1日です。
+% take effect=効力を発する・適用される|complimentary=無料の|guest pass=ゲストパス
+@38|展示会ブースの設営準備〔3人〕
+: f|Let's check on our supplies for the Midwest Tech Expo. Did the display banners and product brochures arrive at the hotel?|ミッドウエスト・テック・エキスポの備品を確認しましょう。展示用バナーと製品パンフレットはホテルに届きましたか。
+: m|The banners are already in the storage room, but I just tracked the brochure boxes. They're still delayed at the regional distribution hub because of heavy traffic.|バナーはもう倉庫に入っていますが、パンフレットの箱を追跡したところ、激しい渋滞のせいでまだ地域の配送拠点で足止めされています。
+: g|The expo opens tomorrow morning at nine. Do you think a local print shop could print five hundred copies by tonight?|展示会は明日の朝9時に開場します。地元の印刷店で今夜までに500部印刷してもらえるでしょうか。
+: m|That's a tall order.|それはかなり無理な注文ですね。
+: g|Still, it's worth trying. I'll call a twenty-four-hour print shop near the convention center right now and see what they can do.|それでも試す価値はあります。コンベンションセンター近くの24時間営業の印刷店に今すぐ電話して、対応できるか聞いてみます。
+: f|Good idea. Meanwhile, I'll start setting up the display banners in our booth.|いい考えね。その間に、私はブースで展示用バナーの設営を始めます。
+? 38|問題|easy|t2|What problem does the man report?|男性はどのような問題を報告していますか。
++ Some printed materials have been delayed.|印刷物の一部が遅れている。|製品パンフレットの箱が渋滞のため地域の配送拠点で足止めされている（still delayed）と報告しています。
+- The display banners were damaged in transit.|展示用バナーが輸送中に破損した。|バナーはすでに倉庫に届いており、破損の報告はありません。
+- The hotel lost their booth reservation.|ホテルがブースの予約を紛失した。|予約の紛失についての言及はありません。
+- The expo opening time was moved earlier.|展示会の開場時間が早まった。|明朝9時開場という事実は述べられますが、時間変更の話ではありません。
+% brochure=パンフレット|distribution hub=配送拠点|in transit=輸送中に
+? 39|発言意図|hard|t3,t4|What does the man mean when he says, “That's a tall order”?|男性が「それはかなり無理な注文ですね」と言うとき、どういう意味ですか。
++ Getting the brochures printed by tonight will be very difficult.|今夜までにパンフレットを印刷してもらうのは非常に難しいだろう。|今夜までに500部印刷できるかという質問に対し、達成するのが非常に難しい要求であることを示しています。
+- Five hundred copies will not be enough for the expo.|500部では展示会に足りないだろう。|部数の不足ではなく、短時間での印刷の難しさを述べています。
+- The local print shop charges too much money.|地元の印刷店は料金が高すぎる。|料金についての言及はありません。
+- The display banners are too large for the booth.|展示用バナーはブースに対して大きすぎる。|バナーのサイズではなく、パンフレット印刷の依頼についての返答です。
+% a tall order=無理な注文・達成が難しい要求|worth trying=試す価値がある|convention center=コンベンションセンター
+? 40|次の行動|medium|t5|What will the second woman do next?|2人目の女性は次に何をしますか。
++ Contact a nearby printing business.|近くの印刷業者に連絡する。|コンベンションセンター近くの24時間営業の印刷店に今すぐ電話して対応可能か確認すると言っています。
+- Drive to the regional distribution hub.|地域の配送拠点へ車で向かう。|配送拠点へ取りに行くとは言していません。
+- Set up the display banners in the booth.|ブースで展示用バナーを設営する。|バナーの設営をするのは1人目の女性です。
+- Ask the hotel staff for extra tables.|ホテルのスタッフに追加のテーブルを頼む。|テーブルについての言及はありません。
+% meanwhile=その間に|set up=設営する・設置する|booth=ブース
+@41|オフィス家具の配送日程調整
+: g|Hello, this is Elena Vance at Northstar Architecture. We placed an order for twelve ergonomic desk chairs, and the delivery is currently scheduled for Thursday morning.|もしもし、ノーススター建築事務所のエレナ・バンスです。人間工学に基づいたデスクチェアを12脚注文しており、現在の配送予定は木曜日の午前中になっています。
+: m|Yes, Ms. Vance, I see your order here. Is there an issue with the delivery time?|はい、バンス様、ご注文を確認いたしました。配送時間に何かご都合の悪い点がございますか。
+: g|Unfortunately, our main hallway is being repainted on Thursday, so the delivery crew won't be able to bring the chairs through. Could we move the delivery to Friday instead?|あいにく木曜日にメインの廊下の塗り替え作業が入っており、配送スタッフの方が椅子を運び込めないのです。配送を金曜日に変更していただけますか。
+: m|Let me check our Friday route. We have an opening between one and three o'clock in the afternoon. Would that work for you?|金曜日の配送ルートを確認しますね。午後1時から3時の間に空きがあります。そちらでご都合はいかがでしょうか。
+: g|Friday afternoon is perfect. Just to confirm, does the service include assembling the chairs?|金曜日の午後で完璧です。念のため確認ですが、椅子の組み立て作業もサービスに含まれていますか。
+: m|Yes, our crew will assemble all twelve chairs and take away all the cardboard boxes when they're done.|はい、スタッフが12脚すべて組み立てて、作業終了後に段ボール箱もすべて回収いたします。
+? 41|目的|easy|t1,t3|Why is the woman calling?|女性はなぜ電話をしていますか。
++ To reschedule a furniture delivery.|家具の配送日程を変更するため。|木曜午前に予定されているデスクチェア12脚の配送を金曜日に変更したいと依頼しています。
+- To increase the number of chairs in an order.|注文する椅子の数を増やすため。|12脚のままで、数量の変更ではありません。
+- To complain about damaged office furniture.|破損したオフィス家具について苦情を言うため。|まだ配送されておらず、破損の苦情ではありません。
+- To request a refund for a canceled order.|キャンセルした注文の返金を求めるため。|注文のキャンセルではなく、日程の変更です。
+% ergonomic=人間工学に基づいた|reschedule=日程を変更する|delivery crew=配送スタッフ
+? 42|理由|medium|t3|Why can the delivery not take place on Thursday?|なぜ木曜日に配送を行えませんか。
++ A hallway in the office is being painted.|オフィスの廊下が塗り替え中である。|木曜日にメインの廊下の塗り替え作業があり、椅子を運び込めないと説明しています。
+- The office will be closed for a holiday.|オフィスが祝日で休業している。|休業ではなく、塗装作業が行われています。
+- The woman will be away on a business trip.|女性が出張で不在である。|出張についての言及はありません。
+- The building elevator is under repair.|建物のエレベーターが修理中である。|エレベーターではなく、メイン廊下の塗装作業が理由です。
+% hallway=廊下|repaint=塗り替える|opening=空き（時間・枠）
+? 43|詳細|medium|t6|What does the man say the delivery crew will do?|男性は配送スタッフが何をすると言っていますか。
++ Assemble the chairs and remove the packaging.|椅子を組み立てて梱包材を回収する。|12脚すべて組み立てて、段ボール箱もすべて持ち帰る（take away all the cardboard boxes）と述べています。
+- Deliver the chairs to the loading dock only.|荷積み場までのみ椅子を運ぶ。|組み立てまで行うため、荷積み場渡しだけではありません。
+- Call the woman thirty minutes before arriving.|到着30分前に女性へ電話する。|事前連絡についての言及はありません。
+- Remove the office's old desk chairs.|オフィスの古いデスクチェアを回収する。|回収するのは古い椅子ではなく、段ボール箱です。
+% assemble=組み立てる|take away=持ち帰る・回収する|cardboard box=段ボール箱
+@44|図書館の自習室予約システム導入
+: b|Clara, I heard the new online reservation system for our study rooms is almost ready to launch. How is testing going?|クララ、自習室の新しいオンライン予約システムがもうすぐ稼働すると聞いたよ。テストの調子はどう？
+: f|It's going really smoothly. We're launching it next Monday, and I'm relieved—using that paper sign-up sheet at the front desk caused so many double bookings.|とても順調よ。来週の月曜日に稼働開始するの。フロントの紙の記入表を使っていたせいで二重予約がすごく多かったから、ほっとしているわ。
+: b|Definitely. Do you think regular patrons will have trouble adjusting to the new system?|間違いないね。常連の利用者さんたちは新しいシステムに慣れるのに苦労するかな。
+: f|Some might at first. We've already printed instruction signs to put next to each study room, and I'm going to post a short video tutorial on the library's homepage this afternoon.|最初は戸惑う人もいるかもしれないわ。各自習室の横に貼る案内表示はもう印刷したし、今日の午後に図書館のホームページに短い解説動画を載せるつもりよ。
+: b|That'll be very helpful. I'll make sure the front-desk staff know how to walk patrons through the booking page.|それはすごく助かるね。受付スタッフにも、予約ページの操作を利用者に案内できるように伝えておくよ。
+? 44|話題|easy|t1,t2|What are the speakers mainly discussing?|話し手たちは主に何について話していますか。
++ A new system for booking study rooms.|自習室を予約するための新しいシステム。|来週月曜日に稼働する自習室のオンライン予約システムと、利用者への案内方法について話しています。
+- Renovating the library's front desk.|図書館の受付カウンターの改装。|改装についての言及はありません。
+- Extending the library's evening hours.|図書館の夜間開館時間の延長。|開館時間については触れていません。
+- Hiring additional front-desk staff.|受付スタッフの増員。|スタッフに操作案内を周知する話は出ますが、採用の話ではありません。
+% reservation system=予約システム|launch=開始する・立ち上げる|patron=（図書館などの）利用者
+? 45|問題・理由|medium|t2|What problem did the old sign-up process cause?|従来の予約方法ではどのような問題が起きていましたか。
++ Rooms were sometimes reserved twice.|部屋が二重に予約されることがあった。|紙の記入表を使っていたせいで多くの二重予約（double bookings）が発生していたと女性が述べています。
+- Patrons often lost their library cards.|利用者が図書カードをよく紛失した。|図書カードについての言及はありません。
+- Study rooms were left unlocked overnight.|自習室が一晩中施錠されずに放置された。|施錠の問題は出てきません。
+- The library Web site frequently crashed.|図書館のウェブサイトが頻繁に停止した。|ウェブサイトはこれからオンライン予約を導入する段階です。
+% sign-up sheet=記入表・申込用紙|double booking=二重予約|relieved=ほっとした
+? 46|次の行動|medium|t4|What does the woman say she will do this afternoon?|女性は今日の午後に何をすると言っていますか。
++ Post a video guide on the library Web site.|図書館のウェブサイトに解説動画を掲載する。|今日の午後に図書館のホームページに短い解説動画（a short video tutorial）を載せると述べています。
+- Print instruction signs for the rooms.|部屋用の案内表示を印刷する。|案内表示はすでに印刷済み（already printed）です。
+- Train the front-desk staff on the system.|受付スタッフにシステムの研修を行う。|受付スタッフへの周知を担当するのは男性です。
+- Test the reservation software again.|予約ソフトをもう一度テストする。|テストは順調で、再テストの予定は述べていません。
+% adjust to=～に慣れる・適応する|video tutorial=解説動画|walk someone through=（手順を）丁寧に説明する
+@47|ケータリングの最終確認〔3人〕
+: g|Let's do a quick check on Thursday's client appreciation dinner. We have sixty confirmed guests, and five of them requested gluten-free meals.|木曜日の顧客感謝ディナーについて手短に確認しましょう。出席確定は60名で、そのうち5名がグルテンフリーの食事を希望しています。
+: b|I spoke with the caterer this morning. They've already noted the five gluten-free meals, and they'll deliver the main dishes and dessert trays at five-thirty.|今朝、ケータリング業者と話しました。グルテンフリーの食事5名分はすでに記録済みで、メイン料理とデザートのトレイは5時半に配達してくれます。
+: f|Great. What about serving tables for the buffet line? Do we need to rent extra ones from the venue?|よかったです。ビュッフェ用の配膳テーブルはどうですか。会場から追加で借りる必要がありますか。
+: b|We're covered on that front. The banquet hall manager confirmed they have six long tables ready for us.|その点は大丈夫です。宴会場の責任者が、長机を6台用意してあると確認してくれました。
+: g|Perfect. I'll e-mail the final guest count to the caterer before noon so they can finalize the order.|完璧ですね。注文を最終確定してもらえるよう、正午までに最終的な出席人数をケータリング業者にメールしておきます。
+? 47|詳細|easy|t1|What special request did five guests make?|5名の招待客はどのような特別な要望を出しましたか。
++ Gluten-free meals.|グルテンフリーの食事。|出席確定60名のうち5名がグルテンフリーの食事を希望した（requested gluten-free meals）と1人目の女性が述べています。
+- Early check-in at the venue.|会場への早めの入場。|早めの入場についての要望はありません。
+- Reserved parking spaces.|予約済みの駐車スペース。|駐車場についての言及はありません。
+- Vegetarian dessert trays.|ベジタリアン向けのデザートトレイ。|デザートトレイの配達は話題に出ますが、ベジタリアン指定ではありません。
+% client appreciation dinner=顧客感謝ディナー|caterer=ケータリング業者|gluten-free=グルテンフリーの
+? 48|発言意図|hard|t3,t4|What does the man mean when he says, “We're covered on that front”?|男性が「その点は大丈夫です」と言うとき、どういう意味ですか。
++ They already have enough serving tables.|配膳用のテーブルはすでに十分確保されている。|追加でテーブルを借りる必要があるかという質問に対し、宴会場が長机を6台用意してあるので問題ないという意味で述べています。
+- The tables have already been covered with cloths.|テーブルにはすでにクロスが掛けられている。|テーブルクロスの話ではなく、テーブルの確保ができているという意味の慣用表現です。
+- The venue will waive the rental fee.|会場がレンタル料を免除してくれる。|料金の免除については述べていません。
+- The caterer will bring extra chairs.|ケータリング業者が予備の椅子を持ってくる。|椅子ではなく、会場側が用意する配膳テーブルの話です。
+% be covered=（準備・手配が）万全である・カバーされている|on that front=その点に関して|banquet hall=宴会場
+? 49|次の行動|medium|t5|What will the first woman do before noon?|1人目の女性は正午までに何をしますか。
++ Send the final guest count to the caterer.|最終的な出席人数をケータリング業者に送る。|注文を確定させるため、正午までに最終人数を業者へメールする（e-mail the final guest count）と述べています。
+- Meet with the banquet hall manager.|宴会場の責任者と面談する。|宴会場の責任者と確認を済ませたのは男性です。
+- Pick up the dessert trays.|デザートのトレイを受け取りに行く。|デザートは業者が5時半に配達します。
+- Confirm the guest list with the second woman.|2人目の女性と招待客リストを確認する。|60名の確定人数はすでに把握しています。
+% guest count=出席人数|finalize=最終確定する|buffet line=ビュッフェの列・配膳ライン
+@50|自転車修理店でのメンテナンス
+: f|Hi, I'm hoping you can take a look at my commuter bike. The brakes have been squeaking loudly all week, and shifting gears feels really stiff.|こんにちは、通勤用の自転車を見ていただきたいのですが。今週ずっとブレーキが大きな音できしんでいて、ギアの切り替えもすごく硬いんです。
+: m|Sure, let me put it up on the stand. Hmm, yes—the front and rear brake pads are pretty worn down, so we should definitely replace those. As for the gears, the chain just needs a thorough cleaning and some fresh lubricant.|もちろんです、スタンドに載せてみますね。うーん、そうですね、前後のブレーキパッドがかなりすり減っているので、確実に交換したほうがいいですね。ギアについては、チェーンを徹底的に掃除して新しい潤滑油をさせば大丈夫です。
+: f|That's a relief—I was worried the whole gear cable was broken. How long will the repair take? I use this bike to get to work every day.|ほっとしました、ギアケーブル全体が壊れているのかと心配していたんです。修理にはどれくらいかかりますか。毎日通勤にこの自転車を使っているので。
+: m|It's a pretty quick job. If you leave it with us now, it'll be ready by five o'clock this afternoon. I'll send you a text message as soon as it's finished.|かなりすぐ終わる作業ですよ。今お預けいただければ、今日の午後5時までには仕上がります。終わり次第、テキストメッセージをお送りしますね。
+: f|Sounds great. I'll come back right after work.|助かります。仕事終わりにすぐ取りに来ます。
+? 50|問題|easy|t1|Why did the woman bring her bicycle to the shop?|女性はなぜ自転車を店に持ち込みましたか。
++ The brakes are noisy and the gears are stiff.|ブレーキから音が出てギアが硬い。|ブレーキが大きな音できしみ、ギアの切り替えが非常に硬い（squeaking loudly ... feels really stiff）と説明しています。
+- One of the tires has a flat.|タイヤの1つがパンクしている。|タイヤのパンクについての言及はありません。
+- The bicycle chain fell off during her commute.|通勤中に自転車のチェーンが外れた。|チェーンは清掃と注油が必要ですが、外れたとは言っていません。
+- She wants to buy a new commuter bike.|新しい通勤用自転車を購入したい。|購入ではなく、現在の自転車の修理・点検です。
+% commuter bike=通勤用自転車|squeak=きしむ・キーキー鳴る|stiff=硬い・動きが鈍い
+? 51|詳細|medium|t2|What does the man say needs to be replaced?|男性は何を交換する必要があると言っていますか。
++ The brake pads.|ブレーキパッド。|前後のブレーキパッドがかなりすり減っているため交換すべきだ（should definitely replace those）と述べています。
+- The gear cable.|ギアケーブル。|女性は壊れているかと心配しましたが、チェーンの清掃と注油だけで済むため交換不要です。
+- The bicycle chain.|自転車のチェーン。|チェーンは交換ではなく、清掃と潤滑油の塗布で対応します。
+- The handlebars.|ハンドルバー。|ハンドルについての言及はありません。
+% worn down=すり減った|thorough=徹底的な|lubricant=潤滑油
+? 52|詳細|medium|t4|How will the man notify the woman when the repair is complete?|男性は修理が終わったとき、どのように女性に知らせますか。
++ By sending a text message.|テキストメッセージを送ることで。|作業が終わり次第、テキストメッセージを送る（send you a text message）と述べています。
+- By calling her office.|彼女の職場に電話することで。|電話ではなくテキストメッセージです。
+- By sending an e-mail.|メールを送ることで。|メールについての言及はありません。
+- By leaving a voicemail.|留守番電話を残すことで。|留守番電話ではなくテキストメッセージです。
+% relief=安心・安堵|as soon as=～するとすぐに|text message=テキストメッセージ

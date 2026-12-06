@@ -1,0 +1,110 @@
+@71|自転車修理店からの留守番電話
+: m|Hello, Ms. Sato. This is Liam calling from Pinecrest Bike Works. I'm calling to let you know that we've replaced the brake cables on your commuter bicycle and finished the full tune-up.|もしもし、佐藤様。パインクレスト自転車工房のリアムです。通勤用自転車のブレーキケーブルの交換と全体の点検整備が完了しましたのでご連絡いたしました。
+: m|While inspecting the rear wheel, our mechanic noticed that the tire tread is quite worn down. We've set aside a compatible replacement tire in case you'd like us to install it before you ride home.|後輪を点検していたところ、整備士がタイヤの溝がかなりすり減っていることに気づきました。お帰りの前に交換をご希望の場合に備えて、適合する交換用タイヤを取り置いております。
+: m|We're open until six-thirty this evening and reopen at nine tomorrow morning. Please call us back at 555-0193 if you'd like us to mount the new tire today, since the installation takes about twenty minutes. Thanks!|本日は夕方6時30分まで営業しており、明日は朝9時に開店いたします。取り付けに20分ほどかかりますので、本日中の交換をご希望でしたら555-0193まで折り返しお電話ください。よろしくお願いいたします。
+? 71|目的|easy|t1|Why is the speaker calling?|話し手は何のために電話をしていますか。
++ To notify a customer that a repair is finished.|修理が完了したことを顧客に知らせるため。|通勤用自転車のブレーキケーブル交換と全体の点検整備が終わったことを伝える電話です。
+- To confirm a bicycle rental reservation.|自転車レンタルの予約を確認するため。|レンタルではなく、預かっている通勤用自転車の修理完了連絡です。
+- To report a delay in a parts delivery.|部品の配送遅延を報告するため。|交換用タイヤはすでに店に取り置いてあり、配送遅延の話は出ていません。
+- To advertise a seasonal sale on bikes.|自転車の季節セールを宣伝するため。|セールの案内ではなく、個別の修理完了と追加交換の提案です。
+% commuter bicycle=通勤用自転車|tune-up=点検整備|replace=交換する
+? 72|詳細|medium|t2|What did the mechanic notice during the inspection?|点検中に整備士は何に気づきましたか。
++ The rear tire is heavily worn.|後輪のタイヤが大きくすり減っていること。|後輪を点検した際、タイヤの溝がかなりすり減っていることに気づいたと述べています。
+- The front light is not working.|前照灯が点かないこと。|ライトや照明についての言及はありません。
+- The bicycle frame has a crack.|自転車のフレームにひびがあること。|フレームの損傷ではなく、後輪タイヤの摩耗について述べています。
+- The chain needs to be oiled.|チェーンに油を差す必要があること。|チェーンについての言及はありません。
+% inspect=点検する|tread=タイヤの溝・接地面|compatible=適合する・互換性のある
+? 73|依頼内容|easy|t3|Why does the speaker ask the listener to call back?|話し手はなぜ聞き手に折り返し電話をするよう頼んでいますか。
++ To confirm whether to install a new tire today.|新しいタイヤを今日取り付けるかどうか確認するため。|取り付けに20分ほどかかるため、本日中の交換を希望するなら折り返し電話してほしいと頼んでいます。
+- To schedule a delivery to her home.|自宅への配送を予約するため。|自宅配送の話はなく、本人が乗って帰る前提で話しています。
+- To provide a credit card number.|クレジットカード番号を伝えるため。|支払い方法やカード番号についての言及はありません。
+- To request a different pickup time tomorrow.|明日の別の受け取り時間を希望するため。|明日の開店時間は案内していますが、受け取り時間の変更連絡を求めているわけではありません。
+% mount=取り付ける|installation=取り付け作業|reopen=再開店する
+@74|植物園の館内アナウンス
+: f|Attention, visitors, and welcome to Fernwood Botanical Conservatory. Our afternoon orchid care demonstration will begin in fifteen minutes in the Sunroom Pavilion, located right next to the koi pond.|ご来園の皆さまにお知らせいたします。ファーンウッド植物園へようこそ。午後のランの手入れ実演は、コイの池のすぐ横にあるサンルーム・パビリオンにて15分後に開始いたします。
+: f|Please note that the Tropical Dome is temporarily closed until two o'clock while our maintenance staff adjusts the misting system. All other greenhouses and outdoor walking trails remain open as usual.|なお、トロピカルドームは設備スタッフがミスト装置を調整しているため、午後2時まで一時閉鎖しております。その他の温室および屋外の散策路は通常どおりご利用いただけます。
+: f|Before you leave today, be sure to visit the gift shop near the main exit, where all herb seed packets are discounted by fifteen percent today. Thank you for spending your afternoon with us.|本日お帰りの際は、正面出口近くのギフトショップにもぜひお立ち寄りください。本日はすべてのハーブの種袋が15％割引となっております。ご来園ありがとうございます。
+? 74|場所|easy|t1|Where is this announcement most likely being made?|このアナウンスはどこで行われていると考えられますか。
++ At a botanical garden.|植物園。|ファーンウッド植物園への歓迎の挨拶をし、ランの実演や温室・散策路について案内しています。
+- At a natural history museum.|自然史博物館。|展示室や化石ではなく、温室やハーブの種を扱う植物園です。
+- At a public aquarium.|公立水族館。|コイの池に触れていますが、植物園内の目印として挙げているだけです。
+- At a neighborhood farmers' market.|地域のファーマーズマーケット。|ハーブの種袋の割引はギフトショップの案内であり、市場ではありません。
+% conservatory=植物園・温室|orchid=ラン（花）|pavilion=パビリオン・展示館
+? 75|詳細|medium|t2|Why is the Tropical Dome temporarily closed?|トロピカルドームが一時閉鎖されているのはなぜですか。
++ Staff are adjusting the misting system.|スタッフがミスト装置を調整しているため。|設備スタッフがミスト装置を調整しているため午後2時まで一時閉鎖していると説明しています。
+- A private tour is taking place inside.|中で貸切ツアーが行われているため。|貸切ツアーについての言及はありません。
+- New trees are being planted.|新しい木を植えているため。|植樹作業ではなく、ミスト装置の調整が理由です。
+- The glass roof is being cleaned.|ガラス屋根を清掃しているため。|清掃作業についての言及はありません。
+% temporarily=一時的に|maintenance staff=設備スタッフ|misting system=ミスト装置
+? 76|詳細|easy|t3|What is currently discounted at the gift shop?|現在ギフトショップで割引されているものは何ですか。
++ Packets of herb seeds.|ハーブの種の袋。|ギフトショップではすべてのハーブの種袋が本日15％割引であると案内しています。
+- Potted orchids.|鉢植えのラン。|ランは手入れ実演のテーマであり、割引対象とは述べられていません。
+- Gardening gloves.|園芸用手袋。|手袋についての言及はありません。
+- Guidebooks about the conservatory.|植物園のガイドブック。|ガイドブックについての言及はありません。
+% main exit=正面出口|seed packet=種の袋|discount=割引する
+@77|空港シャトルサービスのラジオ広告
+: b|Tired of paying steep airport parking fees or waiting in long taxi lines? Swiftway Airport Shuttle offers direct, door-to-door rides between downtown hotels and Westfield International Airport every thirty minutes.|高額な空港駐車場料金を払ったり、長いタクシーの列に並んだりするのにうんざりしていませんか。スウィフトウェイ空港シャトルは、中心街のホテルとウェストフィールド国際空港を結ぶ直通のドア・ツー・ドア送迎を30分おきに運行しています。
+: b|Our modern vans feature spacious luggage racks, complimentary Wi-Fi, and USB charging ports at every seat, so you can catch up on e-mail comfortably before your flight.|当社の最新バンには広々とした荷物棚、無料Wi-Fi、全席のUSB充電ポートが備わっており、フライト前に快適にメールの対応ができます。
+: b|Book a round-trip ticket through our mobile app at least twenty-four hours in advance and save ten dollars on your fare. Visit swiftwayshuttle.com today to view our pickup map and schedule.|モバイルアプリから24時間以上前に往復チケットをご予約いただくと、運賃が10ドル割引になります。本日swiftwayshuttle.comをご覧になり、乗車場所マップと時刻表をご確認ください。
+? 77|広告対象|easy|t1|What service is being advertised?|どのようなサービスが宣伝されていますか。
++ An airport shuttle service.|空港シャトルサービス。|スウィフトウェイ空港シャトルが中心街のホテルと空港を結ぶ直通送迎を提供していると宣伝しています。
+- A downtown parking garage.|中心街の立体駐車場。|高額な空港駐車場料金への不満に触れていますが、駐車場の広告ではありません。
+- A luxury hotel chain.|高級ホテルチェーン。|中心街のホテルは乗車・降車場所として言及されているだけです。
+- A luggage repair company.|スーツケース修理会社。|荷物棚の広さに触れていますが、修理サービスではありません。
+% steep=（料金が）高額な|door-to-door=戸口から戸口までの|downtown=中心街の
+? 78|詳細|medium|t2|What feature of the vans is mentioned?|バンの特徴として何が挙げられていますか。
++ Charging ports at every seat.|全席の充電ポート。|全席にUSB充電ポートがあり、無料Wi-Fiや広々とした荷物棚も備わっていると述べています。
+- Complimentary snacks and drinks.|無料の軽食と飲み物。|無料なのはWi-Fiであり、飲食物の提供は述べられていません。
+- Private reclining cabins.|個室のリクライニング空間。|個室やリクライニングについての言及はありません。
+- Bilingual tour commentary.|2か国語の観光案内。|観光案内ではなく空港送迎サービスです。
+% luggage rack=荷物棚|charging port=充電ポート|catch up on=（たまった仕事などを）片付ける
+? 79|特典|medium|t3|How can customers save ten dollars on their fare?|顧客はどうすれば運賃を10ドル節約できますか。
++ By booking a round-trip ticket early on the app.|アプリで往復チケットを早めに予約すること。|モバイルアプリから24時間以上前に往復チケットを予約すると10ドル割引になると説明しています。
+- By traveling with a group of four.|4人以上のグループで乗車すること。|グループ割引についての言及はありません。
+- By showing a hotel room key.|ホテルのルームキーを提示すること。|ルームキーの提示による割引は述べられていません。
+- By riding during early morning hours.|早朝の時間帯に乗車すること。|時間帯による割引ではなく、事前予約による割引です。
+% round-trip=往復の|fare=運賃|pickup map=乗車場所マップ
+@80|オフィス移転準備の社内連絡
+: g|Thanks for gathering, everyone. As you know, our department is moving to the fourth floor next Friday so we can work closer to the design team.|皆さん、お集まりいただきありがとうございます。ご存じのとおり、当部署はデザインチームと連携しやすくするため、来週の金曜日に4階へ移転します。
+: g|Facilities has already delivered color-coded moving crates to the supply alcove. I know everyone is busy wrapping up client reports, but Friday morning will be here before we know it. Please start packing any reference binders and desk supplies you don't need daily.|施設管理部門がすでに色分けされた引っ越し用コンテナを資材置き場に届けています。皆さん顧客向け報告書の仕上げで忙しいのは承知していますが、金曜日の朝はあっという間に来ます。毎日使わない資料バインダーや文房具から荷造りを始めてください。
+: g|Leave your desktop monitors and keyboards unplugged on your desk, because the IT crew will transport and reconnect all computer hardware over the weekend. Let me know if you need extra labels.|デスクトップモニターとキーボードはケーブルを抜いて机の上に置いたままにしてください。ITチームが週末にすべてのコンピューター機器を運んで再接続します。追加のラベルが必要な方はお知らせください。
+? 80|主題|easy|t1|What is the talk mainly about?|この話は主に何についてですか。
++ Preparing for an upcoming office move.|間近に迫ったオフィス移転の準備。|来週金曜日の4階への部署移転に向けた荷造りや機器の扱いについて説明しています。
+- Hiring new members for the design team.|デザインチームの新規採用。|デザインチームの近くに引っ越すとは述べていますが、採用の話ではありません。
+- Ordering new computer monitors.|新しいコンピューターモニターの発注。|既存のモニターをITチームが運ぶ話であり、新規発注ではありません。
+- Revising client report deadlines.|顧客向け報告書の締切変更。|報告書の仕上げで忙しいことに触れていますが、締切変更の連絡ではありません。
+% color-coded=色分けされた|crate=運搬用コンテナ|wrap up=仕上げる・終える
+? 81|発言意図|hard|t2|What does the speaker mean when she says, "Friday morning will be here before we know it"?|話し手が「金曜日の朝はあっという間に来ます」と言うとき、何を意図していますか。
++ Employees should begin packing soon.|従業員は早めに荷造りを始めるべきだ。|忙しくても移転当日まではすぐなので、毎日使わない物から荷造りを始めるよう促しています。
+- The moving date has been moved earlier.|移転日が前倒しされた。|移転日の変更ではなく、時間の経過が早いことを強調しています。
+- Friday's meeting has been canceled.|金曜日の会議が中止になった。|会議の中止についての言及はありません。
+- Client reports are due on Friday morning.|顧客向け報告書の締切が金曜日の朝である。|報告書の締切日ではなく、移転当日の金曜日の朝がすぐ来るという趣旨です。
+% before we know it=あっという間に|reference binder=資料バインダー|desk supplies=文房具・机上の備品
+? 82|詳細|medium|t3|Who will transport the computer monitors?|コンピューターモニターを運ぶのは誰ですか。
++ The IT crew.|ITチーム。|ITチームが週末にすべてのコンピューター機器を運んで再接続すると述べています。
+- The facilities department.|施設管理部門。|施設管理部門が行ったのは引っ越し用コンテナの配達です。
+- The design team.|デザインチーム。|デザインチームは4階にいる隣接部署であり、運搬担当ではありません。
+- Each individual employee.|各従業員。|従業員はケーブルを抜いて机に残すだけで、運搬はITチームが行います。
+% unplug=プラグを抜く|transport=運搬する|reconnect=再接続する
+@83|料理教室の開講挨拶
+: m|Good evening, everyone, and welcome to Hearthstone Culinary Studio. I'm Chef Kenji Morales, and tonight we'll be preparing three classic autumn soups from scratch.|皆さま、こんばんは。ハースストーン料理スタジオへようこそ。講師のケンジ・モラレスです。今夜は定番の秋スープ3種類を一から作っていきます。
+: m|Each workstation is stocked with pre-measured spices, fresh vegetables, and a printed recipe booklet that you're welcome to take home. Please tie back long hair and put on the aprons hanging beside your sink before we turn on the burners.|各調理台には計量済みのスパイス、新鮮な野菜、そしてお持ち帰りいただける印刷レシピ冊子が用意されています。コンロに火をつける前に、長い髪をまとめ、シンク横に掛かっているエプロンを着用してください。
+: m|Once our dishes finish simmering around eight o'clock, we'll gather at the long dining table in the next room to taste everything together. If anyone has a food allergy I haven't heard about yet, please let me know right now.|8時ごろに料理の煮込みが終わりましたら、隣の部屋の長いダイニングテーブルに集まって皆さんで試食します。まだ私に伝えていない食物アレルギーがある方は、今すぐお知らせください。
+? 83|話し手|easy|t1|Who most likely is the speaker?|話し手は誰だと考えられますか。
++ A cooking class instructor.|料理教室の講師。|ハースストーン料理スタジオのシェフとして自己紹介し、今夜作る3種類のスープについて案内しています。
+- A restaurant food critic.|レストランの料理評論家。|料理を評価するのではなく、参加者に調理を指導しています。
+- A grocery store manager.|食料品店の店長。|食材が調理台に用意されていると述べていますが、販売店の店長ではありません。
+- A kitchen appliance salesperson.|調理家電の販売員。|調理器具の販売ではなく、料理教室の進行をしています。
+% culinary=料理の・調理の|from scratch=最初から・一から|workstation=作業台・調理台
+? 84|依頼内容|medium|t2|What are participants asked to do before turning on the burners?|参加者はコンロに火をつける前に何をするよう求められていますか。
++ Put on their aprons.|エプロンを着用する。|コンロに火をつける前に、長い髪をまとめ、シンク横に掛かっているエプロンを着用するよう求めています。
+- Measure out the spices.|スパイスを計量する。|スパイスはあらかじめ計量済み（pre-measured）と述べています。
+- Wash the fresh vegetables.|新鮮な野菜を洗う。|野菜を洗う指示は出ていません。
+- Read the recipe booklet aloud.|レシピ冊子を音読する。|レシピ冊子は持ち帰り可能と案内されているだけで、音読の指示はありません。
+% pre-measured=あらかじめ計量された|apron=エプロン|burner=コンロのバーナー
+? 85|次の行動|easy|t3|What will the group do around eight o'clock?|グループは8時ごろに何をする予定ですか。
++ Taste the soups together.|みんなでスープを試食する。|8時ごろに煮込みが終わったら、隣の部屋の長いダイニングテーブルに集まって一緒に試食すると述べています。
+- Clean the workstations.|調理台を掃除する。|片付けや掃除の予定については触れていません。
+- Listen to a lecture on food allergies.|食物アレルギーについての講義を聞く。|アレルギーがある人は今すぐ知らせるよう求めているだけで、講義の予定はありません。
+- Choose recipes for next week's class.|来週のクラスのレシピを選ぶ。|来週のクラスについての言及はありません。
+% simmer=弱火で煮込む|food allergy=食物アレルギー|dining table=ダイニングテーブル

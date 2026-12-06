@@ -1,0 +1,1199 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m04-p7-s01",
+      "part": 7,
+      "setting": "テキストメッセージのやり取り。社内カフェテリアの新メニュー試食会に向け、地元ベーカリーからのパンの到着が遅れているため、受け取り対応と会場設営の分担を相談する。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Rachel Kim / Owen Gallagher / Mr. Silva（Harborview Bakery 店主）"
+        },
+        {
+          "type": "organization",
+          "value": "Harborview Bakery"
+        },
+        {
+          "type": "time",
+          "value": "11:02 A.M.–11:10 A.M. / 試食会開始 12:00 P.M. / 配送到着予定 11:30 A.M."
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s01-d1",
+          "type": "text-message-chain",
+          "segments": [
+            {
+              "id": "m04-p7-s01-d1-t1",
+              "speaker": "Rachel Kim",
+              "time": "11:02 A.M.",
+              "text": "Owen, Mr. Silva from Harborview Bakery just called. Their delivery van got stuck in highway traffic, so the bread trays won't reach our building until 11:30.",
+              "translationJa": "オーウェン、ハーバービュー・ベーカリーのシルバさんから今電話があったの。配送バンが高速道路の渋滞に巻き込まれて、パンのトレイがビルに着くのは11時半になるそうよ。"
+            },
+            {
+              "id": "m04-p7-s01-d1-t2",
+              "speaker": "Owen Gallagher",
+              "time": "11:04 A.M.",
+              "text": "That still gives us thirty minutes before the noon tasting event. Do you have time to meet the driver downstairs?",
+              "translationJa": "それなら正午の試食会までまだ30分あるね。下の階で運転手さんを迎える時間はある？"
+            },
+            {
+              "id": "m04-p7-s01-d1-t3",
+              "speaker": "Rachel Kim",
+              "time": "11:06 A.M.",
+              "text": "I still need to set out the ingredient cards and tasting cups in the cafeteria, so I'm a bit pressed for time.",
+              "translationJa": "まだカフェテリアに原材料カードと試食カップを並べないといけないから、ちょっと時間が厳しいの。"
+            },
+            {
+              "id": "m04-p7-s01-d1-t4",
+              "speaker": "Owen Gallagher",
+              "time": "11:08 A.M.",
+              "text": "No worries. I'll wait by the lobby entrance at 11:25 and bring the trays straight up to you.",
+              "translationJa": "気にしないで。11時25分にロビー入口で待って、トレイをそのまま君のところへ運ぶよ。"
+            },
+            {
+              "id": "m04-p7-s01-d1-t5",
+              "speaker": "Rachel Kim",
+              "time": "11:10 A.M.",
+              "text": "You're a lifesaver. I'll text you the bakery's invoice number just in case the driver asks for it.",
+              "translationJa": "本当に助かるわ。念のため運転手さんに聞かれたとき用に、ベーカリーの請求書番号を送っておくね。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q147",
+          "number": 147,
+          "stem": "Why is Ms. Kim texting Mr. Gallagher?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To cancel a cafeteria tasting event"
+            },
+            {
+              "id": "B",
+              "text": "To request extra ingredient cards"
+            },
+            {
+              "id": "C",
+              "text": "To confirm the bakery's phone number"
+            },
+            {
+              "id": "D",
+              "text": "To report a delayed bakery delivery"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s01-d1-t1",
+              "keyPoint": "Their delivery van got stuck in highway traffic, so the bread trays won't reach our building until 11:30."
+            }
+          ],
+          "explanationJa": "キムさんは最初のメッセージで、ハーバービュー・ベーカリーの配送バンが渋滞に巻き込まれ、パンの到着が11時半に遅れると伝えています。ベーカリーの配送遅延を報告するDが正解です。",
+          "translationJa": {
+            "text": "キムさんはなぜギャラガーさんにメッセージを送っていますか。",
+            "choices": {
+              "A": "カフェテリアの試食会を中止するため",
+              "B": "追加の原材料カードを求めるため",
+              "C": "ベーカリーの電話番号を確認するため",
+              "D": "ベーカリーの配送遅延を報告するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "正午の試食会に向けて準備を続けており、イベントを中止する話は出ていません。",
+            "B": "原材料カードを並べる作業があるとは述べていますが、追加のカードを依頼しているわけではありません。",
+            "C": "シルバさんからすでに電話がかかってきており、電話番号を確認するやり取りではありません。",
+            "D": "高速道路の渋滞でパンのトレイの到着が11時半に遅れることを伝えており、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "get stuck in traffic",
+              "meaningJa": "渋滞に巻き込まれる"
+            },
+            {
+              "term": "pressed for time",
+              "meaningJa": "時間に追われている・時間が厳しい"
+            },
+            {
+              "term": "lifesaver",
+              "meaningJa": "命の恩人・本当に助かる人"
+            },
+            {
+              "term": "invoice number",
+              "meaningJa": "請求書番号"
+            }
+          ]
+        },
+        {
+          "id": "m04-q148",
+          "number": 148,
+          "stem": "At 11:08 A.M., what does Mr. Gallagher offer to do?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Arrange the tasting cups in the cafeteria"
+            },
+            {
+              "id": "B",
+              "text": "Receive the bread trays at the lobby"
+            },
+            {
+              "id": "C",
+              "text": "Drive to the bakery to pick up the order"
+            },
+            {
+              "id": "D",
+              "text": "Pay the bakery invoice on Ms. Kim's behalf"
+            }
+          ],
+          "answerId": "B",
+          "skill": "意図",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s01-d1-t4",
+              "keyPoint": "I'll wait by the lobby entrance at 11:25 and bring the trays straight up to you."
+            }
+          ],
+          "explanationJa": "11時8分のメッセージで、ギャラガーさんは「11時25分にロビー入口で待って、トレイをそのまま運ぶ」と申し出ています。ロビーでパンのトレイを受け取るというBが正解です。",
+          "translationJa": {
+            "text": "午前11時8分に、ギャラガーさんは何をすることを申し出ていますか。",
+            "choices": {
+              "A": "カフェテリアに試食カップを並べること",
+              "B": "ロビーでパンのトレイを受け取ること",
+              "C": "ベーカリーまで車を走らせて注文品を受け取ること",
+              "D": "キムさんに代わってベーカリーの請求書を支払うこと"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "試食カップと原材料カードを並べるのはキムさんが担当する作業であり、ギャラガーさんの申し出ではありません。",
+            "B": "11時25分にロビー入口で待機し、届いたパンのトレイを運ぶと述べているため、正解です。",
+            "C": "配送バンがビルへ向かっている途中であり、自分からベーカリーへ取りに行くとは言っていません。",
+            "D": "請求書番号を送ると言ったのはキムさんであり、支払いを代行するという記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "set out",
+              "meaningJa": "並べる・配置する"
+            },
+            {
+              "term": "straight up",
+              "meaningJa": "まっすぐ上の階へ"
+            },
+            {
+              "term": "just in case",
+              "meaningJa": "念のため"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s02",
+      "part": 7,
+      "setting": "複合オフィスビルの掲示。地下駐車場の床面塗装工事に伴う一部区画の閉鎖と、代替駐車スペース・シャトルバスの案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Maplewood Business Park"
+        },
+        {
+          "type": "date",
+          "value": "Tuesday, May 19 through Thursday, May 21（再開：Friday, May 22 at 6:00 A.M.）"
+        },
+        {
+          "type": "detail",
+          "value": "地下駐車場B2レベルが床面塗装のため閉鎖。B1レベルは通常通り利用可能。代替としてNorth Lotを開放し、午前7時〜午後7時に10分間隔で無料シャトルバスを運行。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s02-d1",
+          "type": "notice",
+          "title": "Underground Garage Resurfacing — Maplewood Business Park",
+          "titleTranslationJa": "地下駐車場の床面補修工事のお知らせ — メープルウッド・ビジネスパーク",
+          "segments": [
+            {
+              "id": "m04-p7-s02-d1-p1",
+              "text": "Level B2 of the underground parking garage will be closed from Tuesday, May 19, through Thursday, May 21, for floor resurfacing and lane repainting. Level B2 will reopen on Friday, May 22, at 6:00 A.M.",
+              "translationJa": "床面補修および車線再塗装工事のため、地下駐車場のB2階は5月19日（火）から5月21日（木）まで閉鎖いたします。B2階は5月22日（金）午前6時に再開いたします。"
+            },
+            {
+              "id": "m04-p7-s02-d1-p2",
+              "text": "Level B1 will remain open, though spaces are expected to fill quickly during morning peak hours. Tenants who normally park on Level B2 are encouraged to use the North Lot across Oak Avenue.",
+              "translationJa": "B1階は引き続きご利用いただけますが、朝の混雑時間帯にはすぐに満車となる見込みです。普段B2階をご利用のテナント様は、オーク通りを挟んだ北駐車場のご利用をおすすめいたします。"
+            },
+            {
+              "id": "m04-p7-s02-d1-p3",
+              "text": "A complimentary shuttle will run between the North Lot and the main lobby every ten minutes from 7:00 A.M. to 7:00 P.M. Please display your regular parking permit on your dashboard.",
+              "translationJa": "午前7時から午後7時まで、北駐車場とメインロビーの間を無料シャトルが10分間隔で運行いたします。通常の駐車許可証をダッシュボードに掲示してください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q149",
+          "number": 149,
+          "stem": "What is the purpose of the notice?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To announce temporary parking restrictions"
+            },
+            {
+              "id": "B",
+              "text": "To introduce new monthly parking fees"
+            },
+            {
+              "id": "C",
+              "text": "To explain how to apply for a permit"
+            },
+            {
+              "id": "D",
+              "text": "To report a change in lobby hours"
+            }
+          ],
+          "answerId": "A",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s02-d1-p1",
+              "keyPoint": "Level B2 of the underground parking garage will be closed from Tuesday, May 19, through Thursday, May 21"
+            }
+          ],
+          "explanationJa": "この掲示は、床面補修工事のため地下駐車場B2階を5月19日から21日まで一時閉鎖することと代替駐車場を案内しています。一時的な駐車制限を知らせるAが正解です。",
+          "translationJa": {
+            "text": "この掲示の目的は何ですか。",
+            "choices": {
+              "A": "一時的な駐車制限を知らせること",
+              "B": "新しい月額駐車料金を導入すること",
+              "C": "許可証の申請方法を説明すること",
+              "D": "ロビーの営業時間の変更を報告すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "工事によるB2階の一時閉鎖と代替利用を周知する内容であり、正解です。",
+            "B": "駐車料金の新設や改定についての記述はなく、シャトルも無料（complimentary）です。",
+            "C": "通常の駐車許可証を掲示するよう求めていますが、新規申請の手順は書かれていません。",
+            "D": "午前7時〜午後7時はシャトルの運行時間であり、ロビーの営業時間変更ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "resurfacing",
+              "meaningJa": "舗装の張り替え・床面補修"
+            },
+            {
+              "term": "complimentary",
+              "meaningJa": "無料の・サービスの"
+            },
+            {
+              "term": "parking permit",
+              "meaningJa": "駐車許可証"
+            },
+            {
+              "term": "dashboard",
+              "meaningJa": "（車の）ダッシュボード"
+            }
+          ]
+        },
+        {
+          "id": "m04-q150",
+          "number": 150,
+          "stem": "What are tenants advised to do during the maintenance work?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Arrive at the building before 6:00 A.M."
+            },
+            {
+              "id": "B",
+              "text": "Request a temporary shuttle pass"
+            },
+            {
+              "id": "C",
+              "text": "Park in the North Lot and use the shuttle"
+            },
+            {
+              "id": "D",
+              "text": "Move their vehicles to Oak Avenue"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s02-d1-p2",
+              "keyPoint": "Tenants who normally park on Level B2 are encouraged to use the North Lot across Oak Avenue."
+            },
+            {
+              "ref": "m04-p7-s02-d1-p3",
+              "keyPoint": "A complimentary shuttle will run between the North Lot and the main lobby every ten minutes"
+            }
+          ],
+          "explanationJa": "第2段落で普段B2階を使うテナントに北駐車場（North Lot）の利用を勧め、第3段落で北駐車場とロビー間の無料シャトル運行を案内しています。したがってCが正解です。",
+          "translationJa": {
+            "text": "保守作業の間、テナントは何をするよう勧められていますか。",
+            "choices": {
+              "A": "午前6時前にビルに到着すること",
+              "B": "臨時のシャトル乗車券を申請すること",
+              "C": "北駐車場に停めてシャトルを利用すること",
+              "D": "車をオーク通りへ移動させること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "午前6時は5月22日にB2階が再開する時刻であり、工事中に到着すべき時刻ではありません。",
+            "B": "シャトルは無料で運行され、臨時の乗車券を申請する必要があるとは書かれていません。",
+            "C": "北駐車場の利用が推奨されており、メインロビーまでの無料シャトルが用意されているため正解です。",
+            "D": "オーク通りは北駐車場の位置を示す目印（across Oak Avenue）であり、路上駐車の指示ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "peak hours",
+              "meaningJa": "混雑時間帯・ピーク時"
+            },
+            {
+              "term": "tenant",
+              "meaningJa": "テナント・入居者"
+            },
+            {
+              "term": "encourage",
+              "meaningJa": "推奨する・促す"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s03",
+      "part": 7,
+      "setting": "地域密着型の自転車修理・メンテナンス専門店の広告。春季点検パッケージの内容、早期予約割引、自宅ピックアップサービスの案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Spoke & Gear Cycle Workshop"
+        },
+        {
+          "type": "price",
+          "value": "Spring Tune-Up Package $65 / 4月30日までの予約で15%割引 / 自宅ピックアップ往復 $15"
+        },
+        {
+          "type": "detail",
+          "value": "パッケージ内容：ブレーキ調整、ギア調整、タイヤ点検、チェーン注油。予約はウェブサイトまたは電話。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s03-d1",
+          "type": "advertisement",
+          "title": "Get Ready to Ride — Spoke & Gear Cycle Workshop",
+          "titleTranslationJa": "サイクリングの準備をしよう — スポーク＆ギア自転車工房",
+          "segments": [
+            {
+              "id": "m04-p7-s03-d1-p1",
+              "text": "Warm weather is here! Keep your bicycle running smoothly with our $65 Spring Tune-Up Package. Each service includes a full brake adjustment, gear calibration, tire inspection, and chain lubrication performed by certified mechanics.",
+              "translationJa": "暖かい季節がやってきました！65ドルの春季点検パッケージで、自転車を快適に走らせましょう。各サービスには、認定整備士によるブレーキの完全調整、ギア調整、タイヤ点検、チェーン注油が含まれます。"
+            },
+            {
+              "id": "m04-p7-s03-d1-p2",
+              "text": "Reserve your appointment online at www.spokeandgearworkshop.com before April 30 to receive 15 percent off the package price. Walk-in repairs are also welcome Tuesday through Sunday, from 9:00 A.M. to 6:00 P.M.",
+              "translationJa": "4月30日までにウェブサイト（www.spokeandgearworkshop.com）からご予約いただくと、パッケージ料金が15％割引になります。予約なしの持ち込み修理も火曜日から日曜日の午前9時から午後6時まで受け付けています。"
+            },
+            {
+              "id": "m04-p7-s03-d1-p3",
+              "text": "Too busy to drop off your bike? Add our round-trip home pickup and delivery service for just $15 within five miles of our shop.",
+              "translationJa": "自転車を持ち込むお時間がありませんか？当店から5マイル圏内であれば、わずか15ドルで往復の自宅集荷・配達サービスを追加できます。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q151",
+          "number": 151,
+          "stem": "What is included in the Spring Tune-Up Package?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Free round-trip home delivery"
+            },
+            {
+              "id": "B",
+              "text": "A brake adjustment and tire inspection"
+            },
+            {
+              "id": "C",
+              "text": "A replacement bicycle helmet"
+            },
+            {
+              "id": "D",
+              "text": "Complimentary tire replacement"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s03-d1-p1",
+              "keyPoint": "Each service includes a full brake adjustment, gear calibration, tire inspection, and chain lubrication"
+            }
+          ],
+          "explanationJa": "第1段落に、春季点検パッケージにはブレーキの完全調整、ギア調整、タイヤ点検、チェーン注油が含まれると明記されています。したがってBが正解です。",
+          "translationJa": {
+            "text": "春季点検パッケージには何が含まれていますか。",
+            "choices": {
+              "A": "無料の往復自宅配達",
+              "B": "ブレーキ調整とタイヤ点検",
+              "C": "交換用の自転車ヘルメット",
+              "D": "無料のタイヤ交換"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "自宅集荷・配達サービスは無料ではなく、15ドルの追加料金がかかります。",
+            "B": "第1段落の「a full brake adjustment ... tire inspection」と正確に一致しており、正解です。",
+            "C": "交換用の自転車ヘルメットに関する記載は広告内に一切ありません。",
+            "D": "含まれているのはタイヤ点検（tire inspection）であり、無料のタイヤ交換ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "tune-up",
+              "meaningJa": "点検・調整"
+            },
+            {
+              "term": "calibration",
+              "meaningJa": "較正・精密な調整"
+            },
+            {
+              "term": "lubrication",
+              "meaningJa": "注油・潤滑"
+            },
+            {
+              "term": "walk-in",
+              "meaningJa": "予約なしの来店・持ち込み"
+            }
+          ]
+        },
+        {
+          "id": "m04-q152",
+          "number": 152,
+          "stem": "How can customers receive a 15 percent discount?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "By bringing in two bicycles at once"
+            },
+            {
+              "id": "B",
+              "text": "By visiting the shop on a weekday"
+            },
+            {
+              "id": "C",
+              "text": "By paying for home pickup service"
+            },
+            {
+              "id": "D",
+              "text": "By booking online before April 30"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s03-d1-p2",
+              "keyPoint": "Reserve your appointment online at www.spokeandgearworkshop.com before April 30 to receive 15 percent off"
+            }
+          ],
+          "explanationJa": "第2段落に「4月30日までにウェブサイトから予約するとパッケージ料金が15％割引になる」と記載されています。したがってDが正解です。",
+          "translationJa": {
+            "text": "顧客はどうすれば15％割引を受けられますか。",
+            "choices": {
+              "A": "一度に2台の自転車を持ち込むこと",
+              "B": "平日に店舗を訪れること",
+              "C": "自宅集荷サービスの料金を支払うこと",
+              "D": "4月30日までにオンラインで予約すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "複数台の持ち込みによる割引についての記述はありません。",
+            "B": "営業日は火曜から日曜とありますが、平日来店による割引は記載されていません。",
+            "C": "自宅集荷サービスは15ドルのオプションであり、割引の条件ではありません。",
+            "D": "4月30日までにオンライン予約をすることで15％割引が適用されるため、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "certified mechanic",
+              "meaningJa": "認定整備士"
+            },
+            {
+              "term": "round-trip",
+              "meaningJa": "往復の"
+            },
+            {
+              "term": "drop off",
+              "meaningJa": "（品物を）預ける・持ち込む"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s04",
+      "part": 7,
+      "setting": "家具メーカーのカスタマーサービス担当者から顧客へのメール。注文されたダイニングテーブルの発送準備完了を知らせ、配送日時の指定リンクと搬入経路の確認を依頼する。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Priya Nair（Customer Support Lead, Alder & Oak Furnishings）/ Thomas Lindholm（顧客）"
+        },
+        {
+          "type": "detail",
+          "value": "注文番号 #AO-4821（Walnut Dining Table）。配送日時予約リンクから2時間枠を選択。搬入先の出入口・廊下の幅が32インチ以上あるか事前確認を依頼。"
+        },
+        {
+          "type": "date",
+          "value": "June 4（メール送信日）"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s04-d1",
+          "type": "email",
+          "header": "To: Thomas Lindholm <t.lindholm@clearmail.example>\nFrom: Priya Nair <support@alderandoak.example>\nDate: June 4\nSubject: Your Order #AO-4821 Is Ready for Delivery",
+          "headerTranslationJa": "宛先：トーマス・リンドホルム <t.lindholm@clearmail.example>\n差出人：プリヤ・ナイール <support@alderandoak.example>\n日付：6月4日\n件名：ご注文番号 #AO-4821 の配送準備が完了しました",
+          "segments": [
+            {
+              "id": "m04-p7-s04-d1-p1",
+              "text": "Dear Mr. Lindholm,\n\nWe are pleased to let you know that your handcrafted Walnut Dining Table (Order #AO-4821) has passed final inspection and is ready to leave our workshop.",
+              "translationJa": "リンドホルム様\n\nご注文いただいた手作りウォールナット製ダイニングテーブル（注文番号 #AO-4821）の最終検品が完了し、工房から出荷できる状態になりましたのでお知らせいたします。"
+            },
+            {
+              "id": "m04-p7-s04-d1-p2",
+              "text": "Please select a convenient two-hour delivery window using the scheduling link in your customer portal. Our team will bring the table inside, assemble the legs, and remove all packaging materials at no extra charge.",
+              "translationJa": "顧客ポータル内の日程予約リンクから、ご都合のよい2時間の配送枠をお選びください。弊社スタッフがテーブルを室内へ搬入し、脚を組み立てたうえ、梱包材もすべて追加料金なしで回収いたします。"
+            },
+            {
+              "id": "m04-p7-s04-d1-p3",
+              "text": "Before your delivery date, kindly verify that all doorways and hallways along the entry path are at least 32 inches wide. If your building requires a freight elevator reservation, please reply to this message with the details.",
+              "translationJa": "配送日までに、搬入経路にあるすべての出入口と廊下の幅が32インチ以上あることをご確認ください。建物で貨物用エレベーターの予約が必要な場合は、詳細を添えてこのメールにご返信ください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q153",
+          "number": 153,
+          "stem": "Why did Ms. Nair send this e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To apologize for a production delay"
+            },
+            {
+              "id": "B",
+              "text": "To request payment for assembly fees"
+            },
+            {
+              "id": "C",
+              "text": "To invite a customer to schedule a delivery"
+            },
+            {
+              "id": "D",
+              "text": "To confirm a freight elevator booking"
+            }
+          ],
+          "answerId": "C",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s04-d1-p1",
+              "keyPoint": "your handcrafted Walnut Dining Table (Order #AO-4821) has passed final inspection and is ready to leave our workshop."
+            },
+            {
+              "ref": "m04-p7-s04-d1-p2",
+              "keyPoint": "Please select a convenient two-hour delivery window using the scheduling link"
+            }
+          ],
+          "explanationJa": "ナイールさんはダイニングテーブルの発送準備が整ったことを伝え、顧客ポータルから希望の配送時間枠を選ぶよう案内しています。配送日程の設定を案内するCが正解です。",
+          "translationJa": {
+            "text": "ナイールさんはなぜこのメールを送りましたか。",
+            "choices": {
+              "A": "製造の遅れを謝罪するため",
+              "B": "組み立て料金の支払いを請求するため",
+              "C": "顧客に配送日程の予約を案内するため",
+              "D": "貨物用エレベーターの予約を確認するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "最終検品を通過して出荷準備が整ったと伝えており、製造遅延の謝罪ではありません。",
+            "B": "脚の組み立てと梱包材の回収は追加料金なし（at no extra charge）で行われます。",
+            "C": "出荷準備完了を知らせ、顧客ポータルから2時間の配送枠を選ぶよう案内しており、正解です。",
+            "D": "貨物用エレベーターの予約が必要な場合は返信してほしいと述べていますが、すでに予約確認をするメールではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "final inspection",
+              "meaningJa": "最終検品・最終検査"
+            },
+            {
+              "term": "delivery window",
+              "meaningJa": "配送時間枠"
+            },
+            {
+              "term": "at no extra charge",
+              "meaningJa": "追加料金なしで"
+            },
+            {
+              "term": "freight elevator",
+              "meaningJa": "貨物用エレベーター"
+            }
+          ]
+        },
+        {
+          "id": "m04-q154",
+          "number": 154,
+          "stem": "What is Mr. Lindholm asked to check before the delivery date?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The width of doorways and hallways"
+            },
+            {
+              "id": "B",
+              "text": "The condition of the packaging materials"
+            },
+            {
+              "id": "C",
+              "text": "The height of the dining room ceiling"
+            },
+            {
+              "id": "D",
+              "text": "The serial number on the customer portal"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s04-d1-p3",
+              "keyPoint": "kindly verify that all doorways and hallways along the entry path are at least 32 inches wide."
+            }
+          ],
+          "explanationJa": "第3段落に「配送日までに、搬入経路にあるすべての出入口と廊下の幅が32インチ以上あることを確認してください」とあります。したがってAが正解です。",
+          "translationJa": {
+            "text": "リンドホルムさんは配送日までに何を確認するよう求められていますか。",
+            "choices": {
+              "A": "出入口と廊下の幅",
+              "B": "梱包材の状態",
+              "C": "ダイニングルームの天井の高さ",
+              "D": "顧客ポータル上のシリアル番号"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "搬入経路の出入口と廊下の幅が32インチ以上あるか確認するよう求められており、正解です。",
+            "B": "梱包材は配送スタッフが回収すると書かれており、顧客が状態を確認する指示はありません。",
+            "C": "ダイニングルームの天井の高さについての言及はメール内にありません。",
+            "D": "顧客ポータルは配送枠を選ぶために使うもので、シリアル番号を確認する記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "verify",
+              "meaningJa": "確認する・確かめる"
+            },
+            {
+              "term": "entry path",
+              "meaningJa": "搬入経路・進入路"
+            },
+            {
+              "term": "packaging materials",
+              "meaningJa": "梱包材"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s05",
+      "part": 7,
+      "setting": "企業の財務部からの社内メモ。来月から導入される新しいオンライン経費精算システムの移行スケジュール、任意参加のQ&Aセッション、6月分の紙の領収書の提出締切を案内。文挿入問題を含む。",
+      "factSheet": [
+        {
+          "type": "person",
+          "value": "Martin Alvarez（Finance Manager）"
+        },
+        {
+          "type": "date",
+          "value": "メモ日付 June 22 / 新システム稼働日 July 1 / 6月分紙領収書の提出締切 July 10"
+        },
+        {
+          "type": "detail",
+          "value": "新システムClearLedgerへ移行。6月29日・30日に任意参加のオンラインQ&Aセッションを実施。参加できない人向けに社内イントラネットに短い解説動画を掲載。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s05-d1",
+          "type": "memo",
+          "header": "To: All Employees\nFrom: Martin Alvarez, Finance Manager\nDate: June 22\nSubject: Transition to ClearLedger Expense System",
+          "headerTranslationJa": "宛先：全従業員\n差出人：マーティン・アルバレス（財務マネージャー）\n日付：6月22日\n件名：経費精算システム「ClearLedger」への移行について",
+          "segments": [
+            {
+              "id": "m04-p7-s05-d1-p1",
+              "text": "Effective Wednesday, July 1, our company will move from paper reimbursement forms to ClearLedger, a digital expense reporting platform. — [1] — With this new system, employees can upload photos of receipts directly from a mobile device or computer.",
+              "translationJa": "7月1日（水）より、当社は紙の経費精算書からデジタル経費精算プラットフォーム「ClearLedger」へ移行します。— [1] — この新システムにより、従業員はモバイル端末やパソコンから直接領収書の写真をアップロードできるようになります。"
+            },
+            {
+              "id": "m04-p7-s05-d1-p2",
+              "text": "To help everyone get familiar with the interface, the finance team will host two optional live Q&A sessions on June 29 and June 30 at 2:00 P.M. — [2] — You will receive a calendar invitation with the meeting link later today. — [3] —",
+              "translationJa": "皆様に操作画面に慣れていただくため、財務チームは6月29日と30日の午後2時に任意参加のライブQ&Aセッションを2回開催します。— [2] — 会議リンク付きのカレンダー招待状は本日後半にお送りします。— [3] —"
+            },
+            {
+              "id": "m04-p7-s05-d1-p3",
+              "text": "Please note that all paper receipts for June business expenses must still be submitted to the finance office by Friday, July 10. — [4] — Any expenses incurred on or after July 1 should be entered through ClearLedger.",
+              "translationJa": "なお、6月分の業務経費に関する紙の領収書は、引き続き7月10日（金）までに財務室へ提出していただく必要があります。— [4] — 7月1日以降に発生した経費はすべてClearLedgerから入力してください。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q155",
+          "number": 155,
+          "stem": "What is the memo mainly about?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Revising company travel allowance limits"
+            },
+            {
+              "id": "B",
+              "text": "Switching to a digital expense reporting system"
+            },
+            {
+              "id": "C",
+              "text": "Updating the company intranet security policy"
+            },
+            {
+              "id": "D",
+              "text": "Relocating the finance department office"
+            }
+          ],
+          "answerId": "B",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s05-d1-p1",
+              "keyPoint": "Effective Wednesday, July 1, our company will move from paper reimbursement forms to ClearLedger, a digital expense reporting platform."
+            }
+          ],
+          "explanationJa": "件名「Transition to ClearLedger Expense System」および第1段落から、紙の精算書からデジタル経費精算システムへ移行することを知らせるメモであると分かります。したがってBが正解です。",
+          "translationJa": {
+            "text": "このメモは主に何についてですか。",
+            "choices": {
+              "A": "社内の出張手当の上限を改定すること",
+              "B": "デジタル経費精算システムへ切り替えること",
+              "C": "社内イントラネットのセキュリティ方針を更新すること",
+              "D": "財務部のオフィスを移転すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "出張手当の上限額を変更するという記述は本文中にありません。",
+            "B": "紙の精算書からデジタル経費精算プラットフォームClearLedgerへ移行する案内であり、正解です。",
+            "C": "セキュリティ方針の更新については一切触れられていません。",
+            "D": "財務室へ紙の領収書を提出するよう述べていますが、オフィスの移転話ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "reimbursement",
+              "meaningJa": "払い戻し・経費精算"
+            },
+            {
+              "term": "interface",
+              "meaningJa": "操作画面・インターフェース"
+            },
+            {
+              "term": "optional",
+              "meaningJa": "任意参加の・選択式の"
+            },
+            {
+              "term": "incur",
+              "meaningJa": "（費用などを）発生させる・負う"
+            }
+          ]
+        },
+        {
+          "id": "m04-q156",
+          "number": 156,
+          "stem": "What must employees submit by July 10?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Questions for the live Q&A sessions"
+            },
+            {
+              "id": "B",
+              "text": "Digital photos of July receipts"
+            },
+            {
+              "id": "C",
+              "text": "Sign-up forms for ClearLedger accounts"
+            },
+            {
+              "id": "D",
+              "text": "Paper receipts for June business expenses"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s05-d1-p3",
+              "keyPoint": "all paper receipts for June business expenses must still be submitted to the finance office by Friday, July 10."
+            }
+          ],
+          "explanationJa": "第3段落に「6月分の業務経費に関する紙の領収書は、7月10日（金）までに財務室へ提出しなければならない」と明記されています。したがってDが正解です。",
+          "translationJa": {
+            "text": "従業員は7月10日までに何を提出しなければなりませんか。",
+            "choices": {
+              "A": "ライブQ&Aセッション用の質問",
+              "B": "7月分の領収書のデジタル写真",
+              "C": "ClearLedgerアカウントの登録用紙",
+              "D": "6月分の業務経費の紙の領収書"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "Q&Aセッションは6月29日と30日に開催されるため、7月10日までに質問を提出するものではありません。",
+            "B": "7月1日以降の経費はClearLedgerから入力しますが、7月10日が締切なのは6月分の紙の領収書です。",
+            "C": "アカウント登録用紙を提出するという記載はメモの中にありません。",
+            "D": "第3段落の「all paper receipts for June business expenses must still be submitted ... by Friday, July 10」と一致し、正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "submit",
+              "meaningJa": "提出する"
+            },
+            {
+              "term": "effective",
+              "meaningJa": "（日付から）発効して・有効になって"
+            },
+            {
+              "term": "calendar invitation",
+              "meaningJa": "カレンダー招待状"
+            }
+          ]
+        },
+        {
+          "id": "m04-q157",
+          "number": 157,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"A brief video tutorial is also posted on the company intranet for anyone who cannot attend.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "C",
+          "skill": "文挿入",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m04-p7-s05-d1-p2",
+              "keyPoint": "the finance team will host two optional live Q&A sessions on June 29 and June 30 at 2:00 P.M. — [2] — You will receive a calendar invitation with the meeting link later today. — [3] —"
+            }
+          ],
+          "explanationJa": "挿入文の「anyone who cannot attend（参加できない人）」は、第2段落で案内されたライブQ&Aセッションを指します。[2]に入れるとセッション開催とカレンダー招待状の案内が分断されますが、[3]に置くとライブQ&Aと招待状の説明を終えた後に不参加者向けの動画案内を自然に補足できます。したがってCが正解です。",
+          "translationJa": {
+            "text": "次の文は、[1]、[2]、[3]、[4]のどの位置に入れるのが最も適切ですか。\n「参加できない方のために、短い解説動画も社内イントラネットに掲載されています。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1]の時点ではまだQ&Aセッションへの言及がなく、cannot attend が何を指すのか分からないため不適切です。",
+            "B": "[2]に入れると、ライブQ&Aセッションの告知とその会議リンク付き招待状の説明の間に不参加者向け動画の話が割り込んでしまい不自然です。",
+            "C": "[3]はライブQ&Aセッションと招待状の説明が終わった直後であり、参加できない人向けの代替手段として解説動画を補足する位置として最も自然で正解です。",
+            "D": "[4]は6月分の紙の領収書と7月以降の経費入力ルールを説明する段落であり、Q&Aセッション不参加者向けの動画案内は文脈に合いません。"
+          },
+          "vocabulary": [
+            {
+              "term": "video tutorial",
+              "meaningJa": "解説動画・操作説明動画"
+            },
+            {
+              "term": "intranet",
+              "meaningJa": "社内イントラネット"
+            },
+            {
+              "term": "attend",
+              "meaningJa": "出席する・参加する"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s06",
+      "part": 7,
+      "setting": "植物園のWebページ。夏季の夜間ライトアップイベント「Twilight Botanical Walk」の開催日程、チケット料金・会員割引、園内カフェの延長営業と写真撮影ルールを案内。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Sunridge Botanical Gardens"
+        },
+        {
+          "type": "date",
+          "value": "8月の毎週金曜・土曜 6:30 P.M.–9:30 P.M."
+        },
+        {
+          "type": "price",
+          "value": "一般 $18 / 会員 $12 / 12歳未満無料"
+        },
+        {
+          "type": "detail",
+          "value": "Terrace Caféは午後9時まで延長営業。個人利用の写真撮影は可能だが、通路が狭いため三脚（tripods）の使用は禁止。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s06-d1",
+          "type": "webpage",
+          "title": "Twilight Botanical Walk — Sunridge Botanical Gardens",
+          "titleTranslationJa": "トワイライト植物園ウォーク — サンリッジ植物園",
+          "segments": [
+            {
+              "id": "m04-p7-s06-d1-p1",
+              "text": "Experience Sunridge Botanical Gardens after sunset! Every Friday and Saturday evening throughout August, our main conservatory and lakeside trails will be illuminated with warm lanterns from 6:30 P.M. to 9:30 P.M.",
+              "translationJa": "日没後のサンリッジ植物園を体験してみませんか！8月中の毎週金曜日と土曜日の夕方、午後6時30分から午後9時30分まで、大温室と湖畔の散策路が温かみのあるランタンでライトアップされます。"
+            },
+            {
+              "id": "m04-p7-s06-d1-p2",
+              "text": "Evening admission is $18 for general visitors and $12 for garden members. Children under twelve enter free when accompanied by an adult. Tickets may be purchased online in advance or at the south gate on the night of the event.",
+              "translationJa": "夜間入場料は一般18ドル、植物園会員は12ドルです。12歳未満のお子様は大人同伴で無料となります。チケットは事前にオンラインで購入するか、イベント当日の夜に南ゲートでお求めいただけます。"
+            },
+            {
+              "id": "m04-p7-s06-d1-p3",
+              "text": "The Terrace Café will stay open until 9:00 P.M., offering cold beverages and light desserts. Handheld cameras and smartphones are welcome for personal photography, but tripods are not permitted on the garden paths for visitor safety.",
+              "translationJa": "テラス・カフェは午後9時まで営業を延長し、冷たいお飲み物と軽いデザートをご提供いたします。個人利用のための手持ちカメラやスマートフォンでの撮影は歓迎いたしますが、来園者の安全のため、園内通路での三脚の使用は禁止されています。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q158",
+          "number": 158,
+          "stem": "When does the Twilight Botanical Walk take place?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "On Friday and Saturday evenings in August"
+            },
+            {
+              "id": "B",
+              "text": "Every evening during the summer season"
+            },
+            {
+              "id": "C",
+              "text": "On Sunday nights throughout August"
+            },
+            {
+              "id": "D",
+              "text": "Daily from 6:30 P.M. to 9:00 P.M."
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s06-d1-p1",
+              "keyPoint": "Every Friday and Saturday evening throughout August, our main conservatory and lakeside trails will be illuminated ... from 6:30 P.M. to 9:30 P.M."
+            }
+          ],
+          "explanationJa": "第1段落に「8月中の毎週金曜日と土曜日の夕方、午後6時30分から午後9時30分まで開催される」と明記されています。したがってAが正解です。",
+          "translationJa": {
+            "text": "トワイライト植物園ウォークはいつ開催されますか。",
+            "choices": {
+              "A": "8月の毎週金曜日と土曜日の夕方",
+              "B": "夏季の毎晩",
+              "C": "8月中の毎週日曜日の夜",
+              "D": "毎日午後6時30分から午後9時まで"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "第1段落の「Every Friday and Saturday evening throughout August」と正確に一致しており、正解です。",
+            "B": "開催されるのは8月の金・土曜の夜のみであり、夏季の毎晩ではありません。",
+            "C": "開催日は金曜日と土曜日であり、日曜日の夜は開催日として挙げられていません。",
+            "D": "毎日ではなく金・土曜のみで、終了時刻も午後9時ではなく午後9時30分です。"
+          },
+          "vocabulary": [
+            {
+              "term": "conservatory",
+              "meaningJa": "温室・植物温室"
+            },
+            {
+              "term": "illuminate",
+              "meaningJa": "照らす・ライトアップする"
+            },
+            {
+              "term": "accompanied by",
+              "meaningJa": "〜に同伴されて"
+            }
+          ]
+        },
+        {
+          "id": "m04-q159",
+          "number": 159,
+          "stem": "What benefit is offered to garden members?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Complimentary desserts at the café"
+            },
+            {
+              "id": "B",
+              "text": "Early entry to the main conservatory"
+            },
+            {
+              "id": "C",
+              "text": "Reduced admission prices for evening tickets"
+            },
+            {
+              "id": "D",
+              "text": "Reserved parking near the south gate"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s06-d1-p2",
+              "keyPoint": "Evening admission is $18 for general visitors and $12 for garden members."
+            }
+          ],
+          "explanationJa": "第2段落に「夜間入場料は一般18ドル、植物園会員は12ドル」と記載されており、会員には割引料金が適用されます。したがってCが正解です。",
+          "translationJa": {
+            "text": "植物園会員にはどのような特典が提供されますか。",
+            "choices": {
+              "A": "カフェでの無料デザート",
+              "B": "大温室への早期入場",
+              "C": "夜間チケットの割引料金",
+              "D": "南ゲート付近の専用駐車場"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "テラス・カフェで軽いデザートが販売されるとはありますが、会員無料という記載はありません。",
+            "B": "会員向けの早期入場特典については言及されていません。",
+            "C": "一般18ドルに対して会員は12ドルで入場できるため、割引料金が提供されるCが正解です。",
+            "D": "南ゲートでは当日券を購入できるとありますが、会員専用駐車場の記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "admission",
+              "meaningJa": "入場料・入場"
+            },
+            {
+              "term": "in advance",
+              "meaningJa": "事前に・あらかじめ"
+            },
+            {
+              "term": "beverage",
+              "meaningJa": "飲み物・飲料"
+            }
+          ]
+        },
+        {
+          "id": "m04-q160",
+          "number": 160,
+          "stem": "What is stated about photography during the event?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Smartphones must be kept turned off."
+            },
+            {
+              "id": "B",
+              "text": "Tripods are not allowed on the paths."
+            },
+            {
+              "id": "C",
+              "text": "Commercial filming is free for members."
+            },
+            {
+              "id": "D",
+              "text": "Cameras are prohibited inside the café."
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s06-d1-p3",
+              "keyPoint": "tripods are not permitted on the garden paths for visitor safety."
+            }
+          ],
+          "explanationJa": "第3段落に「来園者の安全のため、園内通路での三脚（tripods）の使用は禁止されている」と明記されています。したがってBが正解です。",
+          "translationJa": {
+            "text": "イベント中の写真撮影について何が述べられていますか。",
+            "choices": {
+              "A": "スマートフォンの電源は切っておかなければならない。",
+              "B": "通路での三脚の使用は許可されていない。",
+              "C": "会員は商業撮影が無料である。",
+              "D": "カフェ内でのカメラ使用は禁止されている。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "スマートフォンでの個人撮影は歓迎される（welcome）と明記されており、本文と逆の内容です。",
+            "B": "第3段落の「tripods are not permitted on the garden paths」を言い換えた表現であり、正解です。",
+            "C": "歓迎されるのは個人利用（personal photography）であり、商業撮影が無料という記載はありません。",
+            "D": "カフェ内でのカメラ禁止についての記述は本文中にありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "handheld",
+              "meaningJa": "手持ちの・携帯用の"
+            },
+            {
+              "term": "tripod",
+              "meaningJa": "三脚"
+            },
+            {
+              "term": "permitted",
+              "meaningJa": "許可された"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

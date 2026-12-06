@@ -1,0 +1,2187 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m04-p7-s11",
+      "part": 7,
+      "setting": "商業印刷会社の法人向け印刷パッケージ料金表（Webページ）と、自然史博物館の展示カタログ印刷に関する問い合わせメール（2文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Alder Press Solutions / Brookside Natural History Museum"
+        },
+        {
+          "type": "person",
+          "value": "Naomi Lindqvist（Publications Coordinator, Brookside Natural History Museum）"
+        },
+        {
+          "type": "date",
+          "value": "September 4（メール送信日）/ September 8（最終データ入稿予定）/ September 22（納品希望期限）/ September 25（展示開幕日）"
+        },
+        {
+          "type": "amount",
+          "value": "Standard Booklet $4.50（200部〜）/ Gallery Edition $7.20（150部〜）/ Collector Hardcover $14.00（100部〜）、300部以上で15%割引、特急納品+$180、工場から20km以内は無料配達、希望350部・距離12km"
+        },
+        {
+          "type": "rule",
+          "value": "製造開始の2営業日前までに校正承認が必要。特急納品は通常より2営業日短縮。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s11-d1",
+          "type": "webpage",
+          "title": "Alder Press Solutions — Publication Print Packages",
+          "titleTranslationJa": "アルダー・プレス・ソリューションズ — 出版物印刷パッケージ",
+          "table": {
+            "columns": [
+              "Package",
+              "Minimum Copies",
+              "Unit Price",
+              "Paper Finish",
+              "Turnaround Time"
+            ],
+            "columnsJa": [
+              "パッケージ",
+              "最低部数",
+              "単価",
+              "用紙仕上げ",
+              "標準納期"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m04-p7-s11-d1-r1",
+              "cells": [
+                "Standard Booklet",
+                "200",
+                "$4.50",
+                "Uncoated matte",
+                "5 business days"
+              ],
+              "text": "Standard Booklet | 200 | $4.50 | Uncoated matte | 5 business days",
+              "translationJa": "スタンダード・ブックレット｜200部｜4.50ドル｜非塗工マット｜5営業日"
+            },
+            {
+              "id": "m04-p7-s11-d1-r2",
+              "cells": [
+                "Gallery Edition",
+                "150",
+                "$7.20",
+                "Satin silk",
+                "7 business days"
+              ],
+              "text": "Gallery Edition | 150 | $7.20 | Satin silk | 7 business days",
+              "translationJa": "ギャラリー・エディション｜150部｜7.20ドル｜サテンシルク｜7営業日"
+            },
+            {
+              "id": "m04-p7-s11-d1-r3",
+              "cells": [
+                "Collector Hardcover",
+                "100",
+                "$14.00",
+                "Glossy heavy stock",
+                "12 business days"
+              ],
+              "text": "Collector Hardcover | 100 | $14.00 | Glossy heavy stock | 12 business days",
+              "translationJa": "コレクター・ハードカバー｜100部｜14.00ドル｜光沢厚紙｜12営業日"
+            },
+            {
+              "id": "m04-p7-s11-d1-n1",
+              "text": "Orders of 300 or more copies receive a 15% volume discount. Final proof approval is required at least two business days before production begins. Rush service shortens turnaround by two business days for a flat $180 fee. Complimentary local courier delivery is provided to addresses within 20 kilometers of our Oakridge plant.",
+              "translationJa": "300部以上のご注文には15%のボリューム割引が適用されます。製造開始の少なくとも2営業日前までに最終校正の承認が必要です。特急サービスは一律180ドルで納期を2営業日短縮します。オークリッジ工場から20キロメートル以内のご住所へは、無料の地元クーリエ配達を提供しています。"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s11-d2",
+          "type": "email",
+          "header": {
+            "to": "quotes@alderpress.com",
+            "from": "n.lindqvist@brooksidemuseum.org",
+            "date": "September 4",
+            "subject": "Exhibition catalog print quote"
+          },
+          "headerTranslationJa": "宛先：quotes@alderpress.com／差出人：n.lindqvist@brooksidemuseum.org／日付：9月4日／件名：展示カタログ印刷のお見積り依頼",
+          "segments": [
+            {
+              "id": "m04-p7-s11-d2-g1",
+              "text": "Dear Alder Press Solutions Team,",
+              "translationJa": "アルダー・プレス・ソリューションズご担当者様"
+            },
+            {
+              "id": "m04-p7-s11-d2-g2",
+              "text": "Brookside Natural History Museum is preparing a 64-page catalog for our autumn fossil exhibition, which opens on September 25. We would like to order 350 copies printed with a satin silk finish so that our specimen photographs look sharp without excessive glare.",
+              "translationJa": "ブルックサイド自然史博物館では、9月25日に開幕する秋の化石展に向けて64ページのカタログを準備しています。標本写真が過度な反射なく鮮明に見えるよう、サテンシルク仕上げで350部注文したいと考えております。"
+            },
+            {
+              "id": "m04-p7-s11-d2-g3",
+              "text": "Our design team will upload the final layout files on September 8, and we need the finished catalogs delivered to the museum no later than September 22. Please let us know whether standard turnaround is sufficient or if we should add rush service.",
+              "translationJa": "デザインチームは9月8日に最終レイアウトデータをアップロードする予定で、完成したカタログは遅くとも9月22日までに博物館へ納品していただく必要があります。標準納期で間に合うか、特急サービスを追加すべきかお知らせください。"
+            },
+            {
+              "id": "m04-p7-s11-d2-g4",
+              "text": "Our museum is located 12 kilometers south of your Oakridge plant. Could you please send an itemized estimate that includes any applicable discounts? Sincerely, Naomi Lindqvist, Publications Coordinator",
+              "translationJa": "当館は貴社オークリッジ工場から南へ12キロメートルの場所にあります。適用可能な割引を反映した明細付きの見積書をお送りいただけますでしょうか。よろしくお願いいたします。出版コーディネーター ナオミ・リンドクヴィスト"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q176",
+          "number": 176,
+          "stem": "What is stated about Alder Press Solutions' delivery policy?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Local orders within a set distance ship free."
+            },
+            {
+              "id": "B",
+              "text": "All hardcover orders include free shipping."
+            },
+            {
+              "id": "C",
+              "text": "Courier delivery requires a $180 flat fee."
+            },
+            {
+              "id": "D",
+              "text": "Delivery takes five business days for all packages."
+            }
+          ],
+          "answerId": "A",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s11-d1-n1",
+              "keyPoint": "Complimentary local courier delivery is provided to addresses within 20 kilometers of our Oakridge plant."
+            }
+          ],
+          "explanationJa": "料金表の注記に、オークリッジ工場から20km以内の住所へは無料の地元クーリエ配達を提供するとあるため、Aが正解です。",
+          "translationJa": {
+            "text": "アルダー・プレス・ソリューションズの配達規定について述べられていることは何ですか。",
+            "choices": {
+              "A": "一定距離内の地元注文は無料で配達される。",
+              "B": "すべてのハードカバー注文に無料配達が含まれる。",
+              "C": "クーリエ配達には一律180ドルの手数料がかかる。",
+              "D": "すべてのパッケージで配達に5営業日かかる。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "注記に工場から20km以内の住所へ無料の地元クーリエ配達を提供すると明記されています。",
+            "B": "無料配達の条件はハードカバー注文ではなく、工場から20km以内の住所であることです。",
+            "C": "一律180ドルはクーリエ配達料ではなく、納期を2営業日短縮する特急サービスの料金です。",
+            "D": "5営業日はスタンダード・ブックレットの標準納期であり、全パッケージ共通ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "complimentary",
+              "meaningJa": "無料の"
+            },
+            {
+              "term": "turnaround time",
+              "meaningJa": "納期・処理時間"
+            },
+            {
+              "term": "proof approval",
+              "meaningJa": "校正承認"
+            }
+          ]
+        },
+        {
+          "id": "m04-q177",
+          "number": 177,
+          "stem": "Which print package is Ms. Lindqvist most likely interested in?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Standard Booklet"
+            },
+            {
+              "id": "B",
+              "text": "Collector Hardcover"
+            },
+            {
+              "id": "C",
+              "text": "Gallery Edition"
+            },
+            {
+              "id": "D",
+              "text": "Rush Booklet"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s11-d1-r2",
+              "keyPoint": "Gallery Edition | 150 | $7.20 | Satin silk | 7 business days"
+            },
+            {
+              "ref": "m04-p7-s11-d2-g2",
+              "keyPoint": "We would like to order 350 copies printed with a satin silk finish"
+            }
+          ],
+          "explanationJa": "メールでリンドクヴィスト氏はサテンシルク仕上げを希望しています。料金表でサテンシルク仕上げに対応しているのはGallery Editionのため、Cが正解です。",
+          "translationJa": {
+            "text": "リンドクヴィスト氏が関心を持っている可能性が最も高い印刷パッケージはどれですか。",
+            "choices": {
+              "A": "スタンダード・ブックレット",
+              "B": "コレクター・ハードカバー",
+              "C": "ギャラリー・エディション",
+              "D": "ラッシュ・ブックレット"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "スタンダード・ブックレットの用紙仕上げは非塗工マットであり、希望のサテンシルクとは異なります。",
+            "B": "コレクター・ハードカバーは光沢厚紙であり、反射を抑えたいという要望と合致しません。",
+            "C": "料金表のGallery Editionの用紙仕上げがSatin silkであり、メールの希望と一致します。",
+            "D": "ラッシュ・ブックレットというパッケージ名は料金表に記載されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "glare",
+              "meaningJa": "まぶしい光・反射"
+            },
+            {
+              "term": "specimen",
+              "meaningJa": "標本"
+            }
+          ]
+        },
+        {
+          "id": "m04-q178",
+          "number": 178,
+          "stem": "Why does Ms. Lindqvist mention the museum's distance from the Oakridge plant?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To request an on-site press inspection"
+            },
+            {
+              "id": "B",
+              "text": "To confirm eligibility for free courier delivery"
+            },
+            {
+              "id": "C",
+              "text": "To explain why she needs rush turnaround"
+            },
+            {
+              "id": "D",
+              "text": "To ask for directions to pick up the order"
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s11-d1-n1",
+              "keyPoint": "Complimentary local courier delivery is provided to addresses within 20 kilometers of our Oakridge plant."
+            },
+            {
+              "ref": "m04-p7-s11-d2-g4",
+              "keyPoint": "Our museum is located 12 kilometers south of your Oakridge plant."
+            }
+          ],
+          "explanationJa": "料金表にはオークリッジ工場から20km以内は無料クーリエ配達とあり、メールでは工場から12kmの場所にあると述べています。無料配達の条件を満たすことを伝えるためなのでBが正解です。",
+          "translationJa": {
+            "text": "リンドクヴィスト氏がオークリッジ工場から博物館までの距離に言及しているのはなぜですか。",
+            "choices": {
+              "A": "現地での印刷立ち会いを依頼するため",
+              "B": "無料クーリエ配達の適用資格を確認するため",
+              "C": "特急納期が必要な理由を説明するため",
+              "D": "注文品を受け取るための道順を尋ねるため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "メールには印刷工場の見学や立ち会い検査を希望する記述はありません。",
+            "B": "工場から12kmは無料配達の対象範囲（20km以内）に収まるため、無料配達の適用を示す意図があります。",
+            "C": "特急納期の要否は入稿日と開幕日の日程によるもので、工場からの距離とは無関係です。",
+            "D": "メールでは博物館への納品を希望しており、自ら引き取りに行く記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "itemized estimate",
+              "meaningJa": "明細付きの見積書"
+            },
+            {
+              "term": "eligibility",
+              "meaningJa": "適格性・資格"
+            }
+          ]
+        },
+        {
+          "id": "m04-q179",
+          "number": 179,
+          "stem": "What discount will Brookside Natural History Museum qualify for?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "5 percent off the unit price"
+            },
+            {
+              "id": "B",
+              "text": "10 percent off rush service"
+            },
+            {
+              "id": "C",
+              "text": "12 percent off local delivery"
+            },
+            {
+              "id": "D",
+              "text": "15 percent off the order"
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s11-d1-n1",
+              "keyPoint": "Orders of 300 or more copies receive a 15% volume discount."
+            },
+            {
+              "ref": "m04-p7-s11-d2-g2",
+              "keyPoint": "We would like to order 350 copies"
+            }
+          ],
+          "explanationJa": "料金表には300部以上の注文で15%のボリューム割引とあり、博物館は350部を注文する予定のため、Dが正解です。",
+          "translationJa": {
+            "text": "ブルックサイド自然史博物館はどの割引の対象になりますか。",
+            "choices": {
+              "A": "単価の5%割引",
+              "B": "特急サービスの10%割引",
+              "C": "地元配達の12%割引",
+              "D": "注文の15%割引"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "5%割引という設定は料金表にもメールにも記載されていません。",
+            "B": "特急サービスは一律180ドルであり、10%割引の記載はありません。",
+            "C": "12という数字は博物館から工場までの距離（12km）であり、割引率ではありません。",
+            "D": "350部の注文は300部以上の条件を満たすため、15%のボリューム割引が適用されます。"
+          },
+          "vocabulary": [
+            {
+              "term": "volume discount",
+              "meaningJa": "大量注文割引"
+            },
+            {
+              "term": "applicable",
+              "meaningJa": "適用可能な"
+            }
+          ]
+        },
+        {
+          "id": "m04-q180",
+          "number": 180,
+          "stem": "When does Ms. Lindqvist plan to submit the final layout files?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "On September 8"
+            },
+            {
+              "id": "B",
+              "text": "On September 4"
+            },
+            {
+              "id": "C",
+              "text": "On September 22"
+            },
+            {
+              "id": "D",
+              "text": "On September 25"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s11-d2-g3",
+              "keyPoint": "Our design team will upload the final layout files on September 8"
+            }
+          ],
+          "explanationJa": "メールの第2段落に、デザインチームは9月8日に最終レイアウトデータをアップロードする予定とあるため、Aが正解です。",
+          "translationJa": {
+            "text": "リンドクヴィスト氏はいつ最終レイアウトデータを提出する予定ですか。",
+            "choices": {
+              "A": "9月8日",
+              "B": "9月4日",
+              "C": "9月22日",
+              "D": "9月25日"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "メール本文に9月8日に最終レイアウトデータをアップロードすると明記されています。",
+            "B": "9月4日は見積り依頼メールを送信した日付であり、データ提出日ではありません。",
+            "C": "9月22日は完成したカタログの納品希望期限であり、データ提出日ではありません。",
+            "D": "9月25日は秋の化石展の開幕日であり、データ提出日ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "upload",
+              "meaningJa": "アップロードする"
+            },
+            {
+              "term": "sufficient",
+              "meaningJa": "十分な"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s12",
+      "part": 7,
+      "setting": "物流会社の研修費補助制度に関する人事部メモと、倉庫監督者からの事前承認申請メール（2文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Crestline Logistics"
+        },
+        {
+          "type": "person",
+          "value": "Hannah Osei（HR Director）/ Tomas Vega（Warehouse Supervisor）"
+        },
+        {
+          "type": "date",
+          "value": "March 3（メモ発行日）/ March 10（申請メール送信日）/ April 14–16（ワークショップ開催日）"
+        },
+        {
+          "type": "amount",
+          "value": "年間上限$1,200、ワークショップ受講料$950、ホテル代$420"
+        },
+        {
+          "type": "rule",
+          "value": "勤続1年以上の正社員が対象。開始21日前までに事前承認フォームを人事部へ提出。修了後30日以内に領収書と修了証（成績B以上または合格）を提出。旅費・宿泊費は対象外で部門長へ別途申請。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s12-d1",
+          "type": "memo",
+          "header": {
+            "to": "All Crestline Logistics Employees",
+            "from": "Hannah Osei, Human Resources Director",
+            "date": "March 3",
+            "subject": "Updated Professional Development Reimbursement Policy"
+          },
+          "headerTranslationJa": "宛先：クレストライン・ロジスティクス全従業員／差出人：人事部長 ハンナ・オセイ／日付：3月3日／件名：改定版・専門能力開発費補助規定",
+          "segments": [
+            {
+              "id": "m04-p7-s12-d1-p1",
+              "text": "Crestline Logistics is committed to supporting continuous learning. Full-time employees who have completed at least one year of continuous service are eligible for up to $1,200 per calendar year in reimbursement for job-related workshops, courses, or professional certifications.",
+              "translationJa": "クレストライン・ロジスティクスは継続的な学習の支援に力を入れています。勤続1年以上の正社員は、業務に関連するワークショップ、講座、または専門資格の取得費用について、暦年あたり最大1,200ドルの補助を受ける資格があります。"
+            },
+            {
+              "id": "m04-p7-s12-d1-p2",
+              "text": "To participate, employees must submit a completed pre-approval form to Human Resources at least 21 days before the course start date. Applications submitted after this deadline cannot be approved for the current session.",
+              "translationJa": "制度を利用するには、講座開始日の少なくとも21日前までに記入済みの事前承認フォームを人事部へ提出する必要があります。この期限を過ぎて提出された申請は、当該回について承認できません。"
+            },
+            {
+              "id": "m04-p7-s12-d1-p3",
+              "text": "Reimbursement is issued via direct deposit within 30 days after the employee submits both the itemized payment receipt and proof of successful completion (a certificate or a minimum grade of B). Please note that travel, meals, and hotel lodging are not covered by this HR program; employees seeking funding for those costs should submit a separate travel request to their department manager.",
+              "translationJa": "補助金は、従業員が明細付き領収書と修了証明（修了証またはB以上の成績）の両方を提出してから30日以内に口座振込で支給されます。なお、交通費・食事代・ホテル宿泊費は本人事制度の対象外です。これらの費用の補助を希望する場合は、所属部門長へ別途出張申請を提出してください。"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s12-d2",
+          "type": "email",
+          "header": {
+            "to": "h.osei@crestlinelogistics.com",
+            "from": "t.vega@crestlinelogistics.com",
+            "date": "March 10",
+            "subject": "Pre-approval request: Automated Inventory Systems Workshop"
+          },
+          "headerTranslationJa": "宛先：h.osei@crestlinelogistics.com／差出人：t.vega@crestlinelogistics.com／日付：3月10日／件名：事前承認申請：自動在庫システム・ワークショップ",
+          "segments": [
+            {
+              "id": "m04-p7-s12-d2-g1",
+              "text": "Hi Hannah,",
+              "translationJa": "ハンナさん、こんにちは。"
+            },
+            {
+              "id": "m04-p7-s12-d2-g2",
+              "text": "I have been a full-time Warehouse Supervisor here for two and a half years, and I would like to apply for reimbursement under the updated policy. I plan to attend the Automated Inventory Systems Workshop in Denver from April 14 to April 16.",
+              "translationJa": "私は正社員の倉庫監督者として2年半勤務しており、改定された規定のもとで費用補助を申請したいと考えています。4月14日から16日までデンバーで開催される「自動在庫システム・ワークショップ」に参加する予定です。"
+            },
+            {
+              "id": "m04-p7-s12-d2-g3",
+              "text": "I have attached my completed pre-approval form along with the course syllabus. The workshop tuition is $950, and my hotel stay for two nights will cost $420. Since both expenses are directly tied to attending the workshop, could I include the $420 hotel cost on the HR reimbursement form as well?",
+              "translationJa": "記入済みの事前承認フォームと講座シラバスを添付しました。ワークショップの受講料は950ドル、2泊分のホテル宿泊費は420ドルです。どちらもワークショップ参加に直接関係する費用ですので、420ドルのホテル代も人事部の補助申請フォームに含めてよろしいでしょうか。"
+            },
+            {
+              "id": "m04-p7-s12-d2-g4",
+              "text": "Thank you for your help, and please let me know if you need any additional documentation. Best, Tomas Vega",
+              "translationJa": "よろしくお願いいたします。追加書類が必要でしたらお知らせください。トマス・ベガ"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q181",
+          "number": 181,
+          "stem": "Who is eligible for the reimbursement program?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "All newly hired part-time staff"
+            },
+            {
+              "id": "B",
+              "text": "Department managers exclusively"
+            },
+            {
+              "id": "C",
+              "text": "Full-time staff with at least one year of service"
+            },
+            {
+              "id": "D",
+              "text": "Contractors attending Denver workshops"
+            }
+          ],
+          "answerId": "C",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s12-d1-p1",
+              "keyPoint": "Full-time employees who have completed at least one year of continuous service are eligible"
+            }
+          ],
+          "explanationJa": "メモの第1段落に、勤続1年以上の正社員が対象であると明記されているため、Cが正解です。",
+          "translationJa": {
+            "text": "補助制度の対象となるのは誰ですか。",
+            "choices": {
+              "A": "新規採用されたすべてのパートタイム社員",
+              "B": "部門長のみ",
+              "C": "勤続1年以上の正社員",
+              "D": "デンバーのワークショップに参加する契約社員"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "パートタイム社員や新規採用者は、勤続1年以上の正社員という条件を満たしません。",
+            "B": "部門長に限定されるという記載はなく、条件を満たす全正社員が対象です。",
+            "C": "メモ第1段落に「Full-time employees who have completed at least one year of continuous service」と明記されています。",
+            "D": "契約社員が対象であるという記述はなく、開催地による限定もありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "continuous service",
+              "meaningJa": "継続勤務・勤続"
+            },
+            {
+              "term": "reimbursement",
+              "meaningJa": "実費精算・補助"
+            }
+          ]
+        },
+        {
+          "id": "m04-q182",
+          "number": 182,
+          "stem": "What must employees submit after finishing a course to receive payment?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A course syllabus and hotel invoice"
+            },
+            {
+              "id": "B",
+              "text": "A payment receipt and proof of completion"
+            },
+            {
+              "id": "C",
+              "text": "A written recommendation from HR"
+            },
+            {
+              "id": "D",
+              "text": "A new pre-approval form within 21 days"
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s12-d1-p3",
+              "keyPoint": "after the employee submits both the itemized payment receipt and proof of successful completion"
+            }
+          ],
+          "explanationJa": "メモの第3段落に、明細付き領収書と修了証明の両方を提出してから30日以内に支給されるとあるため、Bが正解です。",
+          "translationJa": {
+            "text": "従業員は支給を受けるために講座修了後何を提出する必要がありますか。",
+            "choices": {
+              "A": "講座シラバスとホテルの請求書",
+              "B": "領収書と修了証明",
+              "C": "人事部からの書面推薦状",
+              "D": "21日以内の新たな事前承認フォーム"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "シラバスはベガ氏が事前申請時に添付したものであり、ホテル代は本制度の対象外です。",
+            "B": "メモ第3段落に明細付き領収書と修了証明の両方を提出する必要があると明記されています。",
+            "C": "人事部からの推薦状を提出するという要件はメモに記載されていません。",
+            "D": "事前承認フォームは講座開始の21日前までに提出するもので、修了後ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "direct deposit",
+              "meaningJa": "口座振込"
+            },
+            {
+              "term": "proof of completion",
+              "meaningJa": "修了証明"
+            }
+          ]
+        },
+        {
+          "id": "m04-q183",
+          "number": 183,
+          "stem": "What is true about Mr. Vega's application?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It was submitted after the required deadline."
+            },
+            {
+              "id": "B",
+              "text": "It exceeds the annual tuition limit."
+            },
+            {
+              "id": "C",
+              "text": "It is missing the required pre-approval form."
+            },
+            {
+              "id": "D",
+              "text": "It meets the advance submission deadline."
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s12-d1-p2",
+              "keyPoint": "submit a completed pre-approval form to Human Resources at least 21 days before the course start date."
+            },
+            {
+              "ref": "m04-p7-s12-d2-g2",
+              "keyPoint": "March 10 ... attend the Automated Inventory Systems Workshop in Denver from April 14 to April 16."
+            }
+          ],
+          "explanationJa": "事前承認フォームは講座開始の21日前までに提出する必要があります。ベガ氏は4月14日開始の講座に対して3月10日（35日前）に提出しているため、期限を満たしています。よってDが正解です。",
+          "translationJa": {
+            "text": "ベガ氏の申請について正しいことはどれですか。",
+            "choices": {
+              "A": "定められた期限を過ぎて提出された。",
+              "B": "年間の受講料上限を超えている。",
+              "C": "必要な事前承認フォームが添付されていない。",
+              "D": "事前提出期限を満たしている。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "3月10日は4月14日の35日前であり、21日前までの提出期限に十分間に合っています。",
+            "B": "ワークショップの受講料は950ドルで、年間上限の1,200ドル以内に収まっています。",
+            "C": "メール本文に記入済みの事前承認フォームを添付したと明記されています。",
+            "D": "開始35日前の提出は「少なくとも21日前まで」という条件を満たしています。"
+          },
+          "vocabulary": [
+            {
+              "term": "syllabus",
+              "meaningJa": "シラバス・講義要項"
+            },
+            {
+              "term": "deadline",
+              "meaningJa": "締切・期限"
+            }
+          ]
+        },
+        {
+          "id": "m04-q184",
+          "number": 184,
+          "stem": "What will Ms. Osei most likely tell Mr. Vega about his hotel expense?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "He should request funding from his department manager."
+            },
+            {
+              "id": "B",
+              "text": "He can include it if he submits a hotel receipt."
+            },
+            {
+              "id": "C",
+              "text": "Only one night of lodging can be reimbursed."
+            },
+            {
+              "id": "D",
+              "text": "It will be covered once he passes the workshop."
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s12-d1-p3",
+              "keyPoint": "travel, meals, and hotel lodging are not covered by this HR program; employees seeking funding for those costs should submit a separate travel request to their department manager."
+            },
+            {
+              "ref": "m04-p7-s12-d2-g3",
+              "keyPoint": "could I include the $420 hotel cost on the HR reimbursement form as well?"
+            }
+          ],
+          "explanationJa": "メモにはホテル宿泊費は人事部の補助制度の対象外であり、所属部門長へ別途出張申請を出すよう記載されています。よってAが正解です。",
+          "translationJa": {
+            "text": "オセイ氏はホテル代についてベガ氏にどのように伝える可能性が最も高いですか。",
+            "choices": {
+              "A": "所属部門長に費用の申請をすべきである。",
+              "B": "ホテルの領収書を出せば含めることができる。",
+              "C": "宿泊費は1泊分のみ補助の対象となる。",
+              "D": "ワークショップに合格すれば支給される。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "メモ第3段落に宿泊費は人事制度の対象外で、部門長へ別途出張申請を提出すべきとあるため一致します。",
+            "B": "領収書を提出してもホテル宿泊費は本人事制度の対象外です。",
+            "C": "1泊分のみ補助されるという規定はメモに記載されていません。",
+            "D": "講座に合格しても、ホテル代は人事部の補助対象には含まれません。"
+          },
+          "vocabulary": [
+            {
+              "term": "lodging",
+              "meaningJa": "宿泊・宿泊費"
+            },
+            {
+              "term": "funding",
+              "meaningJa": "資金提供・費用補助"
+            }
+          ]
+        },
+        {
+          "id": "m04-q185",
+          "number": 185,
+          "stem": "How much of Mr. Vega's workshop tuition can be covered by the HR program?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$420"
+            },
+            {
+              "id": "B",
+              "text": "$780"
+            },
+            {
+              "id": "C",
+              "text": "$950"
+            },
+            {
+              "id": "D",
+              "text": "$1,200"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s12-d1-p1",
+              "keyPoint": "eligible for up to $1,200 per calendar year in reimbursement"
+            },
+            {
+              "ref": "m04-p7-s12-d2-g3",
+              "keyPoint": "The workshop tuition is $950"
+            }
+          ],
+          "explanationJa": "人事制度の年間上限は1,200ドルで、ベガ氏のワークショップ受講料は950ドルのため、全額の950ドルが補助対象となります。よってCが正解です。",
+          "translationJa": {
+            "text": "ベガ氏のワークショップ受講料のうち、人事制度で補助され得る金額はいくらですか。",
+            "choices": {
+              "A": "420ドル",
+              "B": "780ドル",
+              "C": "950ドル",
+              "D": "1,200ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "420ドルはホテル宿泊費の金額であり、人事制度の対象外です。",
+            "B": "780ドルは上限1,200ドルからホテル代420ドルを引いた誤った計算値です。",
+            "C": "受講料950ドルは年間上限1,200ドル以内であるため、950ドル全額が対象となります。",
+            "D": "1,200ドルは年間上限額であり、実際の受講料950ドルを超えて支給されるわけではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "tuition",
+              "meaningJa": "受講料・授業料"
+            },
+            {
+              "term": "calendar year",
+              "meaningJa": "暦年（1月〜12月）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s13",
+      "part": 7,
+      "setting": "コミュニティセンターの会議室料金表（Webページ）、サイクリングクラブ宛ての予約確認メール、参加人数増加に伴う部屋変更依頼メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Willowbrook Community Center / Eastside Cycling Club"
+        },
+        {
+          "type": "person",
+          "value": "Carla Mendoza（Facility Coordinator）/ Derek Sato（Treasurer, Eastside Cycling Club）"
+        },
+        {
+          "type": "date",
+          "value": "June 2（予約確認日）/ June 8（変更依頼日）/ June 20（利用日・午後1時〜5時）"
+        },
+        {
+          "type": "amount",
+          "value": "Maple Room（25名・半日$90/終日$160）/ Cedar Hall（60名・半日$150/終日$270）/ Oak Studio（15名・半日$65/終日$115）、地元非営利クラブ20%割引、7日前未満の変更は手数料$25"
+        },
+        {
+          "type": "rule",
+          "value": "変更・キャンセルは7日前まで無料。Maple Roomの当初料金は$90の20%引きで$72。参加予定45名のためCedar Hall（半日$150の20%引き＝$120）へ変更。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s13-d1",
+          "type": "webpage",
+          "title": "Willowbrook Community Center — Meeting Room Rental Rates",
+          "titleTranslationJa": "ウィローブルック・コミュニティセンター — 会議室利用料金表",
+          "table": {
+            "columns": [
+              "Room",
+              "Capacity",
+              "Half-Day (4 hrs)",
+              "Full-Day (8 hrs)",
+              "Included Equipment"
+            ],
+            "columnsJa": [
+              "会議室",
+              "定員",
+              "半日（4時間）",
+              "終日（8時間）",
+              "常設設備"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m04-p7-s13-d1-r1",
+              "cells": [
+                "Oak Studio",
+                "15",
+                "$65",
+                "$115",
+                "Whiteboard only"
+              ],
+              "text": "Oak Studio | 15 | $65 | $115 | Whiteboard only",
+              "translationJa": "オーク・スタジオ｜15名｜65ドル｜115ドル｜ホワイトボードのみ"
+            },
+            {
+              "id": "m04-p7-s13-d1-r2",
+              "cells": [
+                "Maple Room",
+                "25",
+                "$90",
+                "$160",
+                "Whiteboard, projector"
+              ],
+              "text": "Maple Room | 25 | $90 | $160 | Whiteboard, projector",
+              "translationJa": "メープル・ルーム｜25名｜90ドル｜160ドル｜ホワイトボード、プロジェクター"
+            },
+            {
+              "id": "m04-p7-s13-d1-r3",
+              "cells": [
+                "Cedar Hall",
+                "60",
+                "$150",
+                "$270",
+                "Sound system, podium, projector"
+              ],
+              "text": "Cedar Hall | 60 | $150 | $270 | Sound system, podium, projector",
+              "translationJa": "シダー・ホール｜60名｜150ドル｜270ドル｜音響設備、演台、プロジェクター"
+            },
+            {
+              "id": "m04-p7-s13-d1-n1",
+              "text": "Registered local nonprofit clubs receive a 20% discount on all room rental rates. Room changes or cancellations requested at least seven days before the scheduled event incur no fee; changes made fewer than seven days in advance are subject to a $25 administrative fee. Optional portable microphone kits can be rented for $20.",
+              "translationJa": "登録済みの地元非営利クラブは、すべての会議室利用料金が20%割引となります。予定日の7日前までに依頼された部屋変更やキャンセルは無料ですが、7日未満の変更には25ドルの事務手数料がかかります。オプションの携帯マイクセットは20ドルで貸し出しています。"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s13-d2",
+          "type": "email",
+          "header": {
+            "to": "d.sato@eastsidecycling.org",
+            "from": "c.mendoza@willowbrookcc.org",
+            "date": "June 2",
+            "subject": "Reservation Confirmation #WC-209"
+          },
+          "headerTranslationJa": "宛先：d.sato@eastsidecycling.org／差出人：c.mendoza@willowbrookcc.org／日付：6月2日／件名：予約確認 #WC-209",
+          "segments": [
+            {
+              "id": "m04-p7-s13-d2-g1",
+              "text": "Dear Mr. Sato,",
+              "translationJa": "サトウ様"
+            },
+            {
+              "id": "m04-p7-s13-d2-g2",
+              "text": "Thank you for booking with Willowbrook Community Center. This e-mail confirms your half-day reservation of the Maple Room on Saturday, June 20, from 1:00 P.M. to 5:00 P.M., for the Eastside Cycling Club's summer route planning meeting.",
+              "translationJa": "ウィローブルック・コミュニティセンターをご予約いただきありがとうございます。イーストサイド・サイクリングクラブの夏季ルート計画会議につきまして、6月20日（土）午後1時から5時までのメープル・ルーム半日利用のご予約を確定いたしました。"
+            },
+            {
+              "id": "m04-p7-s13-d2-g3",
+              "text": "Because your club is on file as a registered local nonprofit, your discounted total is $72. Payment is due upon check-in at the front desk. Best regards, Carla Mendoza, Facility Coordinator",
+              "translationJa": "貴クラブは登録済みの地元非営利団体として登録されておりますため、割引後の合計料金は72ドルとなります。お支払いは当日フロントでのチェックイン時にお願いいたします。施設コーディネーター カーラ・メンドーサ"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s13-d3",
+          "type": "email",
+          "header": {
+            "to": "c.mendoza@willowbrookcc.org",
+            "from": "d.sato@eastsidecycling.org",
+            "date": "June 8",
+            "subject": "Re: Reservation Confirmation #WC-209"
+          },
+          "headerTranslationJa": "宛先：c.mendoza@willowbrookcc.org／差出人：d.sato@eastsidecycling.org／日付：6月8日／件名：Re: 予約確認 #WC-209",
+          "segments": [
+            {
+              "id": "m04-p7-s13-d3-g1",
+              "text": "Hi Carla,",
+              "translationJa": "カーラさん、こんにちは。"
+            },
+            {
+              "id": "m04-p7-s13-d3-g2",
+              "text": "We have had a much larger response than expected, and 45 club members have now signed up for our June 20 meeting. Could we switch our half-day reservation to a room large enough to accommodate everyone?",
+              "translationJa": "予想をはるかに上回る反響があり、6月20日の会議には現在45名の会員が参加登録しています。全員を収容できる広さの部屋に半日予約を変更できますでしょうか。"
+            },
+            {
+              "id": "m04-p7-s13-d3-g3",
+              "text": "We will still need a projector for our route maps, and having a built-in sound system would be great for the larger group, so we will not need to rent an extra microphone kit. Please let me know the updated total. Thanks, Derek Sato, Treasurer",
+              "translationJa": "ルート地図の表示にプロジェクターは引き続き必要ですし、大人数なので常設の音響設備があると助かります。そのため追加のマイクセットを借りる必要はありません。変更後の合計料金をお知らせください。会計担当 デレク・サトウ"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q186",
+          "number": 186,
+          "stem": "What equipment is included in the Maple Room rental?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "A podium and sound system"
+            },
+            {
+              "id": "B",
+              "text": "A portable microphone kit"
+            },
+            {
+              "id": "C",
+              "text": "A whiteboard only"
+            },
+            {
+              "id": "D",
+              "text": "A whiteboard and projector"
+            }
+          ],
+          "answerId": "D",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s13-d1-r2",
+              "keyPoint": "Maple Room | 25 | $90 | $160 | Whiteboard, projector"
+            }
+          ],
+          "explanationJa": "料金表のMaple Roomの常設設備欄に「Whiteboard, projector」とあるため、Dが正解です。",
+          "translationJa": {
+            "text": "メープル・ルームの利用料金に含まれている設備は何ですか。",
+            "choices": {
+              "A": "演台と音響設備",
+              "B": "携帯マイクセット",
+              "C": "ホワイトボードのみ",
+              "D": "ホワイトボードとプロジェクター"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "演台と音響設備が含まれているのはシダー・ホールであり、メープル・ルームではありません。",
+            "B": "携帯マイクセットは20ドルのオプション貸出であり、常設設備ではありません。",
+            "C": "ホワイトボードのみなのはオーク・スタジオであり、メープル・ルームにはプロジェクターも含まれます。",
+            "D": "料金表のメープル・ルームの行にホワイトボードとプロジェクターが常設と明記されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "podium",
+              "meaningJa": "演台"
+            },
+            {
+              "term": "capacity",
+              "meaningJa": "収容人数・定員"
+            }
+          ]
+        },
+        {
+          "id": "m04-q187",
+          "number": 187,
+          "stem": "Why was Mr. Sato charged $72 in the June 2 confirmation?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "He booked the smallest available studio."
+            },
+            {
+              "id": "B",
+              "text": "His club qualified for a nonprofit discount."
+            },
+            {
+              "id": "C",
+              "text": "He paid a $25 fee in advance."
+            },
+            {
+              "id": "D",
+              "text": "He reserved the room for two hours only."
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s13-d1-n1",
+              "keyPoint": "Registered local nonprofit clubs receive a 20% discount on all room rental rates."
+            },
+            {
+              "ref": "m04-p7-s13-d2-g3",
+              "keyPoint": "Because your club is on file as a registered local nonprofit, your discounted total is $72."
+            }
+          ],
+          "explanationJa": "メープル・ルームの半日料金90ドルに、登録済み地元非営利クラブ向けの20%割引が適用されて72ドルになっています。よってBが正解です。",
+          "translationJa": {
+            "text": "6月2日の予約確認でサトウ氏の料金が72ドルだったのはなぜですか。",
+            "choices": {
+              "A": "最も小さいスタジオを予約したから",
+              "B": "クラブが非営利団体割引の対象だったから",
+              "C": "25ドルの手数料を事前に支払ったから",
+              "D": "2時間のみ部屋を予約したから"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "最も小さいオーク・スタジオの半日料金は65ドルであり、予約したのはメープル・ルームです。",
+            "B": "地元非営利団体の20%割引が90ドルに適用された結果が72ドルです。",
+            "C": "25ドルは直前変更の事務手数料であり、当初予約の料金とは無関係です。",
+            "D": "予約したのは午後1時〜5時の4時間（半日枠）であり、2時間ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "on file",
+              "meaningJa": "登録されている・記録に残っている"
+            },
+            {
+              "term": "nonprofit",
+              "meaningJa": "非営利の"
+            }
+          ]
+        },
+        {
+          "id": "m04-q188",
+          "number": 188,
+          "stem": "Which room does Mr. Sato need for the June 20 meeting?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Cedar Hall"
+            },
+            {
+              "id": "B",
+              "text": "Maple Room"
+            },
+            {
+              "id": "C",
+              "text": "Oak Studio"
+            },
+            {
+              "id": "D",
+              "text": "Willowbrook Hall"
+            }
+          ],
+          "answerId": "A",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s13-d1-r3",
+              "keyPoint": "Cedar Hall | 60 | $150 | $270 | Sound system, podium, projector"
+            },
+            {
+              "ref": "m04-p7-s13-d3-g2",
+              "keyPoint": "45 club members have now signed up for our June 20 meeting."
+            }
+          ],
+          "explanationJa": "参加登録が45名に増えたため、定員60名でプロジェクターと音響設備を備えたCedar Hallが必要になります。よってAが正解です。",
+          "translationJa": {
+            "text": "サトウ氏は6月20日の会議にどの部屋を必要としていますか。",
+            "choices": {
+              "A": "シダー・ホール",
+              "B": "メープル・ルーム",
+              "C": "オーク・スタジオ",
+              "D": "ウィローブルック・ホール"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "定員60名のシダー・ホールだけが45名を収容でき、常設の音響設備とプロジェクターも備えています。",
+            "B": "メープル・ルームは定員25名のため、45名の参加者を収容できません。",
+            "C": "オーク・スタジオは定員15名で、プロジェクターも備えていません。",
+            "D": "ウィローブルック・ホールという会議室名は料金表に存在しません。"
+          },
+          "vocabulary": [
+            {
+              "term": "accommodate",
+              "meaningJa": "収容する"
+            },
+            {
+              "term": "built-in",
+              "meaningJa": "常設の・備え付けの"
+            }
+          ]
+        },
+        {
+          "id": "m04-q189",
+          "number": 189,
+          "stem": "How much will Eastside Cycling Club pay in total after the room change?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "$150"
+            },
+            {
+              "id": "B",
+              "text": "$145"
+            },
+            {
+              "id": "C",
+              "text": "$120"
+            },
+            {
+              "id": "D",
+              "text": "$140"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m04-p7-s13-d1-r3",
+              "keyPoint": "Cedar Hall | 60 | $150 | $270 | Sound system, podium, projector"
+            },
+            {
+              "ref": "m04-p7-s13-d1-n1",
+              "keyPoint": "Registered local nonprofit clubs receive a 20% discount ... at least seven days before the scheduled event incur no fee"
+            },
+            {
+              "ref": "m04-p7-s13-d3-g3",
+              "keyPoint": "we will not need to rent an extra microphone kit."
+            }
+          ],
+          "explanationJa": "Cedar Hallの半日料金150ドルに20%割引が適用され120ドルとなります。6月8日の依頼は6月20日の12日前なので変更手数料25ドルは不要、追加マイクも借りないため合計120ドルです。よってCが正解です。",
+          "translationJa": {
+            "text": "部屋変更後、イーストサイド・サイクリングクラブの合計支払額はいくらになりますか。",
+            "choices": {
+              "A": "150ドル",
+              "B": "145ドル",
+              "C": "120ドル",
+              "D": "140ドル"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "150ドルはシダー・ホールの割引前料金であり、20%の非営利割引が反映されていません。",
+            "B": "145ドルは割引後120ドルに変更手数料25ドルを誤って加算した金額です。",
+            "C": "150ドルの20%引きで120ドルとなり、変更手数料も追加マイク代もかからないため正解です。",
+            "D": "140ドルは割引後120ドルに追加マイク代20ドルを誤って加算した金額です。"
+          },
+          "vocabulary": [
+            {
+              "term": "incur",
+              "meaningJa": "（費用・手数料などを）被る・発生させる"
+            },
+            {
+              "term": "administrative fee",
+              "meaningJa": "事務手数料"
+            }
+          ]
+        },
+        {
+          "id": "m04-q190",
+          "number": 190,
+          "stem": "Why will the club avoid paying an administrative fee?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Nonprofit clubs are exempt from all fees."
+            },
+            {
+              "id": "B",
+              "text": "The center waived the fee for larger rooms."
+            },
+            {
+              "id": "C",
+              "text": "They kept the same room for the meeting."
+            },
+            {
+              "id": "D",
+              "text": "The change was requested more than a week early."
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s13-d1-n1",
+              "keyPoint": "Room changes or cancellations requested at least seven days before the scheduled event incur no fee"
+            },
+            {
+              "ref": "m04-p7-s13-d3-g1",
+              "keyPoint": "June 8 ... June 20 meeting"
+            }
+          ],
+          "explanationJa": "利用予定日（6月20日）の7日前までの変更は無料であり、サトウ氏は6月8日（12日前）に変更を依頼しているため手数料がかかりません。よってDが正解です。",
+          "translationJa": {
+            "text": "クラブが事務手数料の支払いを免れるのはなぜですか。",
+            "choices": {
+              "A": "非営利クラブはすべての手数料が免除されるから",
+              "B": "センターが広い部屋への変更手数料を免除したから",
+              "C": "会議に同じ部屋をそのまま使うから",
+              "D": "変更が1週間以上前に依頼されたから"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "非営利クラブに適用されるのは利用料20%割引であり、手数料免除の記載はありません。",
+            "B": "広い部屋へのアップグレードで手数料が免除されるという記述はありません。",
+            "C": "メープル・ルームからシダー・ホールへ部屋を変更する依頼をしています。",
+            "D": "6月8日は6月20日の12日前であり、7日前まで無料という条件を満たしています。"
+          },
+          "vocabulary": [
+            {
+              "term": "exempt",
+              "meaningJa": "免除された"
+            },
+            {
+              "term": "waive",
+              "meaningJa": "（手数料などを）免除する"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s14",
+      "part": 7,
+      "setting": "オフィス向けコーヒー豆定期注文の明細表、焙煎機修理に伴う一部商品遅延の案内メール、顧客からの代替品希望および翌月数量追加の返信メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Solstice Roasters / Brightpath Co-Working"
+        },
+        {
+          "type": "person",
+          "value": "Owen Gallagher（Customer Care, Solstice Roasters）/ Claire Beaumont（Operations Lead, Brightpath Co-Working）"
+        },
+        {
+          "type": "date",
+          "value": "October 5（注文日）/ October 8（遅延連絡日）/ October 9（返信日）/ October 10（当初配達予定）/ October 12（月曜クライアント説明会）/ October 15（SR-204遅延出荷日）"
+        },
+        {
+          "type": "amount",
+          "value": "SR-101 Morning Crest $24×6 / SR-204 Highland Espresso $26×4 / SR-309 Decaf Meadow $15×3、小計$293（$250以上で送料無料）、代替品SR-208 Summit Dark Roast（同額$26）"
+        },
+        {
+          "type": "rule",
+          "value": "翌月定期便にDecaf Meadowを2袋追加（計5袋）。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s14-d1",
+          "type": "invoice",
+          "title": "Solstice Roasters — Monthly Office Order #SR-4812 (October 5)",
+          "titleTranslationJa": "ソルスティス・ロースターズ — 月次オフィス注文 #SR-4812（10月5日）",
+          "table": {
+            "columns": [
+              "Item Code",
+              "Blend Name",
+              "Roast",
+              "Bag Size",
+              "Qty",
+              "Unit Price"
+            ],
+            "columnsJa": [
+              "商品コード",
+              "ブレンド名",
+              "焙煎度",
+              "内容量",
+              "数量",
+              "単価"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m04-p7-s14-d1-r1",
+              "cells": [
+                "SR-101",
+                "Morning Crest",
+                "Medium",
+                "2 lb",
+                "6",
+                "$24"
+              ],
+              "text": "SR-101 | Morning Crest | Medium | 2 lb | 6 | $24",
+              "translationJa": "SR-101｜モーニング・クレスト｜中煎り｜2ポンド｜6｜24ドル"
+            },
+            {
+              "id": "m04-p7-s14-d1-r2",
+              "cells": [
+                "SR-204",
+                "Highland Espresso",
+                "Dark",
+                "2 lb",
+                "4",
+                "$26"
+              ],
+              "text": "SR-204 | Highland Espresso | Dark | 2 lb | 4 | $26",
+              "translationJa": "SR-204｜ハイランド・エスプレッソ｜深煎り｜2ポンド｜4｜26ドル"
+            },
+            {
+              "id": "m04-p7-s14-d1-r3",
+              "cells": [
+                "SR-309",
+                "Decaf Meadow",
+                "Light",
+                "1 lb",
+                "3",
+                "$15"
+              ],
+              "text": "SR-309 | Decaf Meadow | Light | 1 lb | 3 | $15",
+              "translationJa": "SR-309｜デカフェ・メドウ｜浅煎り｜1ポンド｜3｜15ドル"
+            },
+            {
+              "id": "m04-p7-s14-d1-n1",
+              "text": "Customer: Brightpath Co-Working | Subtotal: $293 | Shipping: $0 (Free shipping on orders over $250) | Scheduled Delivery: October 10",
+              "translationJa": "顧客：ブライトパス・コワーキング｜小計：293ドル｜送料：0ドル（250ドル以上のご注文で送料無料）｜配達予定日：10月10日"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s14-d2",
+          "type": "email",
+          "header": {
+            "to": "c.beaumont@brightpathwork.com",
+            "from": "o.gallagher@solsticeroasters.com",
+            "date": "October 8",
+            "subject": "Update on Order #SR-4812"
+          },
+          "headerTranslationJa": "宛先：c.beaumont@brightpathwork.com／差出人：o.gallagher@solsticeroasters.com／日付：10月8日／件名：ご注文 #SR-4812 に関するお知らせ",
+          "segments": [
+            {
+              "id": "m04-p7-s14-d2-g1",
+              "text": "Dear Ms. Beaumont,",
+              "translationJa": "ボーモント様"
+            },
+            {
+              "id": "m04-p7-s14-d2-g2",
+              "text": "We are writing to inform you of a brief delay affecting item SR-204 in your October order. Earlier this week, we had to replace a temperature sensor on our main roaster, which pushed back our dark-roast production schedule until October 15.",
+              "translationJa": "10月分のご注文のうち、商品SR-204に軽微な遅延が発生していることをお知らせいたします。今週初め、主力焙煎機の温度センサーを交換する必要が生じ、深煎り豆の生産スケジュールが10月15日までずれ込んでおります。"
+            },
+            {
+              "id": "m04-p7-s14-d2-g3",
+              "text": "Please let us know which option you prefer: (1) receive SR-101 and SR-309 on October 10 as planned and have SR-204 shipped separately on October 15 at no additional shipping charge; (2) substitute SR-204 with our in-stock SR-208 (Summit Dark Roast, same $26 per 2-lb bag) so your entire order arrives on October 10; or (3) cancel SR-204 for a full refund of that item. Best regards, Owen Gallagher, Customer Care",
+              "translationJa": "ご希望の対応をお知らせください。（1）SR-101とSR-309を予定通り10月10日に受け取り、SR-204のみ追加送料なしで10月15日に別送する、（2）ご注文全量を10月10日にお届けするため、SR-204を在庫のあるSR-208（サミット・ダークロースト、2ポンド袋で同額26ドル）に代替する、または（3）SR-204をキャンセルし当該商品分を全額返金する。カスタマーケア オーウェン・ギャラガー"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s14-d3",
+          "type": "email",
+          "header": {
+            "to": "o.gallagher@solsticeroasters.com",
+            "from": "c.beaumont@brightpathwork.com",
+            "date": "October 9",
+            "subject": "Re: Update on Order #SR-4812"
+          },
+          "headerTranslationJa": "宛先：o.gallagher@solsticeroasters.com／差出人：c.beaumont@brightpathwork.com／日付：10月9日／件名：Re: ご注文 #SR-4812 に関するお知らせ",
+          "segments": [
+            {
+              "id": "m04-p7-s14-d3-g1",
+              "text": "Hi Owen,",
+              "translationJa": "オーウェンさん、こんにちは。"
+            },
+            {
+              "id": "m04-p7-s14-d3-g2",
+              "text": "Thank you for the prompt heads-up. We are hosting a series of client briefings starting Monday, October 12, and our members rely heavily on the espresso machine during those sessions, so we cannot wait until October 15.",
+              "translationJa": "迅速にご連絡いただきありがとうございます。10月12日（月）から一連のクライアント説明会を開催する予定で、その間メンバーがエスプレッソマシンを頻繁に利用するため、10月15日まで待つことはできません。"
+            },
+            {
+              "id": "m04-p7-s14-d3-g3",
+              "text": "Please go ahead with the dark-roast substitution so everything arrives on October 10. Also, since afternoon decaf demand has increased, could you add two extra bags of Decaf Meadow to our recurring order starting next month? Thanks, Claire Beaumont, Operations Lead",
+              "translationJa": "すべて10月10日に届くよう、深煎りの代替品で進めてください。また、午後のデカフェ需要が増えているため、来月以降の定期注文にデカフェ・メドウを2袋追加していただけますか。オペレーション責任者 クレア・ボーモント"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q191",
+          "number": 191,
+          "stem": "Why did Brightpath Co-Working receive free shipping on order #SR-4812?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It is a first-time corporate customer."
+            },
+            {
+              "id": "B",
+              "text": "The order exceeded the minimum purchase amount."
+            },
+            {
+              "id": "C",
+              "text": "The roaster waived shipping due to a delay."
+            },
+            {
+              "id": "D",
+              "text": "It ordered more than ten bags of dark roast."
+            }
+          ],
+          "answerId": "B",
+          "skill": "内容一致",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s14-d1-n1",
+              "keyPoint": "Subtotal: $293 | Shipping: $0 (Free shipping on orders over $250)"
+            }
+          ],
+          "explanationJa": "注文明細に小計293ドル、250ドル以上の注文で送料無料と記載されているため、Bが正解です。",
+          "translationJa": {
+            "text": "ブライトパス・コワーキングが注文#SR-4812で送料無料になったのはなぜですか。",
+            "choices": {
+              "A": "初めての法人顧客だったから",
+              "B": "注文額が最低購入金額を上回っていたから",
+              "C": "遅延のため焙煎業者が送料を免除したから",
+              "D": "深煎り豆を10袋以上注文したから"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "初回法人顧客向けの送料無料キャンペーンという記述はありません。",
+            "B": "小計293ドルが送料無料の基準である250ドルを超えているため無料になっています。",
+            "C": "10月5日の注文明細時点で既に送料無料であり、10月8日の遅延とは無関係です。",
+            "D": "深煎り豆（SR-204）の注文数量は4袋であり、10袋以上ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "subtotal",
+              "meaningJa": "小計"
+            },
+            {
+              "term": "recurring order",
+              "meaningJa": "定期注文"
+            }
+          ]
+        },
+        {
+          "id": "m04-q192",
+          "number": 192,
+          "stem": "What caused the delay for item SR-204?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Equipment maintenance at the roastery"
+            },
+            {
+              "id": "B",
+              "text": "A shortage of 2-pound packaging bags"
+            },
+            {
+              "id": "C",
+              "text": "A courier strike affecting local deliveries"
+            },
+            {
+              "id": "D",
+              "text": "Unexpectedly high demand from new clients"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s14-d2-g2",
+              "keyPoint": "we had to replace a temperature sensor on our main roaster"
+            }
+          ],
+          "explanationJa": "遅延通知メールに、主力焙煎機の温度センサーを交換する必要があったためと述べられているため、Aが正解です。",
+          "translationJa": {
+            "text": "商品SR-204の遅延の原因は何ですか。",
+            "choices": {
+              "A": "焙煎所での機器メンテナンス",
+              "B": "2ポンド用包装袋の不足",
+              "C": "地元配達に影響する配送業者のストライキ",
+              "D": "新規顧客からの予想外に高い需要"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "主力焙煎機の温度センサー交換は焙煎所での機器メンテナンスに該当します。",
+            "B": "2ポンド用包装袋の不足が遅延の原因であるという記述は文書内にありません。",
+            "C": "配送業者のストライキが地元配達に影響しているという記述はありません。",
+            "D": "新規顧客からの予想外の需要増が遅延の原因であるとは書かれていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "push back",
+              "meaningJa": "（予定などを）後ろ倒しにする"
+            },
+            {
+              "term": "temperature sensor",
+              "meaningJa": "温度センサー"
+            }
+          ]
+        },
+        {
+          "id": "m04-q193",
+          "number": 193,
+          "stem": "Which blend will replace Highland Espresso in the October 10 shipment?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Morning Crest"
+            },
+            {
+              "id": "B",
+              "text": "Decaf Meadow"
+            },
+            {
+              "id": "C",
+              "text": "Summit Dark Roast"
+            },
+            {
+              "id": "D",
+              "text": "Solstice Reserve"
+            }
+          ],
+          "answerId": "C",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s14-d2-g3",
+              "keyPoint": "substitute SR-204 with our in-stock SR-208 (Summit Dark Roast, same $26 per 2-lb bag)"
+            },
+            {
+              "ref": "m04-p7-s14-d3-g3",
+              "keyPoint": "Please go ahead with the dark-roast substitution so everything arrives on October 10."
+            }
+          ],
+          "explanationJa": "返信メールでボーモント氏は深煎りの代替品（オプション2）を選んでいます。案内メールでは代替品はSummit Dark Roastとあるため、Cが正解です。",
+          "translationJa": {
+            "text": "10月10日の出荷でハイランド・エスプレッソの代わりになるブレンドはどれですか。",
+            "choices": {
+              "A": "モーニング・クレスト",
+              "B": "デカフェ・メドウ",
+              "C": "サミット・ダークロースト",
+              "D": "ソルスティス・リザーブ"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "モーニング・クレストは既に注文に含まれている中煎り豆で、代替品ではありません。",
+            "B": "デカフェ・メドウは既に注文に含まれている浅煎りデカフェ豆です。",
+            "C": "案内メールでSR-204の代替品として提案されたのがサミット・ダークローストであり、顧客がこれを承認しました。",
+            "D": "ソルスティス・リザーブという商品名はどの文書にも登場しません。"
+          },
+          "vocabulary": [
+            {
+              "term": "substitute",
+              "meaningJa": "代替する"
+            },
+            {
+              "term": "in-stock",
+              "meaningJa": "在庫のある"
+            }
+          ]
+        },
+        {
+          "id": "m04-q194",
+          "number": 194,
+          "stem": "Why does Ms. Beaumont decline waiting until October 15?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "She wants to avoid an extra shipping fee."
+            },
+            {
+              "id": "B",
+              "text": "Her office will be closed on October 15."
+            },
+            {
+              "id": "C",
+              "text": "She prefers a lighter roast for morning meetings."
+            },
+            {
+              "id": "D",
+              "text": "Her office needs espresso for upcoming client briefings."
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s14-d3-g2",
+              "keyPoint": "We are hosting a series of client briefings starting Monday, October 12, and our members rely heavily on the espresso machine during those sessions, so we cannot wait until October 15."
+            }
+          ],
+          "explanationJa": "10月12日から一連のクライアント説明会があり、メンバーがエスプレッソマシンを頻繁に利用するため15日まで待てないとあるため、Dが正解です。",
+          "translationJa": {
+            "text": "ボーモント氏が10月15日まで待つことを断ったのはなぜですか。",
+            "choices": {
+              "A": "追加送料を避けたいから",
+              "B": "10月15日はオフィスが休業だから",
+              "C": "午前の会議には浅煎りを好むから",
+              "D": "間近のクライアント説明会にエスプレッソが必要だから"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "10月15日の別送も追加送料なしと案内されているため、送料が理由ではありません。",
+            "B": "10月15日にオフィスが休業するという記述はありません。",
+            "C": "浅煎りではなく深煎りの代替品を選んでおり、内容と矛盾します。",
+            "D": "10月12日からのクライアント説明会でエスプレッソマシンを多用するためと明記されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "heads-up",
+              "meaningJa": "事前連絡・注意喚起"
+            },
+            {
+              "term": "client briefing",
+              "meaningJa": "クライアント向け説明会"
+            }
+          ]
+        },
+        {
+          "id": "m04-q195",
+          "number": 195,
+          "stem": "How many bags of Decaf Meadow does Ms. Beaumont want in next month's order?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Two"
+            },
+            {
+              "id": "B",
+              "text": "Five"
+            },
+            {
+              "id": "C",
+              "text": "Three"
+            },
+            {
+              "id": "D",
+              "text": "Six"
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s14-d1-r3",
+              "keyPoint": "SR-309 | Decaf Meadow | Light | 1 lb | 3 | $15"
+            },
+            {
+              "ref": "m04-p7-s14-d3-g3",
+              "keyPoint": "could you add two extra bags of Decaf Meadow to our recurring order starting next month?"
+            }
+          ],
+          "explanationJa": "現在の定期注文ではDecaf Meadowが3袋であり、来月以降に2袋追加してほしいと依頼しているため、合計5袋になります。よってBが正解です。",
+          "translationJa": {
+            "text": "ボーモント氏は来月の注文でデカフェ・メドウを何袋希望していますか。",
+            "choices": {
+              "A": "2袋",
+              "B": "5袋",
+              "C": "3袋",
+              "D": "6袋"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "2袋は追加する数量であり、来月の合計袋数ではありません。",
+            "B": "現在の3袋に2袋を追加するため、合計5袋となります。",
+            "C": "3袋は現在の定期注文数量であり、追加分が反映されていません。",
+            "D": "6袋はモーニング・クレスト（SR-101）の数量であり、デカフェ・メドウではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "demand",
+              "meaningJa": "需要"
+            },
+            {
+              "term": "extra",
+              "meaningJa": "追加の・余分な"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s15",
+      "part": 7,
+      "setting": "地方鉄道中央駅のバリアフリー改修に関するニュース記事、工事スケジュール通知（表）、駅構内ベーカリーカフェ経営者からの家賃減免・案内板設置依頼メール（3文書）。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Northgate Rail Authority / Platform Nine Bakery & Cafe"
+        },
+        {
+          "type": "person",
+          "value": "Martin Kowalski（Project Director, Northgate Rail Authority）/ Priya Nair（Owner, Platform Nine Bakery & Cafe）"
+        },
+        {
+          "type": "date",
+          "value": "July 14（記事）/ July 18（通知）/ July 21（メール）/ August 10（家賃減免申請期限）/ Phase 1: Aug 1–18 / Phase 2: Aug 19–Sep 4（17日間）/ Phase 3: Sep 5–20"
+        },
+        {
+          "type": "rule",
+          "value": "10日間以上連続で店頭アクセスが直接妨げられるテナントは家賃減免基金の対象。Phase 3のみ夜間作業（午後11時〜午前5時）。"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s15-d1",
+          "type": "article",
+          "title": "Northgate Central Station to Undergo Accessibility Upgrades",
+          "titleTranslationJa": "ノースゲート中央駅でバリアフリー改修工事を実施へ",
+          "segments": [
+            {
+              "id": "m04-p7-s15-d1-p1",
+              "text": "NORTHGATE (July 14) — The Northgate Rail Authority announced today that a three-phase renovation of Northgate Central Station will begin on August 1. The project includes installing wider elevators, tactile paving along all concourses, and solar-powered canopy lighting.",
+              "translationJa": "ノースゲート（7月14日）— ノースゲート鉄道公社は本日、ノースゲート中央駅の3段階にわたる改修工事を8月1日に開始すると発表した。本計画には、より広いエレベーターの設置、全コンコースへの点字ブロック敷設、太陽光発電による屋根照明の導入が含まれる。"
+            },
+            {
+              "id": "m04-p7-s15-d1-p2",
+              "text": "Rail service will continue operating on regular schedules throughout the renovation. However, retail tenants located near the East Entrance will experience temporary pedestrian detours during Phase 2. To ease the impact on small businesses, the authority has established a rent-abatement fund for tenants whose storefronts are directly obstructed for more than ten consecutive days.",
+              "translationJa": "改修期間中も列車は通常ダイヤで運行を継続する。ただし、東口付近の商業テナントは第2段階で一時的な歩行者迂回の影響を受ける。小規模事業者への負担を軽減するため、公社は店頭が10日以上連続して直接遮断されるテナント向けの家賃減免基金を設置した。"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s15-d2",
+          "type": "notice",
+          "title": "Northgate Central Station — Tenant Renovation Schedule (July 18)",
+          "titleTranslationJa": "ノースゲート中央駅 — テナント向け改修工事スケジュール（7月18日）",
+          "table": {
+            "columns": [
+              "Phase",
+              "Dates",
+              "Affected Area",
+              "Primary Impact"
+            ],
+            "columnsJa": [
+              "段階",
+              "期間",
+              "対象エリア",
+              "主な影響"
+            ]
+          },
+          "segments": [
+            {
+              "id": "m04-p7-s15-d2-r1",
+              "cells": [
+                "Phase 1",
+                "August 1 – August 18",
+                "West Concourse & Ticket Hall",
+                "Two ticket booths relocated"
+              ],
+              "text": "Phase 1 | August 1 – August 18 | West Concourse & Ticket Hall | Two ticket booths relocated",
+              "translationJa": "第1段階｜8月1日〜8月18日｜西コンコース・券売所｜窓口2か所を移設"
+            },
+            {
+              "id": "m04-p7-s15-d2-r2",
+              "cells": [
+                "Phase 2",
+                "August 19 – September 4",
+                "East Entrance & Retail Corridor",
+                "East Entrance closed; pedestrian detour"
+              ],
+              "text": "Phase 2 | August 19 – September 4 | East Entrance & Retail Corridor | East Entrance closed; pedestrian detour",
+              "translationJa": "第2段階｜8月19日〜9月4日｜東口・商業通路｜東口閉鎖、歩行者迂回"
+            },
+            {
+              "id": "m04-p7-s15-d2-r3",
+              "cells": [
+                "Phase 3",
+                "September 5 – September 20",
+                "Platforms 3 & 4 Canopies",
+                "Overnight work only (11:00 P.M.–5:00 A.M.)"
+              ],
+              "text": "Phase 3 | September 5 – September 20 | Platforms 3 & 4 Canopies | Overnight work only (11:00 P.M.–5:00 A.M.)",
+              "translationJa": "第3段階｜9月5日〜9月20日｜3・4番線ホーム屋根｜夜間作業のみ（午後11時〜午前5時）"
+            },
+            {
+              "id": "m04-p7-s15-d2-n1",
+              "text": "Questions regarding tenant accommodations should be directed to Project Director Martin Kowalski (m.kowalski@northgaterail.gov). Applications for the rent-abatement fund must be submitted no later than August 10.",
+              "translationJa": "テナント対応に関するお問い合わせは、プロジェクト責任者のマーティン・コワルスキー（m.kowalski@northgaterail.gov）までご連絡ください。家賃減免基金の申請書は遅くとも8月10日までに提出する必要があります。"
+            }
+          ]
+        },
+        {
+          "id": "m04-p7-s15-d3",
+          "type": "email",
+          "header": {
+            "to": "m.kowalski@northgaterail.gov",
+            "from": "priya@platformninecafe.com",
+            "date": "July 21",
+            "subject": "East Entrance closure — Platform Nine Bakery & Cafe"
+          },
+          "headerTranslationJa": "宛先：m.kowalski@northgaterail.gov／差出人：priya@platformninecafe.com／日付：7月21日／件名：東口閉鎖について — プラットフォーム・ナイン・ベーカリー＆カフェ",
+          "segments": [
+            {
+              "id": "m04-p7-s15-d3-g1",
+              "text": "Dear Mr. Kowalski,",
+              "translationJa": "コワルスキー様"
+            },
+            {
+              "id": "m04-p7-s15-d3-g2",
+              "text": "I own Platform Nine Bakery & Cafe, located directly inside the East Entrance. According to the July 18 schedule, the East Entrance closure will block direct access to our storefront for 17 consecutive days. Could you please send me the application form for the rent-abatement fund?",
+              "translationJa": "私は東口のすぐ内側に店舗を構えるプラットフォーム・ナイン・ベーカリー＆カフェのオーナーです。7月18日のスケジュールによると、東口の閉鎖により当店への直接アクセスが17日間連続で遮断されます。家賃減免基金の申請書をお送りいただけますでしょうか。"
+            },
+            {
+              "id": "m04-p7-s15-d3-g3",
+              "text": "In addition, we plan to remain open during Phase 2, so I would like to request permission to place a directional sign at the temporary detour entrance to help our regular commuters find us. Thank you for your support. Sincerely, Priya Nair",
+              "translationJa": "加えて、第2段階の期間中も営業を継続する予定ですので、常連の通勤客が当店を見つけやすいよう、仮設の迂回入口に案内板を設置する許可をお願いしたいです。ご支援ありがとうございます。プリヤ・ナイール"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q196",
+          "number": 196,
+          "stem": "What is one goal of the Northgate Central Station renovation?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To improve station accessibility"
+            },
+            {
+              "id": "B",
+              "text": "To add two new commuter rail lines"
+            },
+            {
+              "id": "C",
+              "text": "To expand the number of ticket booths"
+            },
+            {
+              "id": "D",
+              "text": "To relocate all retail shops to the West Concourse"
+            }
+          ],
+          "answerId": "A",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s15-d1-p1",
+              "keyPoint": "Northgate Central Station to Undergo Accessibility Upgrades ... installing wider elevators, tactile paving"
+            }
+          ],
+          "explanationJa": "記事の見出しと第1段落に、広いエレベーターや点字ブロックの設置などバリアフリー改修（accessibility upgrades）を行うとあるため、Aが正解です。",
+          "translationJa": {
+            "text": "ノースゲート中央駅改修工事の目的の1つは何ですか。",
+            "choices": {
+              "A": "駅のバリアフリー性を向上させること",
+              "B": "新しい通勤路線を2本追加すること",
+              "C": "切符売り場の窓口数を増やすこと",
+              "D": "すべての店舗を西コンコースへ移転すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "記事に広いエレベーターや点字ブロックを設置するバリアフリー改修であると明記されています。",
+            "B": "新しい通勤路線の追加については記事にも通知にも記載されていません。",
+            "C": "第1段階では窓口2か所を「移設」するだけで、増設するわけではありません。",
+            "D": "全店舗を西コンコースへ移転するという記述はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "tactile paving",
+              "meaningJa": "点字ブロック"
+            },
+            {
+              "term": "concourse",
+              "meaningJa": "（駅などの）中央通路・コンコース"
+            }
+          ]
+        },
+        {
+          "id": "m04-q197",
+          "number": 197,
+          "stem": "During which phase will construction take place only at night?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Phase 1"
+            },
+            {
+              "id": "B",
+              "text": "Phase 2"
+            },
+            {
+              "id": "C",
+              "text": "Phase 3"
+            },
+            {
+              "id": "D",
+              "text": "All three phases"
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s15-d2-r3",
+              "keyPoint": "Phase 3 | September 5 – September 20 | Platforms 3 & 4 Canopies | Overnight work only (11:00 P.M.–5:00 A.M.)"
+            }
+          ],
+          "explanationJa": "スケジュール表のPhase 3の主な影響欄に「Overnight work only (11:00 P.M.–5:00 A.M.)」とあるため、Cが正解です。",
+          "translationJa": {
+            "text": "夜間のみ工事が行われるのはどの段階ですか。",
+            "choices": {
+              "A": "第1段階",
+              "B": "第2段階",
+              "C": "第3段階",
+              "D": "全3段階"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "第1段階は西コンコースの窓口移設であり、夜間限定とは書かれていません。",
+            "B": "第2段階は東口の閉鎖と歩行者迂回であり、夜間限定ではありません。",
+            "C": "スケジュール表の第3段階に夜間作業のみ（午後11時〜午前5時）と明記されています。",
+            "D": "夜間作業のみと記載されているのは第3段階だけで、全3段階ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "canopy",
+              "meaningJa": "（ホームなどの）屋根・ひさし"
+            },
+            {
+              "term": "overnight",
+              "meaningJa": "夜間の・一晩中の"
+            }
+          ]
+        },
+        {
+          "id": "m04-q198",
+          "number": 198,
+          "stem": "Why does Ms. Nair qualify for the rent-abatement fund?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "She has to close her cafe for all of August."
+            },
+            {
+              "id": "B",
+              "text": "Her shop's access will be blocked for over ten days."
+            },
+            {
+              "id": "C",
+              "text": "Her bakery is located in the West Concourse."
+            },
+            {
+              "id": "D",
+              "text": "Train service to the station will be suspended."
+            }
+          ],
+          "answerId": "B",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s15-d1-p2",
+              "keyPoint": "rent-abatement fund for tenants whose storefronts are directly obstructed for more than ten consecutive days."
+            },
+            {
+              "ref": "m04-p7-s15-d3-g2",
+              "keyPoint": "the East Entrance closure will block direct access to our storefront for 17 consecutive days."
+            }
+          ],
+          "explanationJa": "記事には店頭が10日以上連続して直接遮断されるテナントが対象とあり、ナイール氏の店舗は17日間連続で直接アクセスが遮断されるため対象となります。よってBが正解です。",
+          "translationJa": {
+            "text": "ナイール氏が家賃減免基金の対象となるのはなぜですか。",
+            "choices": {
+              "A": "8月中はカフェをずっと休業しなければならないから",
+              "B": "店舗へのアクセスが10日間を超えて遮断されるから",
+              "C": "ベーカリーが西コンコースにあるから",
+              "D": "駅への列車運行が運休になるから"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ナイール氏は第2段階の期間中も営業を継続する予定であると述べています。",
+            "B": "17日間連続の遮断は、基金の対象条件である「10日超の連続遮断」を満たしています。",
+            "C": "店舗は西コンコースではなく東口のすぐ内側に位置しています。",
+            "D": "記事に列車は改修期間中も通常ダイヤで運行を継続すると明記されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "rent abatement",
+              "meaningJa": "家賃減免"
+            },
+            {
+              "term": "consecutive",
+              "meaningJa": "連続した"
+            }
+          ]
+        },
+        {
+          "id": "m04-q199",
+          "number": 199,
+          "stem": "By what date must Ms. Nair submit her rent-abatement application?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "July 21"
+            },
+            {
+              "id": "B",
+              "text": "August 1"
+            },
+            {
+              "id": "C",
+              "text": "August 19"
+            },
+            {
+              "id": "D",
+              "text": "August 10"
+            }
+          ],
+          "answerId": "D",
+          "skill": "複数文書照合",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s15-d2-n1",
+              "keyPoint": "Applications for the rent-abatement fund must be submitted no later than August 10."
+            },
+            {
+              "ref": "m04-p7-s15-d3-g2",
+              "keyPoint": "Could you please send me the application form for the rent-abatement fund?"
+            }
+          ],
+          "explanationJa": "スケジュール通知の注記に、家賃減免基金の申請書は遅くとも8月10日までに提出する必要があると記載されているため、Dが正解です。",
+          "translationJa": {
+            "text": "ナイール氏はいつまでに家賃減免の申請書を提出しなければなりませんか。",
+            "choices": {
+              "A": "7月21日",
+              "B": "8月1日",
+              "C": "8月19日",
+              "D": "8月10日"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "7月21日はナイール氏が問い合わせメールを送信した日付です。",
+            "B": "8月1日は第1段階の改修工事開始日であり、申請期限ではありません。",
+            "C": "8月19日は東口閉鎖を伴う第2段階の開始日であり、申請期限ではありません。",
+            "D": "通知の注記に「no later than August 10」と提出期限が明記されています。"
+          },
+          "vocabulary": [
+            {
+              "term": "obstruct",
+              "meaningJa": "遮断する・妨げる"
+            },
+            {
+              "term": "detour",
+              "meaningJa": "迂回路・回り道"
+            }
+          ]
+        },
+        {
+          "id": "m04-q200",
+          "number": 200,
+          "stem": "What additional request does Ms. Nair make in her e-mail?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Permission to place a directional sign"
+            },
+            {
+              "id": "B",
+              "text": "Approval to extend her evening hours"
+            },
+            {
+              "id": "C",
+              "text": "Access to a temporary kiosk on Platform 3"
+            },
+            {
+              "id": "D",
+              "text": "A meeting with the station architect"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s15-d3-g3",
+              "keyPoint": "I would like to request permission to place a directional sign at the temporary detour entrance"
+            }
+          ],
+          "explanationJa": "メールの第2段落で、仮設の迂回入口に案内板を設置する許可を求めているため、Aが正解です。",
+          "translationJa": {
+            "text": "ナイール氏はメールの中で他にどのような依頼をしていますか。",
+            "choices": {
+              "A": "案内板を設置する許可",
+              "B": "夜間営業時間を延長する承認",
+              "C": "3番線ホームの仮設売店の利用",
+              "D": "駅設計士との面談"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "仮設の迂回入口に案内板（directional sign）を設置する許可を依頼していると明記されています。",
+            "B": "営業時間を延長したいという記述はメールに含まれていません。",
+            "C": "3番線ホームの仮設売店を利用したいという要望は述べられていません。",
+            "D": "駅設計士との面談を希望するという記述はメール本文に含まれていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "directional sign",
+              "meaningJa": "案内板・道しるべ"
+            },
+            {
+              "term": "commuter",
+              "meaningJa": "通勤客・通学客"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1123 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "setId": "m04-p7-s07",
+      "part": 7,
+      "setting": "地域経済紙の記事。交通局がハーバー湾を横断する新しい電動フェリー路線を開設し、従来のディーゼル船から切り替えて所要時間を短縮する。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Bramwell Transit Authority"
+        },
+        {
+          "type": "person",
+          "value": "Martin Okafor（運行部長）"
+        },
+        {
+          "type": "place",
+          "value": "Harbor Bay / Northpoint Pier（ノースポイント桟橋）/ Eastgate Landing（イーストゲート船着場）"
+        },
+        {
+          "type": "date",
+          "value": "June 10（記事）/ July 15（運航開始）/ July（定期券保持者向け割引期間）"
+        },
+        {
+          "type": "amount",
+          "value": "定員180名×2隻 / 所要時間25分（従来40分）/ 7月中の定期券保持者15%割引"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s07-d1",
+          "type": "article",
+          "title": "Bramwell Transit Authority to Launch Electric Ferry Route",
+          "titleTranslationJa": "ブラムウェル交通局、電動フェリー路線を開設へ",
+          "segments": [
+            {
+              "id": "m04-p7-s07-d1-g1",
+              "text": "BRAMWELL (June 10) — The Bramwell Transit Authority announced today that it will begin operating an all-electric passenger ferry service across Harbor Bay on July 15. Two newly built vessels, each capable of carrying 180 passengers, will connect Northpoint Pier with Eastgate Landing every thirty minutes during weekday commuting hours.",
+              "translationJa": "ブラムウェル（6月10日）— ブラムウェル交通局は本日、7月15日にハーバー湾を横断する完全電動の旅客フェリー運航を開始すると発表した。各180名を乗せられる新造船2隻が、平日の通勤時間帯に30分間隔でノースポイント桟橋とイーストゲート船着場を結ぶ。"
+            },
+            {
+              "id": "m04-p7-s07-d1-g2",
+              "text": "The electric ferries will replace aging diesel boats that have served the route for nearly twenty years. According to Operations Director Martin Okafor, the streamlined hull design and rapid dockside charging will shorten the bay crossing from 40 minutes to 25 minutes while eliminating exhaust emissions along the waterfront.",
+              "translationJa": "電動フェリーは、約20年間この路線で運航されてきた老朽化したディーゼル船に代わるものである。運行部長のマーティン・オカフォー氏によると、流線型の船体設計と桟橋での急速充電により、湾の横断時間が40分から25分に短縮されると同時に、水辺沿いの排気ガスがゼロになるという。"
+            },
+            {
+              "id": "m04-p7-s07-d1-g3",
+              "text": "To encourage commuters to try the upgraded service, the transit authority will offer a 15 percent fare discount throughout July to riders who hold a monthly regional transit pass. Standard ticket prices will remain unchanged for all other passengers.",
+              "translationJa": "アップグレードされた路線の利用を通勤客に促すため、交通局は7月中、地域の月間定期券を持つ利用者に対して運賃を15%割り引く。その他のすべての乗客については通常運賃に変更はない。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q161",
+          "number": 161,
+          "stem": "What is the article mainly about?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The expansion of a waterfront parking garage"
+            },
+            {
+              "id": "B",
+              "text": "A delay in repairing two commuter piers"
+            },
+            {
+              "id": "C",
+              "text": "The launch of a new electric ferry service"
+            },
+            {
+              "id": "D",
+              "text": "A permanent increase in regional transit fares"
+            }
+          ],
+          "answerId": "C",
+          "skill": "主旨",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s07-d1-g1",
+              "keyPoint": "The Bramwell Transit Authority announced today that it will begin operating an all-electric passenger ferry service across Harbor Bay on July 15."
+            }
+          ],
+          "explanationJa": "記事の見出しと第1段落で、ブラムウェル交通局がハーバー湾で新しい電動フェリー路線を運航開始することが中心的に報じられています。",
+          "translationJa": {
+            "text": "この記事は主に何について書かれていますか。",
+            "choices": {
+              "A": "水辺の立体駐車場の拡張",
+              "B": "通勤用桟橋2か所の修理の遅れ",
+              "C": "新しい電動フェリー路線の開設",
+              "D": "地域交通運賃の恒久的な値上げ"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "水辺沿いの排気ガス削減には触れていますが、立体駐車場の拡張については一切書かれていません。",
+            "B": "ノースポイント桟橋とイーストゲート船着場は運航区間として挙げられていますが、修理の遅れは述べられていません。",
+            "C": "7月15日から完全電動の旅客フェリーを運航開始するという記事全体の主題と正確に一致します。",
+            "D": "通常運賃は据え置きで、7月中は定期券保持者向け割引が実施されるため、恒久的な値上げとは反対の内容です。"
+          },
+          "vocabulary": [
+            {
+              "term": "vessel",
+              "meaningJa": "船舶、大型の船"
+            },
+            {
+              "term": "streamlined",
+              "meaningJa": "流線型の、合理化された"
+            },
+            {
+              "term": "exhaust emissions",
+              "meaningJa": "排気ガス"
+            }
+          ]
+        },
+        {
+          "id": "m04-q162",
+          "number": 162,
+          "stem": "What is mentioned about the new electric ferries?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "They will reduce the bay crossing time."
+            },
+            {
+              "id": "B",
+              "text": "They will operate only on weekends."
+            },
+            {
+              "id": "C",
+              "text": "They can carry more than 300 passengers."
+            },
+            {
+              "id": "D",
+              "text": "They will charge overnight at a shipyard."
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s07-d1-g2",
+              "keyPoint": "the streamlined hull design and rapid dockside charging will shorten the bay crossing from 40 minutes to 25 minutes"
+            }
+          ],
+          "explanationJa": "第2段落に、流線型の船体設計と桟橋での急速充電によって湾の横断時間が40分から25分に短縮されると明記されています。",
+          "translationJa": {
+            "text": "新しい電動フェリーについて何が述べられていますか。",
+            "choices": {
+              "A": "湾の横断時間を短縮する。",
+              "B": "週末のみ運航する。",
+              "C": "300名以上の乗客を乗せられる。",
+              "D": "造船所で夜間に充電する。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "shorten the bay crossing from 40 minutes to 25 minutes の内容を正確に言い換えた正解です。",
+            "B": "平日の通勤時間帯に30分間隔で運航すると書かれており、週末のみの運航ではありません。",
+            "C": "新造船は1隻あたり180名定員であり、300名以上乗せられるという記述はありません。",
+            "D": "桟橋での急速充電（rapid dockside charging）とあり、造船所での夜間充電ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "aging",
+              "meaningJa": "老朽化した、古くなった"
+            },
+            {
+              "term": "dockside",
+              "meaningJa": "桟橋の、波止場沿いの"
+            }
+          ]
+        },
+        {
+          "id": "m04-q163",
+          "number": 163,
+          "stem": "What will monthly transit pass holders receive in July?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Priority boarding at Northpoint Pier"
+            },
+            {
+              "id": "B",
+              "text": "A free pass for a companion rider"
+            },
+            {
+              "id": "C",
+              "text": "Complimentary coffee during morning trips"
+            },
+            {
+              "id": "D",
+              "text": "A temporary discount on ferry fares"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s07-d1-g3",
+              "keyPoint": "the transit authority will offer a 15 percent fare discount throughout July to riders who hold a monthly regional transit pass."
+            }
+          ],
+          "explanationJa": "第3段落に、地域の月間定期券保持者に対して7月中に15%の運賃割引を提供すると記されています。",
+          "translationJa": {
+            "text": "月間定期券の保持者は7月に何を受けられますか。",
+            "choices": {
+              "A": "ノースポイント桟橋での優先乗船",
+              "B": "同伴者1名分の無料パス",
+              "C": "朝の便での無料コーヒー",
+              "D": "フェリー運賃の期間限定割引"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ノースポイント桟橋は発着地として挙げられていますが、優先乗船の特典は書かれていません。",
+            "B": "同伴者向けの無料パスについては記事内に言及がありません。",
+            "C": "船内での無料コーヒーなどの飲食サービスについては触れられていません。",
+            "D": "7月中限定で運賃が15%割引になる（a 15 percent fare discount throughout July）内容と一致します。"
+          },
+          "vocabulary": [
+            {
+              "term": "transit pass",
+              "meaningJa": "交通機関の定期券"
+            },
+            {
+              "term": "unchanged",
+              "meaningJa": "変わらない、据え置きの"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s08",
+      "part": 7,
+      "setting": "公立図書館のスタッフ4名によるオンラインチャット。夜の著者講演会の開演前に講堂のプロジェクター電球が切れ、他館からの代替機手配と配布資料の準備で対応する。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Alderbrook Public Library / Westside Branch"
+        },
+        {
+          "type": "person",
+          "value": "Nadia Haddad（イベント担当）/ Derek Wu（AV技術者）/ Clara Novak（館長）/ Samir Patel（受付主任）/ Dr. Evelyn Park（登壇著者）"
+        },
+        {
+          "type": "time",
+          "value": "4:10 P.M.〜4:23 P.M.（チャット）/ 5:15 P.M.（代替機到着見込み）/ 6:00 P.M.（開場）/ 6:30 P.M.（講演開始）"
+        },
+        {
+          "type": "content",
+          "value": "講堂プロジェクターの電球切れ（予備在庫なし）→NovakがWestside分館から携帯用プロジェクターを調達→Wuが5:15に到着次第テスト→Patelが講演スライドの要約シートを印刷して入口で配布"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s08-d1",
+          "type": "chat",
+          "header": "Alderbrook Public Library — Evening Event Chat",
+          "headerTranslationJa": "アルダーブルック公立図書館 — 夜間イベントチャット",
+          "segments": [
+            {
+              "id": "m04-p7-s08-d1-g1",
+              "text": "Nadia Haddad (4:10 P.M.): Hi everyone. I just ran a quick sound and video check in the main auditorium for Dr. Evelyn Park's talk tonight, and the ceiling projector won't turn on.",
+              "translationJa": "ナディア・ハダド（4:10）：皆さんこんにちは。今夜のイヴリン・パーク博士の講演会に向けて大講堂で音響と映像の簡単な確認をしたところ、天井のプロジェクターの電源が入りません。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g2",
+              "text": "Derek Wu (4:12 P.M.): I took a look at the unit five minutes ago. The lamp has burned out, and unfortunately our supply closet is out of replacement bulbs for that model.",
+              "translationJa": "デレク・ウー（4:12）：5分前に本体を確認しました。電球が切れていて、あいにく備品庫にその機種用の交換電球の在庫がありません。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g3",
+              "text": "Nadia Haddad (4:14 P.M.): That's tough—Dr. Park has historical maps she plans to show during the presentation. Could we borrow the portable projector from the Westside Branch?",
+              "translationJa": "ナディア・ハダド（4:14）：困りましたね。パーク博士は講演中に歴史地図を映す予定なんです。ウェストサイド分館から携帯用プロジェクターを借りられないでしょうか。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g4",
+              "text": "Clara Novak (4:15 P.M.): I'm on it. I'll call the Westside desk right now and drive over to pick it up myself. I should be back here by 5:15 P.M.",
+              "translationJa": "クララ・ノヴァク（4:15）：私に任せて。今すぐウェストサイドの受付に電話して、自分で車を出して取りに行きます。5時15分までには戻れるはずです。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g5",
+              "text": "Derek Wu (4:17 P.M.): Sounds great, Clara. As soon as you bring it in, I'll connect it to the podium laptop and test the display well before doors open at 6:00 P.M.",
+              "translationJa": "デレク・ウー（4:17）：助かります、クララ。持ってきていただいたらすぐに演台のノートパソコンにつないで、6時の開場よりずっと前に映写をテストします。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g6",
+              "text": "Samir Patel (4:19 P.M.): Just in case there are any technical hiccups, I can print copies of Dr. Park's map handout and hand them out at the auditorium entrance.",
+              "translationJa": "サミール・パテル（4:19）：念のため技術的な不具合に備えて、パーク博士の地図の配布資料を印刷して講堂の入口で配っておきましょうか。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g7",
+              "text": "Nadia Haddad (4:21 P.M.): That's a wonderful backup plan, Samir. We have 90 registered guests, so please make 100 copies. Dr. Park's talk begins at 6:30 P.M.",
+              "translationJa": "ナディア・ハダド（4:21）：素晴らしい予備案ですね、サミール。登録済みの来場者が90名なので、100部印刷をお願いします。パーク博士の講演は6時30分開始です。"
+            },
+            {
+              "id": "m04-p7-s08-d1-g8",
+              "text": "Samir Patel (4:23 P.M.): Will do. I'm heading to the copy room now.",
+              "translationJa": "サミール・パテル（4:23）：承知しました。今からコピー室に向かいます。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q164",
+          "number": 164,
+          "stem": "What problem does Ms. Haddad report?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The guest speaker will arrive late."
+            },
+            {
+              "id": "B",
+              "text": "The auditorium projector is not working."
+            },
+            {
+              "id": "C",
+              "text": "The microphone battery needs charging."
+            },
+            {
+              "id": "D",
+              "text": "The auditorium lacks enough seating."
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s08-d1-g1",
+              "keyPoint": "the ceiling projector won't turn on."
+            }
+          ],
+          "explanationJa": "4時10分のハダド氏の発言で、大講堂の天井プロジェクターの電源が入らないと報告しています。",
+          "translationJa": {
+            "text": "ハダド氏はどのような問題を報告していますか。",
+            "choices": {
+              "A": "招へい講師の到着が遅れる。",
+              "B": "講堂のプロジェクターが作動しない。",
+              "C": "マイクの電池を充電する必要がある。",
+              "D": "講堂の座席数が不足している。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "パーク博士が遅刻するという記述はなく、講演は予定通り6時30分に始まる予定です。",
+            "B": "the ceiling projector won't turn on（天井プロジェクターの電源が入らない）の内容と一致します。",
+            "C": "音響と映像の確認をしたとはありますが、マイクの電池切れについては書かれていません。",
+            "D": "登録来場者は90名とありますが、講堂の座席が不足しているという言及はありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "auditorium",
+              "meaningJa": "講堂、大ホール"
+            },
+            {
+              "term": "burn out",
+              "meaningJa": "（電球などが）切れる、焼き切れる"
+            }
+          ]
+        },
+        {
+          "id": "m04-q165",
+          "number": 165,
+          "stem": "At 4:15 P.M., what does Ms. Novak most likely mean when she writes, \"I'm on it\"?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "She is ordering replacement bulbs online."
+            },
+            {
+              "id": "B",
+              "text": "She is testing the podium laptop."
+            },
+            {
+              "id": "C",
+              "text": "She is moving the talk to another room."
+            },
+            {
+              "id": "D",
+              "text": "She will retrieve a projector from another branch."
+            }
+          ],
+          "answerId": "D",
+          "skill": "発言意図",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s08-d1-g3",
+              "keyPoint": "Could we borrow the portable projector from the Westside Branch?"
+            },
+            {
+              "ref": "m04-p7-s08-d1-g4",
+              "keyPoint": "I'm on it. I'll call the Westside desk right now and drive over to pick it up myself."
+            }
+          ],
+          "explanationJa": "4時14分にハダド氏がウェストサイド分館から携帯用プロジェクターを借りられないかと提案した直後、ノヴァク氏が「I'm on it（私に任せて／すぐ対応する）」と答え、分館に電話して車で取りに行くと続けています。",
+          "translationJa": {
+            "text": "4時15分にノヴァク氏が「I'm on it」と書いた意図として最も可能性が高いのはどれですか。",
+            "choices": {
+              "A": "オンラインで交換用電球を注文している。",
+              "B": "演台のノートパソコンをテストしている。",
+              "C": "講演会を別の部屋へ移している。",
+              "D": "他の分館からプロジェクターを取ってくる。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "交換用電球の在庫がないことはウー氏が述べていますが、ノヴァク氏がオンライン注文するとは書かれていません。",
+            "B": "演台のノートパソコンへの接続とテストを行うのはウー氏であり、ノヴァク氏ではありません。",
+            "C": "会場を別室へ変更するという案はチャット内で一切出ていません。",
+            "D": "ウェストサイド分館から携帯用プロジェクターを借りる提案に対し、すぐ連絡して車で取りに行くと引き受ける意図です。"
+          },
+          "vocabulary": [
+            {
+              "term": "be on it",
+              "meaningJa": "すぐに取り掛かる、任せてくれ"
+            },
+            {
+              "term": "portable",
+              "meaningJa": "持ち運びできる、携帯用の"
+            }
+          ]
+        },
+        {
+          "id": "m04-q166",
+          "number": 166,
+          "stem": "What does Mr. Patel offer to do?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Print and distribute copies of the speaker's maps"
+            },
+            {
+              "id": "B",
+              "text": "Drive to the Westside Branch for equipment"
+            },
+            {
+              "id": "C",
+              "text": "Greet Dr. Park at the main parking lot"
+            },
+            {
+              "id": "D",
+              "text": "Send an e-mail update to registered guests"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s08-d1-g6",
+              "keyPoint": "I can print copies of Dr. Park's map handout and hand them out at the auditorium entrance."
+            }
+          ],
+          "explanationJa": "4時19分のパテル氏の発言に、技術的な不具合に備えてパーク博士の地図の配布資料を印刷し、講堂の入口で配ると申し出る記述があります。",
+          "translationJa": {
+            "text": "パテル氏は何をすると申し出ていますか。",
+            "choices": {
+              "A": "講師の地図資料を印刷して配布する",
+              "B": "機材を取りにウェストサイド分館へ車で行く",
+              "C": "正面駐車場でパーク博士を出迎える",
+              "D": "登録済みの来場者にメールで連絡を送る"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "print copies of Dr. Park's map handout and hand them out at the auditorium entrance の内容と一致します。",
+            "B": "ウェストサイド分館へ車で取りに行くのはノヴァク氏であり、パテル氏ではありません。",
+            "C": "駐車場でパーク博士を出迎えるという記述はチャット内にありません。",
+            "D": "登録来場者が90名いるとは述べられていますが、メールで連絡を送るという提案は出ていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "hiccup",
+              "meaningJa": "ちょっとした不具合、小さな支障"
+            },
+            {
+              "term": "handout",
+              "meaningJa": "配布資料、プリント"
+            }
+          ]
+        },
+        {
+          "id": "m04-q167",
+          "number": 167,
+          "stem": "When is Dr. Park's talk scheduled to begin?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "At 5:15 P.M."
+            },
+            {
+              "id": "B",
+              "text": "At 6:00 P.M."
+            },
+            {
+              "id": "C",
+              "text": "At 6:30 P.M."
+            },
+            {
+              "id": "D",
+              "text": "At 7:00 P.M."
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s08-d1-g7",
+              "keyPoint": "Dr. Park's talk begins at 6:30 P.M."
+            }
+          ],
+          "explanationJa": "4時21分のハダド氏の発言に、パーク博士の講演は6時30分に始まる（begins at 6:30 P.M.）と明記されています。",
+          "translationJa": {
+            "text": "パーク博士の講演は何時に始まる予定ですか。",
+            "choices": {
+              "A": "午後5時15分",
+              "B": "午後6時00分",
+              "C": "午後6時30分",
+              "D": "午後7時00分"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "5時15分はノヴァク氏がウェストサイド分館からプロジェクターを持って戻る予定時刻です。",
+            "B": "6時00分は講堂の開場時刻（doors open at 6:00 P.M.）であり、講演開始時刻ではありません。",
+            "C": "Dr. Park's talk begins at 6:30 P.M. と完全に一致する正解です。",
+            "D": "午後7時00分はチャット内に登場しない時刻であり、講演開始時刻とは異なります。"
+          },
+          "vocabulary": [
+            {
+              "term": "backup plan",
+              "meaningJa": "予備計画、代替案"
+            },
+            {
+              "term": "registered",
+              "meaningJa": "事前登録済みの"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s09",
+      "part": 7,
+      "setting": "音響機器メーカーのプレスリリース。ポッドキャスト制作者や音響技術者向けの新型スタジオヘッドホン発売、旧機種の下取り割引、シカゴの展示会での試聴ブース出展を発表する。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Kestrel Audio Labs（ミネアポリス本社）"
+        },
+        {
+          "type": "person",
+          "value": "Rachel Sato（最高製品責任者）"
+        },
+        {
+          "type": "product",
+          "value": "Kestrel Studio Pro 4（スタジオヘッドホン）"
+        },
+        {
+          "type": "date",
+          "value": "August 18（発表日）/ September 5（発売日）/ September 19–21（Midwest Sound Expo・シカゴ）/ October 31（下取り期限）"
+        },
+        {
+          "type": "amount",
+          "value": "小売価格290ドル / 旧機種下取りで60ドル割引"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s09-d1",
+          "type": "press_release",
+          "header": "FOR IMMEDIATE RELEASE — August 18\nKestrel Audio Labs Unveils Studio Pro 4 Headphones",
+          "headerTranslationJa": "即時発表 — 8月18日\nケストレル・オーディオ・ラボ、ヘッドホン「Studio Pro 4」を発表",
+          "segments": [
+            {
+              "id": "m04-p7-s09-d1-g1",
+              "text": "MINNEAPOLIS — Kestrel Audio Labs today introduced the Studio Pro 4, a closed-back reference headphone engineered specifically for podcast producers, broadcast hosts, and independent sound engineers. — [1] — The new model will be available through authorized retailers and the company's online store beginning September 5 at a retail price of $290.",
+              "translationJa": "ミネアポリス — ケストレル・オーディオ・ラボは本日、ポッドキャスト制作者、放送司会者、独立系の音響技術者向けに特別設計された密閉型リファレンスヘッドホン「Studio Pro 4」を発表した。— [1] — この新モデルは9月5日から正規販売店および同社オンラインストアにて、小売価格290ドルで販売される。"
+            },
+            {
+              "id": "m04-p7-s09-d1-g2",
+              "text": "Built with a lightweight aluminum frame and custom 45-millimeter drivers, the Studio Pro 4 delivers balanced vocal clarity while blocking outside studio noise. — [2] — \"Audio creators often spend six or more hours a day editing recordings,\" said Chief Product Officer Rachel Sato. — [3] —",
+              "translationJa": "軽量アルミフレームと特注の45ミリメートルドライバーを採用したStudio Pro 4は、外部のスタジオ雑音を遮断しながらバランスの取れた明瞭な音声を実現する。— [2] — 最高製品責任者のレイチェル・サトウ氏は「音声クリエイターは1日に6時間以上も録音の編集に費やすことがよくあります」と述べた。— [3] —"
+            },
+            {
+              "id": "m04-p7-s09-d1-g3",
+              "text": "To celebrate the launch, Kestrel Audio Labs is offering a $60 trade-in credit to customers who return any earlier Kestrel headphone model through October 31. — [4] — Industry professionals can also test the Studio Pro 4 in person at Kestrel's demonstration booth during the Midwest Sound Expo in Chicago from September 19 to 21.",
+              "translationJa": "発売を記念し、ケストレル・オーディオ・ラボは10月31日までに旧型のケストレル製ヘッドホンを返送した顧客に対し、60ドルの下取り割引を提供する。— [4] — また、業界関係者は9月19日から21日にシカゴで開催されるミッドウェスト・サウンド・エキスポのケストレル社デモブースで、Studio Pro 4を実際に試聴することもできる。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q168",
+          "number": 168,
+          "stem": "What is the purpose of the press release?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To recruit sound engineers in Minneapolis"
+            },
+            {
+              "id": "B",
+              "text": "To announce a new model of studio headphones"
+            },
+            {
+              "id": "C",
+              "text": "To report quarterly revenue from online sales"
+            },
+            {
+              "id": "D",
+              "text": "To promote a new podcast hosting platform"
+            }
+          ],
+          "answerId": "B",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s09-d1-g1",
+              "keyPoint": "Kestrel Audio Labs today introduced the Studio Pro 4, a closed-back reference headphone"
+            }
+          ],
+          "explanationJa": "見出しと第1段落で、ケストレル・オーディオ・ラボが新型スタジオヘッドホン「Studio Pro 4」を発表することが主目的として述べられています。",
+          "translationJa": {
+            "text": "このプレスリリースの目的は何ですか。",
+            "choices": {
+              "A": "ミネアポリスで音響技術者を募集すること",
+              "B": "スタジオヘッドホンの新モデルを発表すること",
+              "C": "オンライン販売の四半期収益を報告すること",
+              "D": "新しいポッドキャスト配信プラットフォームを宣伝すること"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "ミネアポリスは発信地であり音響技術者は対象顧客ですが、求人募集の内容ではありません。",
+            "B": "introduced the Studio Pro 4, a closed-back reference headphone の内容と一致します。",
+            "C": "オンラインストアでの発売には触れていますが、四半期収益の報告はありません。",
+            "D": "ポッドキャスト制作者向けの製品ですが、配信プラットフォームの宣伝ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "unveil",
+              "meaningJa": "〜を初公開する、発表する"
+            },
+            {
+              "term": "authorized retailer",
+              "meaningJa": "正規販売店"
+            }
+          ]
+        },
+        {
+          "id": "m04-q169",
+          "number": 169,
+          "stem": "Who is eligible for the $60 credit?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Customers who trade in an older Kestrel model"
+            },
+            {
+              "id": "B",
+              "text": "Visitors who register early for the Chicago expo"
+            },
+            {
+              "id": "C",
+              "text": "Buyers who purchase two pairs before September 5"
+            },
+            {
+              "id": "D",
+              "text": "Students enrolled in broadcast audio programs"
+            }
+          ],
+          "answerId": "A",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s09-d1-g3",
+              "keyPoint": "offering a $60 trade-in credit to customers who return any earlier Kestrel headphone model through October 31."
+            }
+          ],
+          "explanationJa": "第3段落に、10月31日までに旧型のケストレル製ヘッドホンを返送した顧客に60ドルの下取り割引を提供すると明記されています。",
+          "translationJa": {
+            "text": "60ドルの割引を受けられるのは誰ですか。",
+            "choices": {
+              "A": "旧型のケストレル製モデルを下取りに出す顧客",
+              "B": "シカゴの展示会に早期登録する来場者",
+              "C": "9月5日以前に2台購入する客",
+              "D": "放送音響プログラムに在籍する学生"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "customers who return any earlier Kestrel headphone model の内容を正確に言い換えた正解です。",
+            "B": "シカゴの展示会では試聴ブースが出展されますが、早期登録者への60ドル割引は書かれていません。",
+            "C": "9月5日は発売日であり、2台同時購入による割引条件は記載されていません。",
+            "D": "学生向けの学割プログラムについてはプレスリリース内で言及されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "trade-in credit",
+              "meaningJa": "下取り割引額、下取りクレジット"
+            },
+            {
+              "term": "in person",
+              "meaningJa": "実際に、直接"
+            }
+          ]
+        },
+        {
+          "id": "m04-q170",
+          "number": 170,
+          "stem": "What will Kestrel Audio Labs do at the Midwest Sound Expo?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Host a workshop on aluminum manufacturing"
+            },
+            {
+              "id": "B",
+              "text": "Announce the winner of a podcast contest"
+            },
+            {
+              "id": "C",
+              "text": "Collect used headphones for recycling"
+            },
+            {
+              "id": "D",
+              "text": "Allow attendees to try the new headphones"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s09-d1-g3",
+              "keyPoint": "Industry professionals can also test the Studio Pro 4 in person at Kestrel's demonstration booth during the Midwest Sound Expo in Chicago"
+            }
+          ],
+          "explanationJa": "第3段落の末尾に、シカゴのミッドウェスト・サウンド・エキスポのデモブースで来場者がStudio Pro 4を実際に試聴できると記されています。",
+          "translationJa": {
+            "text": "ケストレル・オーディオ・ラボはミッドウェスト・サウンド・エキスポで何をしますか。",
+            "choices": {
+              "A": "アルミ製造に関するワークショップを開催する",
+              "B": "ポッドキャストコンテストの受賞者を発表する",
+              "C": "リサイクル用の中古ヘッドホンを回収する",
+              "D": "来場者が新型ヘッドホンを試せるようにする"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "製品にアルミフレームが使われていますが、アルミ製造のワークショップ開催については書かれていません。",
+            "B": "ポッドキャスト制作者は想定ユーザーですが、コンテスト受賞者の発表は記載されていません。",
+            "C": "旧機種の下取りプログラムはありますが、展示会でリサイクル回収を行うとは述べられていません。",
+            "D": "test the Studio Pro 4 in person at Kestrel's demonstration booth の内容と一致する正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "demonstration booth",
+              "meaningJa": "実演・試聴ブース"
+            },
+            {
+              "term": "clarity",
+              "meaningJa": "明瞭さ、クリアさ"
+            }
+          ]
+        },
+        {
+          "id": "m04-q171",
+          "number": 171,
+          "stem": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"Because the ear cushions are made of breathable memory foam, they stay comfortable throughout those long sessions.\"",
+          "choices": [
+            {
+              "id": "A",
+              "text": "[1]"
+            },
+            {
+              "id": "B",
+              "text": "[2]"
+            },
+            {
+              "id": "C",
+              "text": "[3]"
+            },
+            {
+              "id": "D",
+              "text": "[4]"
+            }
+          ],
+          "answerId": "C",
+          "skill": "文挿入",
+          "difficulty": "hard",
+          "evidence": [
+            {
+              "ref": "m04-p7-s09-d1-g2",
+              "keyPoint": "\"Audio creators often spend six or more hours a day editing recordings,\" said Chief Product Officer Rachel Sato. — [3] —"
+            }
+          ],
+          "explanationJa": "挿入文中の \"those long sessions\"（それらの長時間の作業）は、直前のサトウ氏の発言にある \"six or more hours a day editing recordings\"（1日に6時間以上の録音編集）を明確に指しています。したがって[3]に入れるのが最も自然です。",
+          "translationJa": {
+            "text": "次の文は、[1]、[2]、[3]、[4]のどの位置に入れるのが最も適切ですか。\n「イヤーパッドには通気性のある低反発フォームが使われているため、そうした長時間の作業中も快適さが保たれます。」"
+          },
+          "choiceExplanationsJa": {
+            "A": "[1]の直前は製品発表の概要であり、\"those long sessions\" が指す長時間の編集作業がまだ登場していません。",
+            "B": "[2]の直前はフレームやドライバーの音質説明であり、長時間の作業（those long sessions）の先行詞がありません。",
+            "C": "[3]の直前で1日6時間以上の録音編集に触れており、\"those long sessions\" が自然につながる正解位置です。",
+            "D": "[4]の直前は60ドルの下取り割引の話題であり、装着感や長時間編集の話とは文脈がつながりません。"
+          },
+          "vocabulary": [
+            {
+              "term": "breathable",
+              "meaningJa": "通気性のある"
+            },
+            {
+              "term": "memory foam",
+              "meaningJa": "低反発フォーム"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p7-s10",
+      "part": 7,
+      "setting": "商業清掃会社から医療クリニックの施設管理者へのビジネスレター。四半期ごとの徹底清掃の日程、週末警備に合わせた開始時刻の調整、新しい無香料の医療水準消毒剤の使用、入館証の確認依頼を伝える。",
+      "factSheet": [
+        {
+          "type": "organization",
+          "value": "Solstice Commercial Cleaning（差出人）/ Harborview Medical Clinic（宛先）"
+        },
+        {
+          "type": "person",
+          "value": "Brenda Alvarez（アカウントディレクター）/ Kenji Takahashi（Harborview Medical Clinic 施設管理者）"
+        },
+        {
+          "type": "date",
+          "value": "November 4（手紙の日付）/ Saturday, November 14（徹底清掃日）/ November 10（入館証確認期限）"
+        },
+        {
+          "type": "time",
+          "value": "7:30 A.M.〜1:00 P.M.（変更後：従来7:00 A.M.〜12:30 P.M.）"
+        },
+        {
+          "type": "amount",
+          "value": "5名体制の清掃チーム / 料金変更なし"
+        }
+      ],
+      "passages": [
+        {
+          "id": "m04-p7-s10-d1",
+          "type": "letter",
+          "header": "November 4\nMr. Kenji Takahashi\nFacilities Manager, Harborview Medical Clinic\n850 Bayfront Avenue\nPortland, OR 97205",
+          "headerTranslationJa": "11月4日\nタカハシ・ケンジ様\nハーバービュー医療クリニック 施設管理者\nオレゴン州ポートランド ベイフロント・アベニュー 850",
+          "segments": [
+            {
+              "id": "m04-p7-s10-d1-g1",
+              "text": "Dear Mr. Takahashi,\nI am writing to confirm the schedule for Harborview Medical Clinic's quarterly deep-cleaning service, set for Saturday, November 14. Our five-person crew will thoroughly sanitize all examination rooms, waiting areas, and staff break rooms.",
+              "translationJa": "タカハシ様\n11月14日（土）に予定されているハーバービュー医療クリニックの四半期ごとの徹底清掃サービスの日程を確認するため、ご連絡いたしました。弊社5名のチームが、すべての診察室、待合室、およびスタッフ休憩室を徹底的に消毒いたします。"
+            },
+            {
+              "id": "m04-p7-s10-d1-g2",
+              "text": "Please note one slight change to our usual Saturday hours. Because your building's weekend security check-in now opens at 7:30 A.M., we have shifted our service window from 7:00 A.M.–12:30 P.M. to 7:30 A.M.–1:00 P.M. There is no change to the total service time or your contracted rate.",
+              "translationJa": "通常の土曜日の時間帯について1点わずかな変更がございます。貴院ビルの週末警備受付が現在午前7時30分開始となっているため、作業時間帯を午前7時〜午後12時30分から午前7時30分〜午後1時へと変更いたしました。総作業時間およびご契約料金に変更はございません。"
+            },
+            {
+              "id": "m04-p7-s10-d1-g3",
+              "text": "During this visit, we will also begin using our new plant-derived disinfectant solution across all patient areas. The product is completely unscented, leaves no residue on medical equipment surfaces, and meets hospital-grade sanitation standards.",
+              "translationJa": "また今回の訪問より、すべての患者エリアで弊社の新しい植物由来消毒液の使用を開始いたします。本製品は完全無香料で、医療機器の表面に跡を残さず、病院水準の衛生基準を満たしております。"
+            },
+            {
+              "id": "m04-p7-s10-d1-g4",
+              "text": "To ensure smooth entry on November 14, please confirm that temporary visitor badges will be ready for our five crew members by Tuesday, November 10. You may reply directly to balvarez@solsticeclean.com or call me at 503-555-0162 with any questions.\n\nSincerely,\nBrenda Alvarez\nAccount Director\nSolstice Commercial Cleaning",
+              "translationJa": "11月14日の円滑な入館のため、11月10日（火）までに弊社作業員5名分の臨時入館証が用意されることをご確認いただけますでしょうか。ご不明な点がございましたら、balvarez@solsticeclean.com へ直接ご返信いただくか、503-555-0162 までお電話ください。\n\n敬具\nブレンダ・アルバレス\nアカウントディレクター\nソルスティス・コマーシャル・クリーニング"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q172",
+          "number": 172,
+          "stem": "Why did Ms. Alvarez write the letter?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "To confirm details of an upcoming deep cleaning"
+            },
+            {
+              "id": "B",
+              "text": "To announce an increase in quarterly cleaning fees"
+            },
+            {
+              "id": "C",
+              "text": "To apologize for a missed Saturday appointment"
+            },
+            {
+              "id": "D",
+              "text": "To request repairs to the clinic's break rooms"
+            }
+          ],
+          "answerId": "A",
+          "skill": "目的",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s10-d1-g1",
+              "keyPoint": "I am writing to confirm the schedule for Harborview Medical Clinic's quarterly deep-cleaning service, set for Saturday, November 14."
+            }
+          ],
+          "explanationJa": "第1段落で、11月14日に予定されている四半期ごとの徹底清掃の日程と詳細を確認するために手紙を書いたと明記されています。",
+          "translationJa": {
+            "text": "アルバレス氏がこの手紙を書いた理由は何ですか。",
+            "choices": {
+              "A": "予定されている徹底清掃の詳細を確認するため",
+              "B": "四半期ごとの清掃料金の値上げを通知するため",
+              "C": "土曜日の予約を忘れたことを謝罪するため",
+              "D": "クリニックの休憩室の修理を依頼するため"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "confirm the schedule for Harborview Medical Clinic's quarterly deep-cleaning service の内容と一致します。",
+            "B": "第2段落に契約料金の変更はない（no change to ... your contracted rate）とあり、値上げ通知ではありません。",
+            "C": "予定を忘れた謝罪ではなく、今後の11月14日の作業に関する事前確認です。",
+            "D": "スタッフ休憩室は清掃対象として挙げられていますが、修理を依頼する内容ではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "quarterly",
+              "meaningJa": "四半期ごとの、年4回の"
+            },
+            {
+              "term": "sanitize",
+              "meaningJa": "〜を消毒する、衛生的にする"
+            }
+          ]
+        },
+        {
+          "id": "m04-q173",
+          "number": 173,
+          "stem": "Why was the Saturday start time moved to 7:30 A.M.?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "The crew has another morning job nearby."
+            },
+            {
+              "id": "B",
+              "text": "The clinic added evening patient hours."
+            },
+            {
+              "id": "C",
+              "text": "The building's weekend security opens later."
+            },
+            {
+              "id": "D",
+              "text": "The new disinfectant requires less drying time."
+            }
+          ],
+          "answerId": "C",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s10-d1-g2",
+              "keyPoint": "Because your building's weekend security check-in now opens at 7:30 A.M., we have shifted our service window from 7:00 A.M.–12:30 P.M. to 7:30 A.M.–1:00 P.M."
+            }
+          ],
+          "explanationJa": "第2段落に、ビルの週末警備受付が午前7時30分開始になったため、作業開始時刻を午前7時から7時30分へずらしたと説明されています。",
+          "translationJa": {
+            "text": "土曜日の開始時刻が午前7時30分に変更されたのはなぜですか。",
+            "choices": {
+              "A": "作業チームが近くで別の朝の仕事を持っているから。",
+              "B": "クリニックが夜間の診療時間を追加したから。",
+              "C": "ビルの週末警備の開始時刻が遅くなったから。",
+              "D": "新しい消毒液の乾燥時間が短くて済むから。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "他の現場での朝の仕事があるという記述は手紙の中にありません。",
+            "B": "クリニックの夜間診療時間の追加については一切触れられていません。",
+            "C": "weekend security check-in now opens at 7:30 A.M. の理由を正確に言い換えた正解です。",
+            "D": "新しい消毒液の乾燥時間に関する言及はなく、総作業時間も変更されていません。"
+          },
+          "vocabulary": [
+            {
+              "term": "service window",
+              "meaningJa": "作業時間帯、サービス対応時間枠"
+            },
+            {
+              "term": "contracted rate",
+              "meaningJa": "契約料金"
+            }
+          ]
+        },
+        {
+          "id": "m04-q174",
+          "number": 174,
+          "stem": "What is mentioned about the new cleaning solution?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "It is available only for break rooms."
+            },
+            {
+              "id": "B",
+              "text": "It has no scent and meets hospital standards."
+            },
+            {
+              "id": "C",
+              "text": "It costs extra under the current contract."
+            },
+            {
+              "id": "D",
+              "text": "It must be supplied by the clinic staff."
+            }
+          ],
+          "answerId": "B",
+          "skill": "詳細",
+          "difficulty": "medium",
+          "evidence": [
+            {
+              "ref": "m04-p7-s10-d1-g3",
+              "keyPoint": "The product is completely unscented, leaves no residue on medical equipment surfaces, and meets hospital-grade sanitation standards."
+            }
+          ],
+          "explanationJa": "第3段落に、新しい植物由来消毒液は完全無香料（completely unscented）で、病院水準の衛生基準を満たしている（meets hospital-grade sanitation standards）と記されています。",
+          "translationJa": {
+            "text": "新しい清掃用消毒液について何が述べられていますか。",
+            "choices": {
+              "A": "休憩室専用として使われる。",
+              "B": "無香料で病院水準の基準を満たしている。",
+              "C": "現行契約では追加料金がかかる。",
+              "D": "クリニックのスタッフが用意する必要がある。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "すべての患者エリア（across all patient areas）で使用するとあり、休憩室専用ではありません。",
+            "B": "completely unscented と meets hospital-grade sanitation standards の内容と一致します。",
+            "C": "第2段落で契約料金に変更はないと述べられており、追加料金がかかるという記述はありません。",
+            "D": "清掃会社の新しい消毒液（our new plant-derived disinfectant solution）であり、クリニック側が用意するものではありません。"
+          },
+          "vocabulary": [
+            {
+              "term": "unscented",
+              "meaningJa": "無香料の"
+            },
+            {
+              "term": "residue",
+              "meaningJa": "残留物、拭き跡"
+            }
+          ]
+        },
+        {
+          "id": "m04-q175",
+          "number": 175,
+          "stem": "What is Mr. Takahashi asked to do by November 10?",
+          "choices": [
+            {
+              "id": "A",
+              "text": "Sign an updated annual cleaning contract"
+            },
+            {
+              "id": "B",
+              "text": "Clear medical equipment from waiting areas"
+            },
+            {
+              "id": "C",
+              "text": "Submit payment for the November service"
+            },
+            {
+              "id": "D",
+              "text": "Confirm visitor badges for the cleaning crew"
+            }
+          ],
+          "answerId": "D",
+          "skill": "詳細",
+          "difficulty": "easy",
+          "evidence": [
+            {
+              "ref": "m04-p7-s10-d1-g4",
+              "keyPoint": "please confirm that temporary visitor badges will be ready for our five crew members by Tuesday, November 10."
+            }
+          ],
+          "explanationJa": "第4段落に、11月10日（火）までに作業員5名分の臨時入館証が用意されることを確認してほしいと明記されています。",
+          "translationJa": {
+            "text": "タカハシ氏は11月10日までに何をするよう求められていますか。",
+            "choices": {
+              "A": "改定された年間清掃契約書に署名する",
+              "B": "待合室から医療機器を片付ける",
+              "C": "11月分のサービス料金を支払う",
+              "D": "清掃チーム用の入館証を確認する"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "年間契約書の更新や署名を求める記述は手紙の中にありません。",
+            "B": "医療機器の表面に跡を残さないとは書かれていますが、待合室から片付ける依頼はありません。",
+            "C": "11月分の料金支払い期限については言及されていません。",
+            "D": "confirm that temporary visitor badges will be ready for our five crew members by Tuesday, November 10 と一致する正解です。"
+          },
+          "vocabulary": [
+            {
+              "term": "temporary",
+              "meaningJa": "臨時の、一時的な"
+            },
+            {
+              "term": "crew member",
+              "meaningJa": "作業員、チームメンバー"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

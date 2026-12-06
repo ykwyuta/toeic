@@ -31,6 +31,11 @@ EXAMS = {
         "release": ROOT / "dist/listening/l03/r1",
         "parts": {1: ("part1.txt",), 2: ("part2.txt",), 3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
     },
+    "l04": {
+        "examId": "listening-04", "prefix": "l04", "seed": 24681, "source": SOURCE / "l04",
+        "release": ROOT / "dist/listening/l04/r1",
+        "parts": {1: ("part1.txt",), 2: ("part2.txt",), 3: ("part3-a.txt", "part3-b.txt"), 4: ("part4-a.txt", "part4-b.txt")},
+    },
 }
 VOICES = {
     "f": ("af_heart", "en-US"),

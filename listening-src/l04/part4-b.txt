@@ -1,0 +1,128 @@
+@86|地域フィットネスクラブのラジオ広告
+: m|Looking for a welcoming place to stay active this season? Visit Cedar Ridge Fitness Center on Maple Avenue. Our modern facility offers group cycling, strength training, and morning yoga classes for every skill level.|今シーズン、楽しく体を動かせる場所をお探しですか。メープル通りのシダーリッジ・フィットネスセンターへぜひお越しください。最新の設備を備えた当施設では、あらゆるレベルの方に向けて、グループサイクリング、筋力トレーニング、朝のヨガクラスを提供しています。
+: m|Starting this week, we've extended our weekend hours and are now open until nine P.M. on both Saturdays and Sundays. Every new member also receives a complimentary thirty-minute fitness assessment with a certified trainer.|今週から週末の営業時間を延長し、土曜日・日曜日ともに夜9時まで営業しています。また、新規会員の方全員に、認定トレーナーによる30分間の無料体力測定をご提供しています。
+: m|Sign up at cedarridgefitness.com before the end of the month, and we'll waive the forty-dollar registration fee. Take the first step toward your health goals today!|今月末までにcedarridgefitness.comでお申し込みいただくと、40ドルの登録料が無料になります。健康目標に向けた第一歩を今日から踏み出しましょう。
+? 86|広告の対象|easy|t1|What kind of facility is being advertised?|どのような施設が宣伝されていますか。
++ A fitness center.|フィットネスセンター。|グループサイクリングや筋力トレーニング、ヨガクラスを提供するシダーリッジ・フィットネスセンターの広告です。
+- A bicycle shop.|自転車店。|グループサイクリングのクラスはありますが、自転車の販売店ではありません。
+- A medical clinic.|診療所。|体力測定はありますが、医療機関の広告ではありません。
+- A community park.|地域公園。|最新設備を備えた屋内のフィットネス施設であり、公園ではありません。
+% welcoming=親しみやすい|facility=施設|strength training=筋力トレーニング
+? 87|詳細|medium|t2|What has recently changed at the facility?|この施設で最近変わったことは何ですか。
++ Its weekend operating hours.|週末の営業時間。|今週から週末の営業時間を延長し、土日とも夜9時まで開いていると案内しています。
+- Its membership fee structure.|会費体系。|今月末までの登録料無料キャンペーンはありますが、会費体系の変更ではありません。
+- Its street address.|所在地。|メープル通りにあると紹介していますが、移転したとは言っていません。
+- Its yoga class instructors.|ヨガクラスの講師。|朝のヨガクラスはありますが、講師の変更については触れられていません。
+% extend=延長する|complimentary=無料の|assessment=評価・測定
+? 88|行動|easy|t3|How can listeners avoid paying a registration fee?|聞き手は登録料を払わずに済ませるためにどうすればよいですか。
++ By signing up online before the end of the month.|今月末までにオンラインで申し込む。|今月末までにウェブサイトで申し込めば40ドルの登録料が免除されると言っています。
+- By attending a morning yoga class.|朝のヨガクラスに参加する。|ヨガクラスは提供メニューの一つで、登録料免除の条件ではありません。
+- By bringing a friend on the weekend.|週末に友人を連れて行く。|友人紹介の特典については述べられていません。
+- By booking a session with a trainer.|トレーナーとの面談を予約する。|無料体力測定は新規会員の特典であり、登録料免除の条件ではありません。
+% sign up=申し込む|waive=免除する|registration fee=登録料
+@89|製品パッケージ刷新のプロジェクト会議
+: f|Thanks for gathering on short notice, everyone. Today we're kicking off the packaging redesign for Northwind Household Goods' autumn product line.|急な呼びかけにもかかわらずお集まりいただきありがとうございます。本日は、ノースウィンド・ハウスホールド・グッズの秋向け製品ラインのパッケージ刷新プロジェクトを開始します。
+: f|Our design team needs to finalize three prototype labels by Thursday afternoon so we can send them out for approval. Keep in mind that the print vendor needs five full business days just to run a test batch.|承認に回せるよう、デザインチームは木曜日の午後までに3種類の試作ラベルを確定する必要があります。印刷業者はテスト印刷を行うだけでも丸5営業日かかることを忘れないでください。
+: f|Right after this meeting, please check the shared folder for the updated color palette guidelines and e-mail Tariq if you have any questions about the new layout specifications.|この会議の直後に、共有フォルダで最新のカラーパレットのガイドラインを確認し、新しいレイアウト仕様について質問があればタリク宛てにメールを送ってください。
+? 89|話題|easy|t1|What is the main topic of the meeting?|この会議の主な話題は何ですか。
++ Redesigning product packaging.|製品パッケージの刷新。|秋向け製品ラインのパッケージ刷新プロジェクトの開始について話しています。
+- Hiring a new print vendor.|新しい印刷業者の採用。|既存の印刷業者の所要日数に触れていますが、新規採用の話ではありません。
+- Reviewing autumn sales figures.|秋の売上数値の確認。|秋向け製品ラインの話ですが、売上数値の確認ではありません。
+- Training new design staff.|新人デザインスタッフの研修。|デザインチームへの業務指示であり、新人研修ではありません。
+% on short notice=急な通知で|kick off=開始する|redesign=刷新・再設計
+? 90|発言意図|hard|t2|Why does the speaker say, “the print vendor needs five full business days just to run a test batch”?|話し手はなぜ「印刷業者はテスト印刷を行うだけでも丸5営業日かかる」と言っていますか。
++ To emphasize the importance of meeting the Thursday deadline.|木曜日の締切を守る重要性を強調するため。|印刷業者のテスト印刷に5営業日かかることに触れ、木曜午後までに試作ラベルを確定しなければならない理由を伝えています。
+- To complain about the vendor's slow service.|業者の対応の遅さに不満を述べるため。|スケジュールの制約を共有しているだけで、苦情ではありません。
+- To suggest switching to an in-house printer.|社内プリンターへの切り替えを提案するため。|社内印刷への変更については触れられていません。
+- To announce a delay in the product launch.|製品発売の延期を知らせるため。|発売延期ではなく、遅れないように締切を守るよう促しています。
+% prototype=試作品|keep in mind=心に留めておく|test batch=テスト印刷・試験生産分
+? 91|行動|medium|t3|What are listeners asked to do after the meeting?|聞き手は会議の後に何をするよう求められていますか。
++ Review color guidelines in a shared folder.|共有フォルダのカラーガイドラインを確認する。|会議の直後に共有フォルダで最新のカラーパレットのガイドラインを確認するよう指示しています。
+- Call the print vendor directly.|印刷業者に直接電話をかける。|業者への連絡は求められていません。
+- Submit three finished product samples.|完成した製品サンプルを3点提出する。|木曜午後までの目標は試作ラベルの確定であり、会議直後の提出ではありません。
+- Meet with Tariq in his office.|タリクのオフィスで面談する。|質問があればタリクにメールするよう言っており、面談の指示はありません。
+% shared folder=共有フォルダ|color palette=カラーパレット|specification=仕様
+@92|植物園のガイドツアー変更案内〔図表〕
+# Afternoon Guided Tours|午後のガイドツアー
+= Time|時間; Starting Point|集合場所; Focus|テーマ
+= 1:00 P.M.|午後1時; Glass Conservatory|ガラス温室; Tropical Orchids|熱帯ラン
+= 2:00 P.M.|午後2時; Stone Pavilion|石造パビリオン; Medicinal Herbs|薬用ハーブ
+= 3:00 P.M.|午後3時; Lily Pond|スイレン池; Aquatic Plants|水生植物
+= 4:00 P.M.|午後4時; Rose Terrace|ローズテラス; Heirloom Roses|在来種バラ
+: g|Good afternoon, and welcome to Brookside Botanical Gardens. Before you head out onto the trails, I have a brief announcement regarding this afternoon's guided tours.|こんにちは、ブルックサイド植物園へようこそ。散策路へ出発される前に、午後のガイドツアーに関する簡単なお知らせがあります。
+: g|Because a walkway near the Stone Pavilion is currently being repaved, the tour scheduled to meet there will depart from the Rose Terrace instead. All other tours will run at their listed times and locations.|石造パビリオン付近の歩道が現在再舗装工事中のため、そこで集合予定だったツアーは代わりにローズテラスから出発します。そのほかのツアーはすべて記載どおりの時間と場所で実施します。
+: g|If you'd like a printed map of the garden grounds, free copies are available at the gift shop just beside the main entrance. Enjoy your afternoon with us!|園内の印刷された地図をご希望の方は、正門のすぐ横にあるギフトショップで無料配布しています。どうぞ午後のひとときをお楽しみください。
+? 92|場所|easy|t1|Where is the announcement being made?|この案内はどこで行われていますか。
++ At a botanical garden.|植物園。|ブルックサイド植物園の来園者に向けた館内・園内案内です。
+- At a flower shop.|花屋。|園内の散策路やガイドツアーの案内があり、花屋ではありません。
+- At a city museum.|市立博物館。|植物園のガイドツアーに関する案内です。
+- At a landscape construction site.|造園工事現場。|歩道の再舗装工事は一部で行われていますが、来園者向けの植物園です。
+% botanical garden=植物園|trail=散策路|regarding=～に関して
+? 93|図表照合・テーマ|medium|t2,r2c2,r2c3|Look at the schedule. Which tour topic has a changed starting point?|スケジュールを見てください。集合場所が変更になったツアーのテーマはどれですか。
++ Medicinal Herbs.|薬用ハーブ。|音声で石造パビリオン集合予定のツアーがローズテラス発に変更されたと案内しており、表で石造パビリオンのテーマは薬用ハーブです。
+- Tropical Orchids.|熱帯ラン。|ガラス温室集合のツアーで、変更の案内はありません。
+- Aquatic Plants.|水生植物。|スイレン池集合のツアーで、変更の案内はありません。
+- Heirloom Roses.|在来種バラ。|ローズテラスは変更先の場所ですが、在来種バラのツアー自体は変更されていません。
+% walkway=歩道|repave=再舗装する|depart=出発する
+? 94|詳細|easy|t3|Where can visitors obtain a printed map?|来園者はどこで印刷された地図を手に入れられますか。
++ At the gift shop.|ギフトショップ。|正門のすぐ横にあるギフトショップで無料の印刷地図を配布していると案内しています。
+- At the Glass Conservatory.|ガラス温室。|ガラス温室は1時のツアーの集合場所です。
+- At the Stone Pavilion.|石造パビリオン。|石造パビリオン付近は歩道工事中で、地図の配布場所ではありません。
+- At the Rose Terrace.|ローズテラス。|ローズテラスは変更後の出発場所であり、地図の配布場所ではありません。
+% garden grounds=園内|main entrance=正門|available=入手可能な
+@95|法人向けケータリング注文の確認留守番電話〔図表〕
+# Corporate Lunch Packages|法人向けランチパッケージ
+= Package|パッケージ; Minimum Guests|最少人数; Price per Person|1名あたり料金
+= Classic Box|クラシックボックス; 10|10名; $14|14ドル
+= Harvest Buffet|ハーベストビュッフェ; 20|20名; $22|22ドル
+= Executive Platter|エグゼクティブプラッター; 30|30名; $28|28ドル
+= Grand Reception|グランドレセプション; 50|50名; $36|36ドル
+: b|Hello, Mr. Alvarez. This is Claire from Meadowbrook Catering calling about your company's lunch order for next Wednesday.|こんにちは、アルバレス様。メドウブルック・ケータリングのクレアです。来週水曜日の貴社のランチのご注文についてお電話いたしました。
+: b|You originally booked the package with a twenty-guest minimum, and since your headcount has now grown to thirty-five, I'd recommend switching to the next tier up so there's plenty of variety for everyone.|当初は最少人数20名のパッケージをご予約いただいていましたが、現在ご参加人数が35名に増えましたので、皆様に十分な種類を楽しんでいただけるよう、1つ上のランクへの変更をおすすめいたします。
+: b|Please send me an e-mail by noon tomorrow to confirm whether you'd like to update the order, and let us know if any attendees have dietary restrictions.|ご注文を変更されるかどうか確認のため、明日の正午までにメールをお送りください。また、食事制限のある参加者様がいらっしゃる場合もお知らせください。
+? 95|目的|easy|t1|Why is the speaker calling Mr. Alvarez?|話し手はなぜアルバレスさんに電話をしていますか。
++ To discuss an upcoming catering order.|予定されているケータリング注文について相談するため。|来週水曜日の法人ランチ注文について、人数増加に伴うプラン変更を提案しています。
+- To cancel a Wednesday delivery.|水曜日の配達をキャンセルするため。|キャンセルではなく、プランのアップグレード提案です。
+- To request a deposit payment.|前金の支払いを依頼するため。|支払い方法や前金の話は出ていません。
+- To confirm a venue address.|会場の住所を確認するため。|会場の住所については触れられていません。
+% catering=ケータリング|headcount=参加人数|variety=種類・バリエーション
+? 96|図表照合・料金|medium|t2,r2c2,r3c1,r3c3|Look at the chart. What is the price per person for the package the speaker recommends?|表を見てください。話し手がすすめているパッケージの1名あたりの料金はいくらですか。
++ $28.|28ドル。|音声で当初予約したのは最少人数20名のパッケージ（表のハーベストビュッフェ）で、1つ上のランクへの変更をすすめています。表でその1つ上はエグゼクティブプラッターで、料金は1名あたり28ドルです。
+- $14.|14ドル。|クラシックボックスの料金で、当初予約より下のランクです。
+- $22.|22ドル。|当初予約していたハーベストビュッフェの料金です。
+- $36.|36ドル。|グランドレセプションの料金で、1つ上ではなく2つ上のランクです。
+% minimum=最少・最低|next tier up=1つ上のランク|switch=切り替える
+? 97|行動|easy|t3|What does the speaker ask Mr. Alvarez to do by noon tomorrow?|話し手はアルバレスさんに明日の正午までに何をするよう頼んでいますか。
++ Send an e-mail confirming his order details.|注文内容を確認するメールを送る。|注文を更新するかどうかと食事制限の有無を明日の正午までにメールで知らせるよう頼んでいます。
+- Call back with a credit card number.|クレジットカード番号を伝えるため折り返し電話する。|電話やカード番号の依頼はありません。
+- Visit the catering kitchen for a tasting.|試食のためにケータリングの厨房を訪れる。|試食の話は出ていません。
+- Submit a list of guest names.|参加者名簿を提出する。|食事制限の有無は聞いていますが、全員の名簿提出は求めていません。
+% confirm=確認する|attendee=参加者|dietary restriction=食事制限
+@98|ホテル改装工事のスタッフ朝礼〔図表〕
+# Floor Renovation Schedule|フロア改装スケジュール
+= Floor|階; Work Area|作業箇所; Supervisor|担当者
+= Second Floor|2階; Fitness Room|フィットネスルーム; Hannah|ハンナ
+= Third Floor|3階; Conference Suites|会議スイート; Derek|デレク
+= Fourth Floor|4階; Guest Lounge|ゲストラウンジ; Mei|メイ
+= Fifth Floor|5階; Rooftop Terrace|屋上テラス; Victor|ビクター
+: f|Good morning, everyone. Before the morning shift begins here at the Lakeview Grand Hotel, I'd like to give you a quick update on this week's renovation schedule.|皆さん、おはようございます。ここレイクビュー・グランド・ホテルで朝のシフトが始まる前に、今週の改装スケジュールについて簡単に最新情報をお伝えします。
+: f|Our contractors finished installing the new lighting in the Conference Suites ahead of schedule, so that area will reopen to guests at two o'clock this afternoon. All other renovation areas remain closed for now.|工事業者が会議スイートの新しい照明の設置を予定より早く終えたため、同エリアは本日の午後2時に宿泊客向けに再開します。そのほかの改装エリアは引き続き閉鎖中です。
+: f|Before noon, please make sure the front desk team updates the welcome boards in the lobby so guests know the space is available again. Thanks for your hard work, everyone!|正午までに、フロントデスクのチームはロビーの案内板を更新し、そのスペースが再び利用できることをお客様にお知らせしてください。皆さん、いつもお疲れ様です。
+? 98|聞き手|easy|t1|Who most likely are the listeners?|聞き手は誰である可能性が高いですか。
++ Hotel staff members.|ホテルのスタッフ。|レイクビュー・グランド・ホテルで朝のシフト開始前に行われているスタッフ向け朝礼です。
+- Electrical contractors.|電気工事業者。|工事業者が照明設置を終えたと第三者として述べており、聞き手はホテル従業員です。
+- Conference attendees.|会議の参加者。|フロントデスクへの業務指示があるため、宿泊客や会議参加者ではありません。
+- Interior designers.|インテリアデザイナー。|ロビーの案内板更新などホテル運営スタッフ向けの指示です。
+% shift=シフト・勤務番|renovation=改装|contractor=工事業者
+? 99|図表照合・階|medium|t2,r2c1,r2c2|Look at the table. Which floor will have an area reopening this afternoon?|表を見てください。本日の午後に一部エリアが再開するのは何階ですか。
++ The third floor.|3階。|音声で会議スイートが本日午後2時に再開すると伝えており、表で会議スイートがあるのは3階です。
+- The second floor.|2階。|2階はフィットネスルームで、引き続き閉鎖中です。
+- The fourth floor.|4階。|4階はゲストラウンジで、再開の案内はありません。
+- The fifth floor.|5階。|5階は屋上テラスで、再開の案内はありません。
+% ahead of schedule=予定より早く|reopen=再開する|for now=今のところ
+? 100|行動|easy|t3|What should the front desk team do before noon?|フロントデスクのチームは正午までに何をすべきですか。
++ Update the welcome boards in the lobby.|ロビーの案内板を更新する。|スペースが再び利用できることを客に知らせるため、正午までにロビーの案内板を更新するよう指示しています。
+- Inspect the new lighting fixtures.|新しい照明器具を点検する。|照明設置はすでに工事業者が終えており、フロントの点検指示はありません。
+- Unlock the rooftop terrace.|屋上テラスの鍵を開ける。|屋上テラスは引き続き閉鎖中です。
+- Call guests who booked the lounge.|ラウンジを予約した客に電話する。|ゲストラウンジの予約客への連絡については触れられていません。
+% front desk=フロントデスク|welcome board=案内板|available=利用可能な

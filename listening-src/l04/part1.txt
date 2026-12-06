@@ -1,0 +1,36 @@
+@1|梱包作業場|写真描写・動作|easy|男性が作業台の上で段ボール箱にテープを貼っている。|A man in a short-sleeved blue work shirt stands at a sturdy wooden packing table, sealing the top flaps of a medium-sized brown cardboard box using a handheld tape dispenser. Both hands are clearly visible on the box and dispenser. Clean shipping room background. No forklift, no open laptop, no carrying boxes, no sweeping.
++ A man is sealing a cardboard box with tape.|男性が段ボール箱をテープで封をしている。|作業台の上の段ボール箱に、男性がテープカッターでテープを貼っています。
+- A man is carrying a box up a staircase.|男性が階段の上へ箱を運んでいる。|男性は作業台の前に立っており、階段は写っていません。
+- A man is typing on a desktop computer.|男性がデスクトップパソコンを打っている。|手元にあるのは段ボール箱とテープで、パソコンはありません。
+- A man is sweeping cardboard off the floor.|男性が床の段ボールを掃いている。|作業台の上で梱包作業をしており、ほうきは持っていません。
+% seal=封をする|cardboard box=段ボール箱|tape dispenser=テープカッター|staircase=階段
+@2|レストラン|写真描写・動作|easy|給仕係がダイニングテーブルにグラスを並べている。|Inside a bright, empty restaurant before opening hours, a female server wearing a crisp white shirt and black waist apron bends slightly over a table covered with a white tablecloth, placing clear water glasses neatly at each seat. Clear side view of her hands and the glasses. No diners seated, no mopping floor, no carrying menus, no washing dishes.
++ A server is setting glasses on a dining table.|給仕係がダイニングテーブルにグラスを並べている。|白いテーブルクロスの掛かったテーブルに、給仕係が水用のグラスを置いています。
+- Customers are ordering food from a menu.|客がメニューを見て料理を注文している。|店内は開店前で客は一人も写っていません。
+- A server is mopping the restaurant floor.|給仕係がレストランの床をモップで拭いている。|テーブルにグラスを並べており、モップは持っていません。
+- Dishes are being washed in a kitchen sink.|皿が厨房の流しで洗われている。|場面は客席のダイニングテーブルであり、厨房の流しではありません。
+% server=給仕係|set=並べる・用意する|tablecloth=テーブルクロス|diner=食事客
+@3|店舗の棚|写真描写・配置|easy|木製の棚にペンキの缶が何列にも並んでいる。|Inside a neat hardware store aisle with neutral daylight, rows of clean metal paint cans with silver lids are stacked and lined up neatly on sturdy wooden shelves from bottom to top. No shoppers, no ladders, no paintbrushes being used, no spilled paint, no legible brand names or text on labels.
++ Rows of paint cans are stacked on wooden shelves.|ペンキの缶が木製の棚に何列にも積まれている。|金属製のペンキ缶が木製の陳列棚に整然と並べられています。
+- A shopper is choosing a paintbrush from a rack.|買い物客が棚から絵筆を選んでいる。|通路は無人であり、買い物客は写っていません。
+- Some paint cans are scattered across the floor.|ペンキの缶が床一面に散らばっている。|缶はすべて棚の上に整然と置かれており、床には散らばっていません。
+- A worker is climbing a ladder to reach a shelf.|作業員が棚に届くようはしごを登っている。|人物もはしごも写っていません。
+% row=列|paint can=ペンキの缶|stack=積み重ねる|scatter=散らばる
+@4|会議室|写真描写・人物間の動作|medium|発表者が壁のグラフを指さして説明している。|In a bright modern meeting room, a male presenter in a navy blazer stands beside a large wall-mounted chart showing colorful bar graphs, pointing at one of the bars with his right hand while facing a small seated audience of two colleagues listening attentively. Clear view of presenter, chart, and listeners. No projector being repaired, no shaking hands, no whiteboard being erased, no legible words on the chart.
++ A presenter is pointing at a chart on a wall.|発表者が壁のグラフを指さしている。|会議室の前で発表者が壁の棒グラフに手を伸ばして指し示しています。
+- Two colleagues are shaking hands near a door.|2人の同僚がドアの近くで握手している。|聴衆は着席して発表を聞いており、握手はしていません。
+- A speaker is erasing notes from a whiteboard.|話し手がホワイトボードのメモを消している。|壁のグラフを指さしており、ボードを消す動作はありません。
+- Everyone in the room is looking at a laptop.|室内の全員がノートパソコンを見ている。|視線は壁のグラフと発表者に向けられています。
+% presenter=発表者|point at=～を指さす|chart=図表・グラフ|erase=消す
+@5|屋外市場|写真描写・動作|medium|販売員が屋外の露店で果物を並べている。|At a sunny outdoor farmers market, a female vendor wearing a denim apron stands behind a wooden market stall covered with a green awning, using both hands to arrange fresh red apples into a neat display in a wooden crate. Clear side-front view in natural morning light. No customers paying, no weighing vegetables on a scale, no folding an umbrella, no boxes being loaded into a van.
++ A vendor is arranging fruit at an outdoor stall.|販売員が屋外の露店で果物を並べている。|エプロン姿の販売員が木箱の中に赤いリンゴを両手で並べています。
+- A vendor is loading crates into a delivery van.|販売員が木箱を配達用バンに積み込んでいる。|露台の陳列を整えており、配達用バンは写っていません。
+- A customer is paying for produce with cash.|客が農産物の代金を現金で払っている。|販売員のみで、支払いをする客は写っていません。
+- A worker is folding up a market tent.|作業員が市場のテントを折りたたんでいる。|日よけは張られたままで、折りたたむ作業はしていません。
+% vendor=販売員・露店商|arrange=並べる|stall=露店・売店|crate=木箱
+@6|駅のホーム|写真描写・状態|medium|無人の駅のホームに旅客列車が停車している。|A clean, quiet commuter train station in clear morning daylight. A sleek silver and blue passenger train is stopped parallel along an empty paved platform under a metal canopy. Empty benches line the platform. No passengers boarding or waiting, no luggage carts, no maintenance workers on tracks, no legible station signs.
++ A passenger train is stopped at an empty platform.|旅客列車が無人のホームに停車している。|屋根付きの舗装されたホームに沿って旅客列車が止まっており、人は写っていません。
+- Passengers are boarding a train from a platform.|乗客たちがホームから列車に乗り込んでいる。|ホームは無人であり、乗り込む乗客は見当たりません。
+- Maintenance workers are repairing the train tracks.|保守作業員が線路を修理している。|作業員の姿はなく、修理作業は行われていません。
+- Luggage carts are lined up beside the benches.|荷物用カートがベンチの横に並んでいる。|ホームにはベンチがあるだけで、荷物用カートは写っていません。
+% passenger train=旅客列車|platform=（駅の）ホーム|board=乗り込む|tracks=線路

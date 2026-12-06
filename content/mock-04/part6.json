@@ -1,0 +1,747 @@
+{
+  "part": 6,
+  "sets": [
+    {
+      "setId": "m04-p6-s1",
+      "part": 6,
+      "setting": "社内メール。食品パッケージ製造会社の人事部長が、新しいハイブリッド勤務制度の試験導入と参加申請手続きについて全社員に案内する。",
+      "factSheet": [
+        {"type": "company", "value": "Alderbrook Packaging"},
+        {"type": "person", "value": "Marcus Delgado (Director of Human Resources)"},
+        {"type": "date", "value": "April 7（送信日）/ April 18（申請締切）/ April 25（承認通知日）/ May 5（試験導入開始日）"},
+        {"type": "number", "value": "two days per week / three-month pilot program"}
+      ],
+      "passages": [
+        {
+          "id": "m04-p6-s1-d1",
+          "type": "email",
+          "header": {
+            "to": "All Corporate Staff",
+            "from": "Marcus Delgado, Director of Human Resources",
+            "date": "April 7",
+            "subject": "Hybrid Work Pilot Program"
+          },
+          "headerTranslationJa": "宛先：本社全社員／差出人：マーカス・デルガド（人事部長）／日付：4月7日／件名：ハイブリッド勤務試験導入プログラムについて",
+          "segments": [
+            {
+              "id": "m04-p6-s1-d1-g1",
+              "text": "Dear Colleagues,",
+              "translationJa": "社員の皆様"
+            },
+            {
+              "id": "m04-p6-s1-d1-g2",
+              "text": "Beginning Monday, May 5, Alderbrook Packaging will launch a three-month hybrid work pilot program for office-based teams. Full-time employees who have been with the company for at least six months are (131) _____ to work remotely up to two days per week.",
+              "translationJa": "5月5日（月）より、アルダーブルック・パッケージングではオフィス勤務のチームを対象に、3か月間のハイブリッド勤務試験導入プログラムを開始します。勤続6か月以上の正社員は、週2日までリモート勤務を行う資格があります。"
+            },
+            {
+              "id": "m04-p6-s1-d1-g3",
+              "text": "Before selecting their remote days, team members must obtain written (132) _____ from their direct supervisor so that department coverage remains balanced. (133) _____ Human Resources will review all submissions and confirm approved schedules by Friday, April 25.",
+              "translationJa": "リモート勤務日を選ぶ前に、部署内の人員配置のバランスを保つため、社員は直属の上司から書面による承認を得る必要があります。試験導入への参加を希望する社員は、4月18日までにオンライン申請フォームを提出してください。人事部ですべての申請を確認し、4月25日（金）までに承認されたスケジュールを通知します。"
+            },
+            {
+              "id": "m04-p6-s1-d1-g4",
+              "text": "(134) _____ participation in the pilot is completely optional, we encourage every department to share feedback at the end of July so we can decide whether to make the policy permanent.",
+              "translationJa": "この試験導入への参加は完全に任意ですが、本制度を恒久化するかどうかを判断できるよう、7月末には各部署からフィードバックを共有していただくことを推奨します。"
+            },
+            {
+              "id": "m04-p6-s1-d1-g5",
+              "text": "Best regards,\nMarcus Delgado",
+              "translationJa": "よろしくお願いいたします。\nマーカス・デルガド"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q131",
+          "number": 131,
+          "stem": "Choose the best answer to complete blank (131).",
+          "blankRef": "m04-p6-s1-d1-g2",
+          "choices": [
+            {"id": "A", "text": "eligible"},
+            {"id": "B", "text": "available"},
+            {"id": "C", "text": "responsible"},
+            {"id": "D", "text": "familiar"}
+          ],
+          "answerId": "A",
+          "skill": "語彙・語法",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m04-p6-s1-d1-g2", "keyPoint": "Full-time employees who have been with the company for at least six months are ___ to work remotely... 条件を満たす社員に資格があることを表す be eligible to do が必要。"}
+          ],
+          "explanationJa": "空所の前に「勤続6か月以上の正社員」という条件があり、後ろに to work remotely が続いています。be eligible to do で「〜する資格がある」を表す eligible が適切です。",
+          "translationJa": {
+            "text": "空所131を含む文：勤続6か月以上の正社員は、週2日までリモート勤務を行う資格があります。"
+          },
+          "choiceExplanationsJa": {
+            "A": "eligible は「資格がある・適格な」という形容詞で、be eligible to do の形で「〜する資格がある」を自然に表せます。",
+            "B": "available は「利用可能な・手が空いている」という意味で、制度の参加資格を説明する文脈には合いません。",
+            "C": "responsible は「責任がある」という意味で、通常 be responsible for の形で使い、不定詞を続けて資格を表すことはできません。",
+            "D": "familiar は「精通している」という意味で、be familiar with の形で使われるため、後ろに to work を続ける語法はありません。"
+          },
+          "vocabulary": [
+            {"term": "be eligible to do", "meaningJa": "〜する資格がある"},
+            {"term": "pilot program", "meaningJa": "試験導入プログラム"},
+            {"term": "work remotely", "meaningJa": "リモート勤務をする"}
+          ]
+        },
+        {
+          "id": "m04-q132",
+          "number": 132,
+          "stem": "Choose the best answer to complete blank (132).",
+          "blankRef": "m04-p6-s1-d1-g3",
+          "choices": [
+            {"id": "A", "text": "approve"},
+            {"id": "B", "text": "approved"},
+            {"id": "C", "text": "approval"},
+            {"id": "D", "text": "approving"}
+          ],
+          "answerId": "C",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m04-p6-s1-d1-g3", "keyPoint": "must obtain written ___ from their direct supervisor. 他動詞 obtain の目的語かつ形容詞 written の後ろに置く名詞が必要。"}
+          ],
+          "explanationJa": "他動詞 obtain（〜を得る）の目的語として、形容詞 written（書面の）の後ろに名詞を置く必要があります。「承認」を意味する名詞 approval を選びます。",
+          "translationJa": {
+            "text": "空所132を含む文：リモート勤務日を選ぶ前に、部署内の人員配置のバランスを保つため、社員は直属の上司から書面による承認を得る必要があります。"
+          },
+          "choiceExplanationsJa": {
+            "A": "approve は「承認する」という動詞の原形であり、形容詞 written の後ろに置いて obtain の目的語にすることはできません。",
+            "B": "approved は動詞の過去形・過去分詞（または形容詞）であり、ここでは名詞が欠けてしまうため文法的に不完全です。",
+            "C": "approval は「承認・認可」という名詞で、obtain written approval で「書面による承認を得る」という自然な表現になります。",
+            "D": "approving は「賛成の・承認する」という形容詞または現在分詞であり、written の後ろで目的語となる名詞の役割を果たせません。"
+          },
+          "vocabulary": [
+            {"term": "obtain", "meaningJa": "得る・取得する"},
+            {"term": "direct supervisor", "meaningJa": "直属の上司"},
+            {"term": "coverage", "meaningJa": "人員配置・対応体制"}
+          ]
+        },
+        {
+          "id": "m04-q133",
+          "number": 133,
+          "stem": "Choose the best sentence to complete blank (133).",
+          "blankRef": "m04-p6-s1-d1-g3",
+          "choices": [
+            {"id": "A", "text": "The cafeteria will also introduce new lunch options next month."},
+            {"id": "B", "text": "Employees who wish to join the pilot must submit the online request form by April 18."},
+            {"id": "C", "text": "Last year's employee survey showed high satisfaction with company benefits."},
+            {"id": "D", "text": "Office desks will be reassigned after the building renovation is finished."}
+          ],
+          "answerId": "B",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s1-d1-g3", "keyPoint": "直後の文に Human Resources will review all submissions and confirm approved schedules by Friday, April 25. とあり、all submissions を受ける申請フォーム提出と締切の説明が必要。"}
+          ],
+          "explanationJa": "空所133の直後に「人事部ですべての申請（all submissions）を確認し、4月25日までにスケジュールを通知する」とあります。この all submissions が指す申請フォームの提出と締切（4月18日）を述べるBが最も自然につながります。",
+          "translationJa": {
+            "text": "空所133に入る文を選ぶ。",
+            "choices": {
+              "A": "社員食堂では来月、新しいランチメニューも導入される予定です。",
+              "B": "試験導入への参加を希望する社員は、4月18日までにオンライン申請フォームを提出してください。",
+              "C": "昨年の社員アンケートでは、福利厚生に対する高い満足度が示されました。",
+              "D": "建物の改装が完了した後、オフィスの座席は再配置される予定です。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "社員食堂のランチメニューに関する話題であり、ハイブリッド勤務の申請手続きという段落の流れから外れています。",
+            "B": "4月18日までのオンライン申請フォーム提出を案内しており、直後の「人事部がすべての申請を確認し4月25日までに通知する」という文と密接につながります。",
+            "C": "昨年のアンケート結果に触れるだけでは、直後の all submissions（すべての申請）が何を指すのかが不明になってしまいます。",
+            "D": "建物改装に伴う座席再配置の話題であり、ハイブリッド勤務試験導入の申し込み手順とは無関係です。"
+          },
+          "vocabulary": [
+            {"term": "submission", "meaningJa": "提出物・申請"},
+            {"term": "request form", "meaningJa": "申請フォーム"},
+            {"term": "confirm", "meaningJa": "確定する・通知する"}
+          ]
+        },
+        {
+          "id": "m04-q134",
+          "number": 134,
+          "stem": "Choose the best answer to complete blank (134).",
+          "blankRef": "m04-p6-s1-d1-g4",
+          "choices": [
+            {"id": "A", "text": "Because of"},
+            {"id": "B", "text": "In spite of"},
+            {"id": "C", "text": "Unless"},
+            {"id": "D", "text": "Although"}
+          ],
+          "answerId": "D",
+          "skill": "接続詞・前置詞",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s1-d1-g4", "keyPoint": "___ participation in the pilot is completely optional, we encourage every department to share feedback... 後ろに節が続き、「任意ではあるが、フィードバックを推奨する」という譲歩の関係。"}
+          ],
+          "explanationJa": "空所の後ろに participation in the pilot is completely optional という節（主語＋動詞）が続くため、接続詞が必要です。「参加は完全に任意ではあるが、各部署からのフィードバックを推奨する」という譲歩の文脈に合う Although を選びます。",
+          "translationJa": {
+            "text": "空所134を含む文：この試験導入への参加は完全に任意ですが、本制度を恒久化するかどうかを判断できるよう、7月末には各部署からフィードバックを共有していただくことを推奨します。"
+          },
+          "choiceExplanationsJa": {
+            "A": "Because of は「〜のために」を表す前置詞句であり、後ろには名詞句しか置けず、主語＋動詞の節は続けられません。",
+            "B": "In spite of は「〜にもかかわらず」を表す前置詞句であり、節を導くことはできないため文法的に不適切です。",
+            "C": "Unless は「〜でない限り」を表す接続詞ですが、「参加が任意でない限りフィードバックを推奨する」となり意味が通りません。",
+            "D": "Although は「〜だけれども」を表す接続詞で、後ろに節を導き、任意参加とフィードバック推奨の対比を自然に表せます。"
+          },
+          "vocabulary": [
+            {"term": "optional", "meaningJa": "任意の・選択制の"},
+            {"term": "permanent", "meaningJa": "恒久的な・常設の"},
+            {"term": "encourage", "meaningJa": "推奨する・促す"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p6-s2",
+      "part": 6,
+      "setting": "施設告知。植物園が、春の夜間ライトアップイベントに伴う温室の開館時間延長と事前予約制について来園者に案内する。",
+      "factSheet": [
+        {"type": "place", "value": "Meadowvale Botanical Garden / main conservatory / tropical orchid house"},
+        {"type": "date", "value": "May 2 through June 14 / every Friday and Saturday"},
+        {"type": "number", "value": "9:30 P.M."}
+      ],
+      "passages": [
+        {
+          "id": "m04-p6-s2-d1",
+          "type": "notice",
+          "title": "Evening Hours at Meadowvale Botanical Garden",
+          "titleTranslationJa": "メドウベール植物園 夜間開館のご案内",
+          "segments": [
+            {
+              "id": "m04-p6-s2-d1-g1",
+              "text": "From May 2 through June 14, the main conservatory at Meadowvale Botanical Garden (135) _____ open until 9:30 P.M. every Friday and Saturday for our annual Twilight Blossoms event.",
+              "translationJa": "5月2日から6月14日まで、恒例の「トワイライト・ブロッサムズ」イベントのため、メドウベール植物園のメイン温室は毎週金曜日と土曜日に午後9時30分まで開館いたします。"
+            },
+            {
+              "id": "m04-p6-s2-d1-g2",
+              "text": "The evening program (136) _____ guided walks through the tropical orchid house, live acoustic music in the courtyard, and illuminated pathways throughout the glass dome. (137) _____ Visitors who arrive without a reservation may need to wait for the next available time slot.",
+              "translationJa": "夜間プログラムでは、熱帯ラン温室のガイド付き散策、中庭でのアコースティック生演奏、ガラスドーム全体のライトアップされた遊歩道をお楽しみいただけます。室内の収容人数に限りがあるため、時間指定チケットは事前に当園ウェブサイトにてご予約いただく必要があります。予約なしでご来園されたお客様は、次の空き時間帯までお待ちいただく場合があります。"
+            },
+            {
+              "id": "m04-p6-s2-d1-g3",
+              "text": "Garden members receive (138) _____ admission on their first evening visit of the season simply by presenting their membership card at the east gate. Light refreshments will also be sold at the patio cafe until 9:00 P.M.",
+              "translationJa": "当園会員の皆様は、東ゲートで会員証をご提示いただくだけで、今シーズン初回の夜間入園が無料となります。パティオカフェでは午後9時まで軽食も販売いたします。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q135",
+          "number": 135,
+          "stem": "Choose the best answer to complete blank (135).",
+          "blankRef": "m04-p6-s2-d1-g1",
+          "choices": [
+            {"id": "A", "text": "remained"},
+            {"id": "B", "text": "remaining"},
+            {"id": "C", "text": "has remained"},
+            {"id": "D", "text": "will remain"}
+          ],
+          "answerId": "D",
+          "skill": "態・時制",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m04-p6-s2-d1-g1", "keyPoint": "From May 2 through June 14, the main conservatory ... ___ open until 9:30 P.M. 今後のイベント期間の予定を述べる未来形が必要。"},
+            {"ref": "m04-p6-s2-d1-g3", "keyPoint": "Light refreshments will also be sold... と同様に今後の開催予定を案内している。"}
+          ],
+          "explanationJa": "5月2日から6月14日までの今後の夜間イベント開催予定を案内する文です。主語 the main conservatory に対する述語動詞として、未来の予定を表す will remain を選びます。",
+          "translationJa": {
+            "text": "空所135を含む文：5月2日から6月14日まで、恒例の「トワイライト・ブロッサムズ」イベントのため、メドウベール植物園のメイン温室は毎週金曜日と土曜日に午後9時30分まで開館いたします。"
+          },
+          "choiceExplanationsJa": {
+            "A": "remained は過去形であり、これからのイベント開催予定を事前に告知する文脈と時制が合いません。",
+            "B": "remaining は現在分詞であり、これだけでは文の述語動詞になれないため文法的に不完全です。",
+            "C": "has remained は現在完了形で、過去から現在までの継続を表しますが、今後の特定期間の予定を述べるのには適しません。",
+            "D": "will remain は未来形であり、イベント期間中の夜間開館予定を正確に表現できます。"
+          },
+          "vocabulary": [
+            {"term": "conservatory", "meaningJa": "温室"},
+            {"term": "remain open", "meaningJa": "開館し続ける・営業し続ける"},
+            {"term": "annual", "meaningJa": "毎年恒例の"}
+          ]
+        },
+        {
+          "id": "m04-q136",
+          "number": 136,
+          "stem": "Choose the best answer to complete blank (136).",
+          "blankRef": "m04-p6-s2-d1-g2",
+          "choices": [
+            {"id": "A", "text": "attends"},
+            {"id": "B", "text": "features"},
+            {"id": "C", "text": "believes"},
+            {"id": "D", "text": "replies"}
+          ],
+          "answerId": "B",
+          "skill": "語彙",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s2-d1-g2", "keyPoint": "The evening program ___ guided walks..., live acoustic music..., and illuminated pathways... イベントの呼び物・内容を紹介する動詞が必要。"}
+          ],
+          "explanationJa": "主語は The evening program（夜間プログラム）で、目的語としてガイド付き散策、生演奏、ライトアップされた遊歩道が並んでいます。「〜を目玉とする・特色とする」を意味する features が適切です。",
+          "translationJa": {
+            "text": "空所136を含む文：夜間プログラムでは、熱帯ラン温室のガイド付き散策、中庭でのアコースティック生演奏、ガラスドーム全体のライトアップされた遊歩道をお楽しみいただけます。"
+          },
+          "choiceExplanationsJa": {
+            "A": "attends は「出席する・参加する」という意味で、通常は人を主語にとるため、プログラムが主語の文には合いません。",
+            "B": "features は「〜を特色とする・呼び物にする」という他動詞で、イベント内容を列挙する案内文にぴったりです。",
+            "C": "believes は「信じる」という意味であり、無生物である夜間プログラムを主語にして使うことはできません。",
+            "D": "replies は「返答する」という自動詞であり、後ろに目的語の名詞句を直接置くこともできず意味も合いません。"
+          },
+          "vocabulary": [
+            {"term": "feature", "meaningJa": "〜を特色とする・呼び物にする"},
+            {"term": "courtyard", "meaningJa": "中庭"},
+            {"term": "illuminated", "meaningJa": "ライトアップされた・照らされた"}
+          ]
+        },
+        {
+          "id": "m04-q137",
+          "number": 137,
+          "stem": "Choose the best sentence to complete blank (137).",
+          "blankRef": "m04-p6-s2-d1-g2",
+          "choices": [
+            {"id": "A", "text": "Because indoor capacity is limited, timed-entry tickets must be reserved in advance on our Web site."},
+            {"id": "B", "text": "Photography classes are held every Wednesday morning in the visitor center."},
+            {"id": "C", "text": "The outdoor rose garden will close early for seasonal pruning."},
+            {"id": "D", "text": "Volunteers are needed to help plant winter bulbs next November."}
+          ],
+          "answerId": "A",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s2-d1-g2", "keyPoint": "直後の文に Visitors who arrive without a reservation may need to wait for the next available time slot. とあり、事前予約制（timed-entry tickets）の説明が不可欠。"}
+          ],
+          "explanationJa": "空所137の直後で「予約なしで来園した人は次の空き時間帯まで待つ必要があるかもしれない」と述べています。その前提となる時間指定チケットの事前予約ルールを説明するAが最も自然につながります。",
+          "translationJa": {
+            "text": "空所137に入る文を選ぶ。",
+            "choices": {
+              "A": "室内の収容人数に限りがあるため、時間指定チケットは事前に当園ウェブサイトにてご予約いただく必要があります。",
+              "B": "写真教室は毎週水曜日の午前中にビジターセンターで開催されています。",
+              "C": "屋外のバラ園は季節の剪定作業のため早めに閉園いたします。",
+              "D": "来年11月に冬用の球根を植える手伝いをするボランティアを募集しています。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "時間指定チケットの事前予約が必要であることを述べており、直後の「予約なしで来園した場合の待ち時間」の説明と論理的につながります。",
+            "B": "水曜午前の写真教室の案内であり、金・土の夜間イベントの予約案内とは話題が異なります。",
+            "C": "屋外のバラ園の剪定による早期閉園の話であり、直後の予約なし来園者の待ち時間とはつながりません。",
+            "D": "11月のボランティア募集の話題であり、5月〜6月の夜間開館イベントの文脈から外れています。"
+          },
+          "vocabulary": [
+            {"term": "capacity", "meaningJa": "収容人数・定員"},
+            {"term": "timed-entry ticket", "meaningJa": "時間指定チケット"},
+            {"term": "time slot", "meaningJa": "時間帯・予約枠"}
+          ]
+        },
+        {
+          "id": "m04-q138",
+          "number": 138,
+          "stem": "Choose the best answer to complete blank (138).",
+          "blankRef": "m04-p6-s2-d1-g3",
+          "choices": [
+            {"id": "A", "text": "compliment"},
+            {"id": "B", "text": "compliments"},
+            {"id": "C", "text": "complimentary"},
+            {"id": "D", "text": "complimenting"}
+          ],
+          "answerId": "C",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m04-p6-s2-d1-g3", "keyPoint": "receive ___ admission on their first evening visit. 名詞 admission を修飾する形容詞が必要。"}
+          ],
+          "explanationJa": "空所の後ろにある名詞 admission（入園・入場）を修飾する形容詞が必要です。「無料の・優待の」を意味する形容詞 complimentary を選びます。",
+          "translationJa": {
+            "text": "空所138を含む文：当園会員の皆様は、東ゲートで会員証をご提示いただくだけで、今シーズン初回の夜間入園が無料となります。"
+          },
+          "choiceExplanationsJa": {
+            "A": "compliment は「賛辞・褒め言葉」という名詞または「褒める」という動詞であり、admission を修飾して無料であることを表せません。",
+            "B": "compliments は名詞の複数形（または動詞の三単現）であり、名詞 admission の前に置く形容詞として機能しません。",
+            "C": "complimentary は「無料の・優待の」という形容詞で、complimentary admission で「無料入園」という定番の表現になります。",
+            "D": "complimenting は「褒めている」という現在分詞であり、会員特典としての無料入場という意味にはなりません。"
+          },
+          "vocabulary": [
+            {"term": "complimentary", "meaningJa": "無料の・優待の"},
+            {"term": "admission", "meaningJa": "入場・入園（料）"},
+            {"term": "refreshments", "meaningJa": "軽食・飲み物"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p6-s3",
+      "part": 6,
+      "setting": "地域ビジネスニュース記事。ホテルやレストラン向けにリネンを供給する企業が、配送車両をすべて電動バンへ切り替えた取り組みと今後の事業拡大について報じる。",
+      "factSheet": [
+        {"type": "company", "value": "Silverline Linen Services"},
+        {"type": "person", "value": "Nadia Patel (Operations Director)"},
+        {"type": "place", "value": "central depot / neighboring counties"},
+        {"type": "number", "value": "18 electric delivery vans / nearly 20 percent"}
+      ],
+      "passages": [
+        {
+          "id": "m04-p6-s3-d1",
+          "type": "article",
+          "title": "Silverline Linen Completes Shift to Electric Delivery Fleet",
+          "titleTranslationJa": "シルバーライン・リネン、配送車両の完全電動化を完了",
+          "segments": [
+            {
+              "id": "m04-p6-s3-d1-g1",
+              "text": "Silverline Linen Services, a commercial laundry supplier serving local hotels and restaurants, announced this week that it has completed its (139) _____ to an all-electric delivery fleet. The company replaced eighteen diesel trucks with battery-powered vans over the past fourteen months.",
+              "translationJa": "地域のホテルやレストランにリネンを供給する業務用クリーニング業者のシルバーライン・リネン・サービシズは今週、配送車両の完全電動化への移行を完了したと発表した。同社は過去14か月かけて、18台のディーゼルトラックをバッテリー駆動のバンに置き換えた。"
+            },
+            {
+              "id": "m04-p6-s3-d1-g2",
+              "text": "According to Operations Director Nadia Patel, the new vans require far less routine maintenance than diesel trucks. (140) _____, the company expects to reduce its annual operating costs by nearly 20 percent.",
+              "translationJa": "運営部長のナディア・パテル氏によると、新型バンはディーゼルトラックに比べて定期メンテナンスの手間がはるかに少ないという。その結果、同社は年間の運営コストを約20％削減できると見込んでいる。"
+            },
+            {
+              "id": "m04-p6-s3-d1-g3",
+              "text": "To keep daily routes running smoothly, the vehicles are recharged overnight after evening deliveries conclude. (141) _____ Drivers can therefore begin every morning shift with a full battery and no midday charging stops.",
+              "translationJa": "日々の配送ルートを円滑に維持するため、車両は夕方の配達が終了した後に夜間で充電される。充電ステーションは今春初めに同社の中央集配所に設置された。そのため、ドライバーは毎朝の勤務を満充電の状態で開始でき、日中に充電のために立ち寄る必要がない。"
+            },
+            {
+              "id": "m04-p6-s3-d1-g4",
+              "text": "With lower fuel expenses and quieter vehicles suited for early-morning hotel drop-offs, Silverline Linen is already planning a regional (142) _____ into two neighboring counties next year.",
+              "translationJa": "燃料費の削減と、早朝のホテル搬入に適した静かな車両を強みに、シルバーライン・リネンは来年すでに近隣2郡への地域拡大を計画している。"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q139",
+          "number": 139,
+          "stem": "Choose the best answer to complete blank (139).",
+          "blankRef": "m04-p6-s3-d1-g1",
+          "choices": [
+            {"id": "A", "text": "hesitation"},
+            {"id": "B", "text": "permission"},
+            {"id": "C", "text": "transition"},
+            {"id": "D", "text": "inspection"}
+          ],
+          "answerId": "C",
+          "skill": "語彙",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s3-d1-g1", "keyPoint": "completed its ___ to an all-electric delivery fleet. The company replaced eighteen diesel trucks with battery-powered vans... ディーゼル車から電動車への「移行」を表す名詞が必要。"}
+          ],
+          "explanationJa": "次文で「18台のディーゼルトラックをバッテリー駆動のバンに置き換えた」と述べており、見出しにも Shift（切り替え）とあります。前置詞 to と結びついて「〜への移行」を表す transition が適切です。",
+          "translationJa": {
+            "text": "空所139を含む文：地域のホテルやレストランにリネンを供給する業務用クリーニング業者のシルバーライン・リネン・サービシズは今週、配送車両の完全電動化への移行を完了したと発表した。"
+          },
+          "choiceExplanationsJa": {
+            "A": "hesitation は「ためらい・躊躇」という意味で、電動車両への切り替え完了を報じる文脈に合いません。",
+            "B": "permission は「許可」という意味で、complete its permission to ... という表現は不自然であり文意にも合いません。",
+            "C": "transition は「移行・転換」という名詞で、transition to ... で「〜への移行」を表し、ディーゼル車から電動バンへの切り替えに合致しま す。",
+            "D": "inspection は「検査・点検」という意味で、車両の置き換え完了を説明する文脈には適しません。"
+          },
+          "vocabulary": [
+            {"term": "transition", "meaningJa": "移行・転換"},
+            {"term": "fleet", "meaningJa": "（企業の所有する）車両群"},
+            {"term": "commercial laundry", "meaningJa": "業務用クリーニング"}
+          ]
+        },
+        {
+          "id": "m04-q140",
+          "number": 140,
+          "stem": "Choose the best answer to complete blank (140).",
+          "blankRef": "m04-p6-s3-d1-g2",
+          "choices": [
+            {"id": "A", "text": "Consequently"},
+            {"id": "B", "text": "Otherwise"},
+            {"id": "C", "text": "Nevertheless"},
+            {"id": "D", "text": "Meanwhile"}
+          ],
+          "answerId": "A",
+          "skill": "接続副詞",
+          "difficulty": "hard",
+          "evidence": [
+            {"ref": "m04-p6-s3-d1-g2", "keyPoint": "the new vans require far less routine maintenance... ___, the company expects to reduce its annual operating costs by nearly 20 percent. 原因と結果をつなぐ接続副詞が必要。"}
+          ],
+          "explanationJa": "前文で「新型バンは定期メンテナンスがはるかに少なくて済む」と原因を述べ、空所の文で「年間運営コストを約20％削減できる見込みだ」と結果を述べています。因果関係を表す Consequently（その結果）を選びます。",
+          "translationJa": {
+            "text": "空所140を含む文：その結果、同社は年間の運営コストを約20％削減できると見込んでいる。"
+          },
+          "choiceExplanationsJa": {
+            "A": "Consequently は「その結果・したがって」を表す接続副詞で、メンテナンス削減から運営コスト削減へとつながる因果関係を明確に示します。",
+            "B": "Otherwise は「そうでなければ」という意味で、前の条件が満たされない場合の仮定を述べる際に使うため文脈に合いません。",
+            "C": "Nevertheless は「それにもかかわらず」という逆接の接続副詞であり、前文と順接の因果関係にあるここでは不適切です。",
+            "D": "Meanwhile は「一方で・その間に」という意味で、同時並行の出来事を並べる際に使うため、因果関係を表すここには合いません。"
+          },
+          "vocabulary": [
+            {"term": "consequently", "meaningJa": "その結果・したがって"},
+            {"term": "routine maintenance", "meaningJa": "定期メンテナンス"},
+            {"term": "operating costs", "meaningJa": "運営コスト・維持費"}
+          ]
+        },
+        {
+          "id": "m04-q141",
+          "number": 141,
+          "stem": "Choose the best sentence to complete blank (141).",
+          "blankRef": "m04-p6-s3-d1-g3",
+          "choices": [
+            {"id": "A", "text": "Several local restaurants have recently redesigned their dining rooms."},
+            {"id": "B", "text": "The company also sells uniforms to regional hospitals and clinics."},
+            {"id": "C", "text": "Older delivery vans were donated to a vocational training school."},
+            {"id": "D", "text": "Charging stations were installed at the company's central depot earlier this spring."}
+          ],
+          "answerId": "D",
+          "skill": "文挿入",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s3-d1-g3", "keyPoint": "前文に vehicles are recharged overnight とあり、直後の文に Drivers can therefore begin every morning shift with a full battery... とある。夜間の充電設備の整備を補足する文が自然。"}
+          ],
+          "explanationJa": "前文で「車両は夜間に充電される」と述べ、直後の文で「そのためドライバーは毎朝満充電で出発できる」とまとめています。夜間充電を支える充電ステーションの設置について述べるDが前後の流れを自然につなぎます。",
+          "translationJa": {
+            "text": "空所141に入る文を選ぶ。",
+            "choices": {
+              "A": "地元の複数のレストランが最近、ダイニングルームを改装した。",
+              "B": "同社は地域の病院や診療所向けにもユニフォームを販売している。",
+              "C": "古い配送バンは職業訓練校に寄贈された。",
+              "D": "充電ステーションは今春初めに同社の中央集配所に設置された。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "取引先レストランの改装に関する話題であり、配送車両の充電体制を説明する段落の流れから外れています。",
+            "B": "病院向けユニフォーム販売の話題であり、夜間充電と翌朝の満充電出発という前後の文脈とつながりません。",
+            "C": "古いバンの寄贈先は、直後の「そのためドライバーは毎朝満充電で勤務を始められる」という結論の根拠になりません。",
+            "D": "中央集配所に充電ステーションが設置されたことを述べており、夜間充電から翌朝の満充電出発へとつながる論理を補強します。"
+          },
+          "vocabulary": [
+            {"term": "depot", "meaningJa": "集配所・車庫"},
+            {"term": "recharge", "meaningJa": "再充電する"},
+            {"term": "morning shift", "meaningJa": "朝の勤務シフト"}
+          ]
+        },
+        {
+          "id": "m04-q142",
+          "number": 142,
+          "stem": "Choose the best answer to complete blank (142).",
+          "blankRef": "m04-p6-s3-d1-g4",
+          "choices": [
+            {"id": "A", "text": "expand"},
+            {"id": "B", "text": "expansion"},
+            {"id": "C", "text": "expansive"},
+            {"id": "D", "text": "expanded"}
+          ],
+          "answerId": "B",
+          "skill": "品詞",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m04-p6-s3-d1-g4", "keyPoint": "planning a regional ___ into two neighboring counties next year. 冠詞 a と形容詞 regional の後ろに置く名詞が必要。"}
+          ],
+          "explanationJa": "冠詞 a と形容詞 regional（地域の）の後ろに空所があり、他動詞 planning の目的語になる名詞が必要です。「拡大・進出」を意味する名詞 expansion を選びます。",
+          "translationJa": {
+            "text": "空所142を含む文：燃料費の削減と、早朝のホテル搬入に適した静かな車両を強みに、シルバーライン・リネンは来年すでに近隣2郡への地域拡大を計画している。"
+          },
+          "choiceExplanationsJa": {
+            "A": "expand は「拡大する」という動詞であり、a regional の後ろに置いて名詞句の中心にすることはできません。",
+            "B": "expansion は「拡大・拡張」という名詞で、a regional expansion into ... で「〜への地域拡大」と正しく表現できます。",
+            "C": "expansive は「広大な・開放的な」という形容詞であり、名詞が欠けてしまうため文法的に不適切です。",
+            "D": "expanded は過去分詞・形容詞であり、形容詞 regional の後ろに名詞を置かずに続けることはできません。"
+          },
+          "vocabulary": [
+            {"term": "expansion", "meaningJa": "拡大・事業拡張"},
+            {"term": "drop-off", "meaningJa": "荷下ろし・搬入"},
+            {"term": "neighboring", "meaningJa": "近隣の・隣接する"}
+          ]
+        }
+      ]
+    },
+    {
+      "setId": "m04-p6-s4",
+      "part": 6,
+      "setting": "顧客向け案内状。法人向けオフィスコーヒー定期配送サービスのアカウントマネージャーが、季節限定ブレンドの試飲キット送付と契約更新特典について案内する。",
+      "factSheet": [
+        {"type": "company", "value": "Hearthstone Roasters / Crestview Consulting"},
+        {"type": "person", "value": "Elena Brooks (Account Manager) / Mr. Graham (client)"},
+        {"type": "place", "value": "Portland facility"},
+        {"type": "date", "value": "September 22（日付）/ October 10（変更連絡締切）/ November shipment（11月配送分）"}
+      ],
+      "passages": [
+        {
+          "id": "m04-p6-s4-d1",
+          "type": "letter",
+          "header": {
+            "date": "September 22",
+            "to": "Mr. Graham, Crestview Consulting",
+            "from": "Elena Brooks, Account Manager, Hearthstone Roasters"
+          },
+          "headerTranslationJa": "日付：9月22日／宛先：グラハム様（クレストビュー・コンサルティング）／差出人：エレナ・ブルックス（ハースストーン・ロースターズ アカウントマネージャー）",
+          "segments": [
+            {
+              "id": "m04-p6-s4-d1-g1",
+              "text": "Dear Mr. Graham,",
+              "translationJa": "グラハム様"
+            },
+            {
+              "id": "m04-p6-s4-d1-g2",
+              "text": "Thank you for continuing to choose Hearthstone Roasters as your office coffee provider. To celebrate the arrival of autumn, we have (143) _____ a complimentary tasting kit featuring our new Maple Ridge espresso blend.",
+              "translationJa": "平素よりハースストーン・ロースターズをオフィスコーヒーの供給業者としてご利用いただき、誠にありがとうございます。秋の訪れを記念し、新作の「メープル・リッジ」エスプレッソブレンドの無料試飲キットを同封いたしました。"
+            },
+            {
+              "id": "m04-p6-s4-d1-g3",
+              "text": "Each batch is carefully (144) _____ in small quantities at our Portland facility to preserve its rich aroma and smooth finish. (145) _____ Simply let me know by October 10 so that I can adjust your November shipment.",
+              "translationJa": "豊かな香りと滑らかな後味を保つため、各バッチはポートランドの当社施設にて少量ずつ丁寧に焙煎されています。社員の皆様にサンプルを気に入っていただけましたら、追加の設定手数料なしで毎月の定期配送にこのブレンドを追加することができます。11月の配送分を調整いたしますので、10月10日までにお気軽にお知らせください。"
+            },
+            {
+              "id": "m04-p6-s4-d1-g4",
+              "text": "(146) _____ our seasonal blends, we are now offering quarterly machine descaling at no extra charge for all clients who renew their annual service agreement this fall. Please feel free to call me if you would like to review your renewal options.",
+              "translationJa": "季節限定ブレンドに加え、今秋に年間サービス契約を更新されるすべてのお客様を対象に、四半期ごとのマシン水垢除去サービスを追加料金なしで提供しております。更新プランをご確認になりたい場合は、どうぞお気軽にお電話ください。"
+            },
+            {
+              "id": "m04-p6-s4-d1-g5",
+              "text": "Warm regards,\nElena Brooks",
+              "translationJa": "敬具\nエレナ・ブルックス"
+            }
+          ]
+        }
+      ],
+      "media": [],
+      "items": [
+        {
+          "id": "m04-q143",
+          "number": 143,
+          "stem": "Choose the best answer to complete blank (143).",
+          "blankRef": "m04-p6-s4-d1-g2",
+          "choices": [
+            {"id": "A", "text": "repaired"},
+            {"id": "B", "text": "enclosed"},
+            {"id": "C", "text": "borrowed"},
+            {"id": "D", "text": "postponed"}
+          ],
+          "answerId": "B",
+          "skill": "語彙",
+          "difficulty": "easy",
+          "evidence": [
+            {"ref": "m04-p6-s4-d1-g2", "keyPoint": "we have ___ a complimentary tasting kit featuring our new Maple Ridge espresso blend. 案内状と一緒に試飲キットを送付・同封したことを表す動詞が必要。"}
+          ],
+          "explanationJa": "案内状とともに無料の試飲キット（a complimentary tasting kit）を顧客に送る場面です。手紙や荷物に「〜を同封する」を意味する enclosed が最も適切です。",
+          "translationJa": {
+            "text": "空所143を含む文：秋の訪れを記念し、新作の「メープル・リッジ」エスプレッソブレンドの無料試飲キットを同封いたしました。"
+          },
+          "choiceExplanationsJa": {
+            "A": "repaired は「修理した」という意味であり、新作コーヒーの無料試飲キットを送る文脈には合いません。",
+            "B": "enclosed は「同封した」という意味で、手紙や案内状と一緒にサンプルや資料を送る際の定番表現です。",
+            "C": "borrowed は「借りた」という意味で、サービス提供会社が顧客に無料サンプルを贈る状況と逆になってしまいます。",
+            "D": "postponed は「延期した」という意味で、次段落でサンプルを試してもらう前提で話している内容と矛盾します。"
+          },
+          "vocabulary": [
+            {"term": "enclose", "meaningJa": "同封する"},
+            {"term": "tasting kit", "meaningJa": "試飲キット"},
+            {"term": "provider", "meaningJa": "供給業者・プロバイダー"}
+          ]
+        },
+        {
+          "id": "m04-q144",
+          "number": 144,
+          "stem": "Choose the best answer to complete blank (144).",
+          "blankRef": "m04-p6-s4-d1-g3",
+          "choices": [
+            {"id": "A", "text": "roast"},
+            {"id": "B", "text": "roasting"},
+            {"id": "C", "text": "roaster"},
+            {"id": "D", "text": "roasted"}
+          ],
+          "answerId": "D",
+          "skill": "態・分詞",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s4-d1-g3", "keyPoint": "Each batch is carefully ___ in small quantities at our Portland facility. 主語 Each batch（各バッチの豆）は「焙煎される」側なので受動態が必要。"}
+          ],
+          "explanationJa": "主語の Each batch（コーヒー豆の各バッチ）は「焙煎される」側であり、前に be 動詞 is と副詞 carefully があります。受動態を作る過去分詞 roasted を選びます。",
+          "translationJa": {
+            "text": "空所144を含む文：豊かな香りと滑らかな後味を保つため、各バッチはポートランドの当社施設にて少量ずつ丁寧に焙煎されています。"
+          },
+          "choiceExplanationsJa": {
+            "A": "roast は動詞の原形または名詞であり、is carefully の後ろに置いて受動態を作ることはできません。",
+            "B": "roasting は現在分詞で、is roasting とすると「各バッチが（何かを）焙煎している」という能動の意味になり不自然です。",
+            "C": "roaster は「焙煎機・焙煎業者」という名詞であり、主語 Each batch とイコールの関係にならないため不適切です。",
+            "D": "roasted は過去分詞で、is carefully roasted で「丁寧に焙煎されている」という正しい受動態を作れます。"
+          },
+          "vocabulary": [
+            {"term": "batch", "meaningJa": "（1回分の）製造量・バッチ"},
+            {"term": "roast", "meaningJa": "焙煎する"},
+            {"term": "preserve", "meaningJa": "保つ・維持する"}
+          ]
+        },
+        {
+          "id": "m04-q145",
+          "number": 145,
+          "stem": "Choose the best sentence to complete blank (145).",
+          "blankRef": "m04-p6-s4-d1-g3",
+          "choices": [
+            {"id": "A", "text": "Our Portland warehouse will be closed for inventory on Monday."},
+            {"id": "B", "text": "Most of our coffee beans are sourced from family-owned farms."},
+            {"id": "C", "text": "If your staff enjoys the sample, we can add this blend to your monthly delivery at no extra setup fee."},
+            {"id": "D", "text": "Please return any unused shipping cartons to the delivery driver."}
+          ],
+          "answerId": "C",
+          "skill": "文挿入",
+          "difficulty": "hard",
+          "evidence": [
+            {"ref": "m04-p6-s4-d1-g3", "keyPoint": "直後の文に Simply let me know by October 10 so that I can adjust your November shipment. とあり、11月の定期配送にこのブレンドを追加できるという提案が必要。"}
+          ],
+          "explanationJa": "空所145の直後に「11月の配送分を調整できるよう、10月10日までにお知らせください」とあります。配送内容の調整（新ブレンドの追加）を提案するCが、直後の連絡依頼と最も自然につながります。",
+          "translationJa": {
+            "text": "空所145に入る文を選ぶ。",
+            "choices": {
+              "A": "当社のポートランド倉庫は月曜日に棚卸しのため休業いたします。",
+              "B": "当社のコーヒー豆のほとんどは家族経営の農園から仕入れています。",
+              "C": "社員の皆様にサンプルを気に入っていただけましたら、追加の設定手数料なしで毎月の定期配送にこのブレンドを追加することができます。",
+              "D": "未使用の配送用段ボール箱は配達ドライバーへご返却ください。"
+            }
+          },
+          "choiceExplanationsJa": {
+            "A": "倉庫の棚卸し休業の連絡であり、直後の「11月の配送分を調整するので10月10日までに連絡してほしい」という文につながりません。",
+            "B": "コーヒー豆の仕入れ先の説明だけでは、なぜ10月10日までに連絡して11月配送分を調整するのかが分かりません。",
+            "C": "試飲サンプルが好評なら毎月の定期配送に追加できると提案しており、直後の10月10日までの連絡依頼と完璧につながります。",
+            "D": "未使用の段ボール箱の返却依頼であり、11月配送分の内容調整という直後の文脈とは関係がありません。"
+          },
+          "vocabulary": [
+            {"term": "setup fee", "meaningJa": "設定手数料・初期費用"},
+            {"term": "adjust", "meaningJa": "調整する・変更する"},
+            {"term": "monthly delivery", "meaningJa": "毎月の定期配送"}
+          ]
+        },
+        {
+          "id": "m04-q146",
+          "number": 146,
+          "stem": "Choose the best answer to complete blank (146).",
+          "blankRef": "m04-p6-s4-d1-g4",
+          "choices": [
+            {"id": "A", "text": "In addition to"},
+            {"id": "B", "text": "Instead of"},
+            {"id": "C", "text": "Prior to"},
+            {"id": "D", "text": "Except for"}
+          ],
+          "answerId": "A",
+          "skill": "前置詞句",
+          "difficulty": "medium",
+          "evidence": [
+            {"ref": "m04-p6-s4-d1-g4", "keyPoint": "___ our seasonal blends, we are now offering quarterly machine descaling at no extra charge... 季節ブレンドに「加えて」追加サービスを提供するという文脈。"}
+          ],
+          "explanationJa": "前の段落で季節限定ブレンドを紹介したうえで、この段落では「四半期ごとのマシン水垢除去サービスも追加料金なしで提供する」と特典を付け加えています。「〜に加えて」を表す In addition to を選びます。",
+          "translationJa": {
+            "text": "空所146を含む文：季節限定ブレンドに加え、今秋に年間サービス契約を更新されるすべてのお客様を対象に、四半期ごとのマシン水垢除去サービスを追加料金なしで提供しております。"
+          },
+          "choiceExplanationsJa": {
+            "A": "In addition to は「〜に加えて」を表す前置詞句で、季節限定ブレンドに続けて新たな更新特典を紹介する文脈にぴったりです。",
+            "B": "Instead of は「〜の代わりに」という意味で、季節限定ブレンドを取りやめて別のサービスを出すことになり、前の段落の提案と矛盾します。",
+            "C": "Prior to は「〜より前に」という時間的な前後関係を表す前置詞句であり、商品とサービスを並べるここでは使えません。",
+            "D": "Except for は「〜を除いて」という意味であり、季節限定ブレンドを除外する文脈ではないため不適切です。"
+          },
+          "vocabulary": [
+            {"term": "in addition to", "meaningJa": "〜に加えて"},
+            {"term": "quarterly", "meaningJa": "四半期ごとの"},
+            {"term": "service agreement", "meaningJa": "サービス契約"}
+          ]
+        }
+      ]
+    }
+  ]
+}

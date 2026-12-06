@@ -1,0 +1,167 @@
+@53|家具の配送日変更
+: f|Hello, Rowan Home Furnishings? My name is Elena Park. I ordered a dining table last week, and it's scheduled to be delivered this Wednesday morning.|もしもし、ローワン・ホーム・ファニッシングスでしょうか。エレナ・パークと申します。先週ダイニングテーブルを注文して、今週水曜日の午前に配送予定になっています。
+: m|Let me check your order, Ms. Park. Yes, I see a delivery window between nine and noon this Wednesday. Is there a problem with that time?|ご注文を確認いたします、パーク様。はい、今週水曜日の午前9時から正午の配送枠となっております。そのお時間に何かご都合が悪いでしょうか。
+: f|Actually, we have a client presentation at my office all morning, so no one will be home to sign for the table.|実は午前中ずっと職場で顧客向けのプレゼンがありまして、テーブルの受け取りサインをできる人が家にいないんです。
+: m|I understand. We can move your delivery to Thursday afternoon, between one and four, if that works better for you.|承知いたしました。ご都合がよろしければ、木曜日の午後1時から4時の枠に配送を変更できます。
+: f|Thursday afternoon is perfect. Will the drivers call before they arrive?|木曜日の午後なら完璧です。配達員の方は到着前に電話をくださいますか。
+: m|Yes, they always call about thirty minutes ahead of time. I'll update your schedule now and send a confirmation text to your phone.|はい、いつも到着の約30分前にお電話いたします。ただいま予定を更新し、確認のテキストメッセージを携帯電話にお送りします。
+? 53|目的|easy|t1,t3|Why is the woman calling?|女性はなぜ電話をしていますか。
++ To reschedule a furniture delivery.|家具の配送日を変更するため。|水曜日の午前に予定されているダイニングテーブルの配送について、家に誰もいないため日時を変更しようとしています。
+- To cancel an order for a dining table.|ダイニングテーブルの注文を取り消すため。|注文の取り消しではなく、配送日時の変更です。
+- To report a damaged piece of furniture.|破損した家具を報告するため。|家具はまだ配送されておらず、破損の話はありません。
+- To ask for directions to a showroom.|ショールームへの道順を尋ねるため。|ショールームや道順についての言及はありません。
+% delivery window=配送時間帯・配送枠|sign for=～の受け取りサインをする|reschedule=予定を変更する
+? 54|発言意図|medium|t2,t3|What does the woman mean when she says, “Actually, we have a client presentation at my office all morning”?|女性が「実は午前中ずっと職場で顧客向けのプレゼンがありまして」と言うのはどういう意味ですか。
++ She cannot receive the delivery on Wednesday morning.|水曜日の午前に配送を受け取れない。|水曜午前の配送枠で問題があるかという男性の質問に対し、仕事で不在のため受け取れない理由を伝えています。
+- She wants the table delivered to her office instead.|代わりに職場へテーブルを届けてほしい。|職場への配送変更は依頼しておらず、木曜午後への日時変更を希望しています。
+- She needs to buy extra chairs for a meeting.|会議のために追加の椅子を買う必要がある。|椅子の購入や会議用家具の話は出ていません。
+- She will be out of town for the rest of the week.|今週の残りは出張で町を離れる。|木曜日の午後なら受け取れると答えています。
+% client presentation=顧客向けのプレゼン|ahead of time=前もって・事前に|confirmation text=確認のテキストメッセージ
+? 55|次の行動|easy|t6|What does the man say he will do next?|男性はこの後何をすると言っていますか。
++ Send the woman a confirmation message.|女性に確認メッセージを送る。|配送予定を更新し、女性の携帯電話に確認のテキストメッセージを送ると述べています。
+- Call the delivery drivers immediately.|配達員にすぐ電話をする。|配達員が到着30分前に電話すると説明しているだけで、男性が今すぐ電話するとは言っていません。
+- Refund the woman's delivery fee.|女性に配送料を返金する。|配送料や返金の話は出ていません。
+- Check the warehouse for another table.|別のテーブルを倉庫で確認する。|倉庫や在庫確認についての言及はありません。
+% update=更新する|arrive=到着する|confirmation=確認
+@56|社内ボランティア清掃イベントの準備〔3人〕
+: m|Thanks for stopping by, everyone. Our company's annual riverfront cleanup is this Saturday, so let's make sure Crestline Logistics is ready for our forty volunteers.|皆さん、立ち寄ってくれてありがとう。当社恒例の川岸清掃ボランティアが今週土曜日なので、クレストライン・ロジスティクスの40人の参加者に向けた準備を確認しましょう。
+: f|I ordered forty pairs of work gloves and heavy-duty trash bags from our supplier, and they're already stacked in the break room.|取引先から作業用手袋40双と厚手のごみ袋を注文して、すでに休憩室に積んであります。
+: m|That's great, Priya. Carlos, how are the refreshments coming along?|すばらしい、プリヤ。カルロス、飲み物や軽食の準備はどうですか。
+: b|The local bakery confirmed the box lunches for noon, and I've reserved two large water coolers. The only issue is that we don't have enough reusable cups for everyone.|地元のベーカリーは正午の弁当を確定してくれて、大型のウォータークーラーも2台予約しました。唯一の問題は、全員分の再利用可能なカップが足りないことです。
+: m|We definitely want to avoid single-use plastic cups at an environmental event. Can we borrow extras from the cafeteria?|環境イベントなので、使い捨てのプラスチックカップはぜひ避けたいですね。社員食堂から予備を借りられますか。
+: b|Good idea. I'll go talk to the cafeteria manager right after this meeting and see if she can lend us thirty more.|いい考えですね。この会議のすぐ後に食堂の責任者に話しに行って、あと30個貸してもらえるか聞いてみます。
+? 56|詳細|easy|t1|What event are the speakers organizing?|話し手たちはどんなイベントを企画していますか。
++ A community cleanup.|地域の清掃活動。|当社恒例の川岸清掃ボランティアの準備を確認していると冒頭で述べています。
+- A company picnic.|社内のピクニック。|弁当や飲み物は用意しますが、目的は川岸の清掃ボランティアです。
+- A warehouse safety training.|倉庫の安全研修。|作業用手袋は清掃用であり、安全研修の話はありません。
+- A bakery tasting event.|ベーカリーの試食会。|ベーカリーは昼食の弁当を注文した先として出てくるだけです。
+% riverfront=川岸・川沿い|heavy-duty=厚手の・丈夫な|refreshments=軽食・飲み物
+? 57|問題点|medium|t4|What problem does Carlos mention?|カルロスはどんな問題を述べていますか。
++ There are not enough reusable cups.|再利用可能なカップが足りない。|全員分の再利用可能なカップが足りないと述べています。
+- The bakery canceled the lunch order.|ベーカリーが昼食の注文を取り消した。|ベーカリーは正午の弁当を確定しています。
+- The work gloves have not arrived yet.|作業用手袋がまだ届いていない。|手袋とごみ袋はすでに休憩室に積んであるとプリヤが述べています。
+- Too few employees volunteered.|ボランティアに応募した社員が少なすぎる。|40人の参加者がおり、人数不足の話はありません。
+% reusable=再利用可能な|single-use=使い捨ての|water cooler=ウォータークーラー・給水タンク
+? 58|次の行動|easy|t5,t6|What will Carlos most likely do next?|カルロスはこの後おそらく何をしますか。
++ Ask the cafeteria manager to lend some cups.|食堂の責任者にカップを貸してもらえるか頼む。|会議のすぐ後に食堂の責任者へ話しに行き、あと30個借りられるか聞いてみると述べています。
+- Buy plastic cups at a nearby store.|近くの店でプラスチックカップを買う。|使い捨てのプラスチックカップは避けたいと男性が述べています。
+- Move the supplies out of the break room.|休憩室から備品を運び出す。|備品を運ぶという発言はありません。
+- Call the bakery to change the delivery time.|配達時間を変更するためベーカリーに電話する。|ベーカリーの弁当は正午で確定しており、変更の話はありません。
+% environmental=環境の|lend=貸す|cafeteria manager=社員食堂の責任者
+@59|出張経費の精算手続き
+: g|Hi, Owen. Do you have a quick minute? I'm submitting my travel expenses from last week's Chicago conference, and I realized I misplaced my paper hotel receipt.|こんにちは、オーウェン。少しよろしいですか。先週のシカゴ会議の出張経費を申請しているのですが、ホテルの紙の領収書をなくしてしまったことに気づいたんです。
+: b|Let's see—our accounting department needs all receipts uploaded by Friday afternoon to include them in this month's reimbursement.|ええと、経理部では今月分の精算に含めるために、金曜日の午後までにすべての領収書をアップロードする必要があります。
+: g|Could I just attach a copy of my corporate credit card statement instead? It shows the total amount I paid to the hotel.|代わりに法人クレジットカードの明細書のコピーを添付するだけではだめでしょうか。ホテルに支払った合計額は載っています。
+: b|Our auditors require a breakdown of room charges and taxes.|監査担当者が宿泊料金と税金の内訳を必要としているんです。
+: g|Oh, right—the credit card statement only lists the final total. I guess I'll need to get another copy from the hotel.|ああ、そうですね。カード明細には最終合計しか載っていません。ホテルから再発行してもらう必要がありますね。
+: b|Yes, most hotels can e-mail a duplicate PDF within an hour if you call the front desk. Once you get it, just upload it to the expense portal.|はい、たいていのホテルはフロントに電話すれば1時間以内に控えのPDFをメールで送ってくれますよ。届いたら、経費精算ポータルにアップロードするだけです。
+? 59|目的|easy|t1|Why does the woman approach the man?|女性はなぜ男性に話しかけていますか。
++ She lost a receipt for her business trip.|出張の領収書をなくしたから。|先週のシカゴ会議の出張経費を申請するにあたり、ホテルの紙の領収書をなくしてしまったと相談しています。
+- She was overcharged by a hotel in Chicago.|シカゴのホテルで過剰請求されたから。|過剰請求の話は出ていません。
+- She needs approval to attend a conference.|会議への出席承認が必要だから。|会議は先週すでに終わっています。
+- She cannot log in to the expense portal.|経費精算ポータルにログインできないから。|ログインの不具合については述べていません。
+% misplace=置き忘れる・なくす|reimbursement=経費精算・払い戻し|accounting department=経理部
+? 60|発言意図|medium|t3,t4,t5|What does the man mean when he says, “Our auditors require a breakdown of room charges and taxes”?|男性が「監査担当者が宿泊料金と税金の内訳を必要としているんです」と言うのはどういう意味ですか。
++ A credit card statement is not acceptable.|クレジットカードの明細書では認められない。|明細書のコピーで代用できるかという女性の質問に対し、内訳が必要だと答えており、合計額しか載っていない明細書では不可であることを示しています。
+- The woman paid too much in hotel taxes.|女性はホテルの税金を払いすぎている。|税額の過多ではなく、内訳の記載が必要だという規定の話です。
+- The accounting deadline has been extended.|経理の締切が延長された。|締切は金曜日の午後のままで、延長の話はありません。
+- The auditors will contact the hotel directly.|監査担当者が直接ホテルに連絡する。|ホテルに連絡するのは女性自身です。
+% auditor=監査担当者|breakdown=内訳|credit card statement=クレジットカード明細書
+? 61|次の行動|easy|t5,t6|What will the woman most likely do next?|女性はこの後おそらく何をしますか。
++ Contact the hotel to request a duplicate receipt.|ホテルに連絡して領収書の控えを依頼する。|ホテルから再発行してもらう必要があると述べ、男性もフロントに電話してPDFを送ってもらうよう助言しています。
+- Submit her credit card statement online.|クレジットカードの明細書をオンラインで提出する。|明細書では内訳が分からず認められないため、提出しません。
+- Wait until next month to file her expenses.|来月まで経費申請を待つ。|1時間以内にPDFをもらってアップロードすれば今月分に間に合います。
+- Ask an auditor to review her travel form.|監査担当者に申請書の確認を頼む。|監査担当者に直接依頼する話はありません。
+% duplicate=控え・複製|front desk=フロント|expense portal=経費精算ポータル
+@62|社用ノートの印刷業者選び〔図表〕
+# Custom Notebook Quotes|オリジナルノートの見積もり
+= Vendor|業者; Price per Unit|単価; Turnaround|納期
+= Bayview Press|ベイビュー・プレス; $6.50|6.50ドル; 10 business days|10営業日
+= Summit Print|サミット・プリント; $7.25|7.25ドル; 5 business days|5営業日
+= Linden Graphics|リンデン・グラフィックス; $8.50|8.50ドル; 3 business days|3営業日
+= Meadow Copy|メドウ・コピー; $5.90|5.90ドル; 14 business days|14営業日
+: f|Hi, Lucas. I collected quotes from four print shops for the branded notebooks we're handing out at our annual client summit.|こんにちは、ルーカス。年次クライアント・サミットで配布するロゴ入りノートについて、印刷会社4社から見積もりを集めました。
+: m|Thanks, Nora. Since the summit is in seven business days, we'll have to skip the two vendors with the longest turnaround times.|ありがとう、ノラ。サミットまであと7営業日なので、納期が一番長い2社は見送らないといけませんね。
+: f|Right. That leaves two options. The faster one can get them to us in three days, but our marketing budget is capped at eight dollars per notebook.|そうですね。残りは2社です。早い方は3日で届けてくれますが、マーケティング予算はノート1冊あたり最大8ドルまでなんです。
+: m|Okay, then we can't use that one either. Let's place the order with the other vendor that fits both our deadline and our budget.|わかりました、ではそちらも使えませんね。納期と予算の両方に合うもう一方の業者に発注しましょう。
+: f|Sounds good. I'll send them our final cover artwork this afternoon so they can start printing right away.|了解しました。すぐ印刷を始められるよう、今日の午後に最終版の表紙デザインを送ります。
+? 62|詳細|easy|t1|What are the speakers ordering?|話し手たちは何を注文しようとしていますか。
++ Branded notebooks.|ロゴ入りのノート。|年次クライアント・サミットで配布するロゴ入りノートの見積もりを集めたと冒頭で述べています。
+- Event name badges.|イベント用の名札。|名札についての言及はありません。
+- Promotional tote bags.|販促用のトートバッグ。|トートバッグの話は出ていません。
+- Printed conference agendas.|印刷された会議の予定表。|予定表ではなくノートです。
+% branded=ロゴ入りの・自社ブランドの|hand out=配布する|turnaround time=納期・所要時間
+? 63|図表照合・業者|medium|t2,t3,t4,r2c1,r2c2,r2c3|Look at the table. Which vendor will the speakers most likely choose?|表を見てください。話し手たちはどの業者を選ぶと考えられますか。
++ Summit Print.|サミット・プリント。|サミットは7営業日後なので10営業日と14営業日の2社は除外されます。さらに予算上限は1冊8ドルなので8.50ドルのリンデン・グラフィックスも除外され、納期5営業日・単価7.25ドルのサミット・プリントになります。
+- Bayview Press.|ベイビュー・プレス。|単価は6.50ドルと予算内ですが、納期が10営業日で7営業日後のサミットに間に合いません。
+- Linden Graphics.|リンデン・グラフィックス。|納期は3営業日で最速ですが、単価が8.50ドルで予算上限の8ドルを超えています。
+- Meadow Copy.|メドウ・コピー。|単価は5.90ドルで最安ですが、納期が14営業日のため間に合いません。
+% be capped at=～を上限とする|place an order=発注する|deadline=締切・期限
+? 64|次の行動|easy|t5|What will Nora do this afternoon?|ノラは今日の午後何をしますか。
++ Send the cover design to the printer.|表紙デザインを印刷業者に送る。|すぐ印刷を始められるよう、今日の午後に最終版の表紙デザインを送ると述べています。
+- Ask for a discount on the order.|注文の割引を交渉する。|割引交渉の話は出ていません。
+- Review the summit guest list.|サミットの招待客リストを確認する。|招待客リストについての言及はありません。
+- Request a sample from another shop.|別の業者にサンプルを依頼する。|すでに発注先を決定しています。
+% cover artwork=表紙デザイン・表紙データ|right away=すぐに|quote=見積もり
+@65|空港シャトルバスの手配〔3人・図表〕
+# Airport Express Shuttle Schedule|空港急行シャトル時刻表
+= Route|路線; Departure|出発時刻; Arrival at Airport|空港到着時刻
+= Shuttle A|シャトルA; 1:15 P.M.|午後1時15分; 2:00 P.M.|午後2時00分
+= Shuttle B|シャトルB; 2:00 P.M.|午後2時00分; 2:45 P.M.|午後2時45分
+= Shuttle C|シャトルC; 2:45 P.M.|午後2時45分; 3:30 P.M.|午後3時30分
+= Shuttle D|シャトルD; 3:30 P.M.|午後3時30分; 4:15 P.M.|午後4時15分
+: g|Daniel, Mei—let's finalize the airport shuttle for our visiting engineers tomorrow afternoon. Daniel, when does their factory tour wrap up?|ダニエル、メイ、明日の午後に帰国する訪問エンジニア向けの空港シャトルを確定しましょう。ダニエル、工場見学は何時に終わりますか。
+: m|It ends at one forty-five, right in front of the main lobby, so they'll be ready to board a shuttle shortly after that.|午後1時45分に正面ロビーの前で終わるので、そのすぐ後にシャトルに乗れる状態です。
+: g|All right, so they can't catch the earliest afternoon departure. Mei, what time do they need to be at the airport?|わかりました、では午後の最初の便には乗れませんね。メイ、彼らは何時までに空港に着いている必要がありますか。
+: f|Their international flight departs at five o'clock, and the airline recommends checking in by three o'clock at the latest.|国際線の出発が5時で、航空会社は遅くとも3時までにチェックインするよう勧めています。
+: g|Got it. That narrows it down to one shuttle on the schedule. Mei, could you reserve six seats on that bus and e-mail the boarding passes to the visitors?|了解しました。時刻表で1便に絞られますね。メイ、そのバスで6席を予約して、訪問客に搭乗券をメールしておいてもらえますか。
+: f|Sure, I'll take care of that right now.|はい、今すぐ手配します。
+? 65|詳細|easy|t1|Who are the speakers arranging transportation for?|話し手たちは誰のために交通手段を手配していますか。
++ Visiting engineers.|訪問中のエンジニア。|訪問エンジニア向けの空港シャトルを確定しようと冒頭で述べています。
+- Newly hired technicians.|新入社員の技術者。|新入社員ではなく訪問客です。
+- Factory tour guides.|工場見学の案内係。|工場見学に参加する訪問エンジニアのための手配です。
+- Airline representatives.|航空会社の担当者。|航空会社はチェックイン時刻の目安として言及されるだけです。
+% wrap up=終わる・締めくくる|board=乗車する・搭乗する|narrow down=絞り込む
+? 66|図表照合・出発時刻|medium|t2,t4,r2c1,r2c2,r2c3|Look at the schedule. What time does the shuttle the speakers choose depart?|時刻表を見てください。話し手たちが選ぶシャトルは何時に出発しますか。
++ At 2:00 P.M.|午後2時00分。|工場見学は1時45分に終わるため1時15分発のシャトルAは乗れません。また遅くとも3時までに空港でチェックインする必要があるため、3時30分着と4時15分着のC・Dも除外され、2時00分発・2時45分着のシャトルBになります。
+- At 1:15 P.M.|午後1時15分。|工場見学が終わる1時45分より前の出発のため乗れません。
+- At 2:45 P.M.|午後2時45分。|空港到着が3時30分になり、3時までのチェックインに間に合いません。
+- At 3:30 P.M.|午後3時30分。|空港到着が4時15分になり、3時までのチェックインに間に合いません。
+% at the latest=遅くとも|check in=チェックインする|departure=出発
+? 67|依頼内容|easy|t5,t6|What is Mei asked to do?|メイは何をするよう頼まれていますか。
++ Book seats on the shuttle and e-mail the passes.|シャトルの席を予約し、搭乗券をメールで送る。|そのバスで6席を予約し、訪問客に搭乗券をメールするよう頼まれています。
+- Lead the afternoon factory tour.|午後の工場見学を案内する。|工場見学の案内役についての言及はありません。
+- Confirm the flight's departure gate.|フライトの出発ゲートを確認する。|出発ゲートの確認は頼まれていません。
+- Meet the engineers at the airport.|空港でエンジニアたちと合流する。|空港へ同行する話はありません。
+% boarding pass=搭乗券|take care of=～を手配する・対応する|main lobby=正面ロビー
+@68|コワーキングスペースの会員プラン変更〔図表〕
+# Harbor Coworking Membership Plans|ハーバー・コワーキング会員プラン
+= Plan|プラン; Meeting Room Hours|会議室利用時間; Monthly Rate|月額料金
+= Flex Desk|フレックスデスク; 2 hours|2時間; $180|180ドル
+= Dedicated Desk|固定デスク; 6 hours|6時間; $310|310ドル
+= Team Pod|チームポッド; 12 hours|12時間; $540|540ドル
+= Private Suite|プライベートスイート; 20 hours|20時間; $890|890ドル
+: g|Hi, I'm calling from Solis Design. We currently have your Dedicated Desk membership, and I'd like to upgrade to a higher plan starting on the first of next month.|こんにちは、ソリス・デザインからお電話しています。現在そちらの固定デスク会員を利用しているのですが、来月1日から上位プランに変更したいんです。
+: b|I'd be happy to help with that. Are you needing more workspace, or additional meeting room hours?|喜んでお手伝いします。作業スペースを増やしたいのでしょうか、それとも会議室の利用時間を増やしたいのでしょうか。
+: g|Mainly meeting room hours. We've started holding weekly video calls with overseas clients, so six hours a month isn't enough anymore. Moving up one tier should cover what we need.|主に会議室の利用時間です。海外のクライアントと毎週ビデオ会議をするようになり、月6時間ではもう足りないんです。1段階上げれば必要な分をまかなえると思います。
+: b|Got it—that'll double your monthly meeting room allowance. I'll update your membership for next month's billing cycle.|承知しました。それで毎月の会議室利用枠が2倍になりますね。来月の請求サイクルに合わせて会員プランを更新いたします。
+: g|Thanks. Also, how do we reserve the larger conference room once the new plan kicks in?|ありがとうございます。あと、新しいプランが始まったら、大きい方の会議室はどうやって予約すればいいですか。
+: b|Just open our mobile app, select the room you want, and your updated hours will be applied automatically at checkout.|当社のモバイルアプリを開いて希望の部屋を選ぶだけで、予約確定時に新しい利用枠が自動的に適用されます。
+? 68|理由|easy|t3|Why does the woman want to change her company's membership plan?|女性はなぜ会社の会員プランを変更したいのですか。
++ Her team needs more meeting room hours.|チームにより多くの会議室利用時間が必要だから。|海外クライアントと毎週ビデオ会議をするようになり、現在の月6時間では足りないためと述べています。
+- Her company is moving to another city.|会社が別の都市へ移転するから。|移転の話は出ていません。
+- Her current desk area is too noisy.|現在のデスク周辺がうるさすぎるから。|騒音についての言及はありません。
+- Her team wants a discount on annual billing.|チームが年払いの割引を希望しているから。|年払いや割引の話は出ていません。
+% overseas=海外の|billing cycle=請求サイクル|allowance=割り当て・利用枠
+? 69|図表照合・料金|hard|t1,t3,t4,r2c1,r3c1,r3c2,r3c3|Look at the table. How much will the woman's company pay per month under the new plan?|表を見てください。新しいプランでは、女性の会社は毎月いくら支払いますか。
++ $540.|540ドル。|現在は月6時間の固定デスク会員で、1段階上げる（Moving up one tier）ことで利用枠が2倍（12時間）になります。表で該当するチームポッドの月額料金は540ドルです。
+- $180.|180ドル。|月2時間のフレックスデスクの料金で、現在より下位のプランです。
+- $310.|310ドル。|現在契約している固定デスクの月額料金です。
+- $890.|890ドル。|月20時間のプライベートスイートの料金で、2段階上のプランになります。
+% kick in=（制度・プランなどが）発効する・始まる|tier=段階・等級|dedicated=専用の・固定の
+? 70|方法|medium|t5,t6|How can the woman's team reserve the larger conference room?|女性のチームはどうすれば大きい方の会議室を予約できますか。
++ By using a mobile app.|モバイルアプリを使う。|モバイルアプリを開いて希望の部屋を選べば、新しい利用枠が自動適用されると男性が案内しています。
+- By calling the front desk in advance.|事前にフロントへ電話する。|電話予約ではなくモバイルアプリからの予約です。
+- By e-mailing the building manager.|ビルの管理者にメールする。|ビル管理者へのメールの話は出ていません。
+- By signing a sheet outside the room.|部屋の外にある用紙に記入する。|用紙への記入についての言及はありません。
+% automatically=自動的に|apply=適用する|checkout=決済・予約確定画面

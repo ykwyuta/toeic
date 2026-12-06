@@ -1,0 +1,125 @@
+@7|オフィス|場所|easy|Where should I store the extra folding chairs?|余った折りたたみ椅子はどこにしまえばいいですか。
++ In the storage room behind the stage.|ステージ裏の倉庫です。|Where に対し、倉庫という具体的な場所を答えています。
+- We need twenty more chairs.|椅子があと20脚必要です。|chairs を繰り返していますが、必要数の話で収納場所を答えていません。
+- Right after the seminar ends.|セミナーが終わった直後です。|時間の答えで、Where が尋ねる場所になっていません。
+% store=収納する・保管する|folding chair=折りたたみ椅子|storage room=倉庫・収納室
+@8|人事|人物|easy|Who is interviewing the candidates for the accounting position?|経理職の応募者を面接するのは誰ですか。
++ Mr. Okafor and Ms. Sato from finance.|財務部のオカフォーさんとサトウさんです。|Who に対し、面接を担当する人物の名前と部署を答えています。
+- In the small meeting room on the fifth floor.|5階の小さな会議室でです。|場所の答えで、Who が尋ねる人物になっていません。
+- About six applicants applied.|およそ6人の応募者が申し込みました。|応募者数の答えで、面接官が誰かを答えていません。
+% interview=面接する|candidate=応募者・候補者|accounting=経理・会計
+@9|交通|時期|easy|When does the shuttle bus to the main terminal leave?|メインターミナル行きのシャトルバスはいつ出発しますか。
++ Every twenty minutes on the hour.|正時から20分おきに出ます。|When に対し、出発の運行間隔で答えています。
+- Outside the west entrance.|西口の外です。|乗り場の場所の答えで、出発時刻になっていません。
+- Yes, it's free for hotel guests.|はい、ホテルの宿泊客は無料です。|When の疑問文には Yes / No で答えません。
+% shuttle bus=シャトルバス|terminal=ターミナル|on the hour=毎正時に（0分に）
+@10|業務|内容|easy|What kind of paper do we use for the color brochures?|カラーパンフレットにはどのような紙を使っていますか。
++ The glossy stock from Mercer Paper.|マーサー製紙の光沢紙です。|What kind of に対し、使用している紙の種類を具体的に答えています。
+- We ordered five hundred copies.|500部注文しました。|注文部数の答えで、紙の種類になっていません。
+- By the end of this week.|今週末までです。|期限の答えで、紙の種類を答えていません。
+% brochure=パンフレット|glossy=光沢のある|stock=（印刷用の）紙・用紙
+@11|施設|期間|easy|How long will the elevator maintenance take?|エレベーターの点検はどのくらいかかりますか。
++ Only about forty-five minutes.|45分ほどだけです。|How long（所要時間）に対し、かかる時間を具体的に答えています。
+- On the ground floor.|1階です。|場所の答えで、所要時間になっていません。
+- The technician called this morning.|技術者が今朝電話をしてきました。|技術者の連絡の話で、点検にかかる時間を答えていません。
+% elevator=エレベーター|maintenance=点検・保守|ground floor=1階
+@12|飲食|理由|easy|Why was the catering order changed at the last minute?|ケータリングの注文はなぜ直前に変更されたのですか。
++ More people confirmed their attendance.|出席を確定した人が増えたからです。|Why に対し、注文を変更した理由を具体的に述べています。
+- At twelve thirty in the atrium.|12時半にアトリウムでです。|時刻と場所の答えで、変更の理由になっていません。
+- Yes, we ordered vegetarian sandwiches.|はい、ベジタリアン用のサンドイッチを注文しました。|Why の疑問文には Yes / No で答えません。
+% catering=ケータリング・仕出し|at the last minute=直前に|attendance=出席
+@13|事務|依頼|easy|Could you print out two copies of the agenda for me?|議題表を2部印刷していただけますか。
++ Of course, I'll bring them to your desk.|もちろんです、お席にお持ちしますね。|依頼を快諾し、印刷して届けると伝えています。
+- The printer is near the stairs.|プリンターは階段の近くにあります。|print から連想したプリンターの場所の話で、依頼への応答になっていません。
+- We discussed that item yesterday.|その項目は昨日話し合いました。|議題の内容の話で、印刷の依頼に答えていません。
+% print out=印刷する|agenda=議題表|bring=持ってくる
+@14|IT|選択|easy|Which laptop model did the design team choose?|デザインチームはどのノートパソコンの機種を選びましたか。
++ The lightweight one with the larger screen.|画面が大きい軽量モデルです。|Which に対し、選んだ機種の特徴を特定して答えています。
+- They work on the fourth floor.|彼らは4階で働いています。|場所の答えで、選んだ機種になっていません。
+- Last Wednesday afternoon.|先週の水曜日の午後です。|時期の答えで、機種を答えていません。
+% model=機種・モデル|lightweight=軽量の|screen=画面
+@15|出張|Yes/No・間接応答|medium|Have you booked your hotel room in Vancouver yet?|バンクーバーのホテルの部屋はもう予約しましたか。
++ I'm waiting for the conference organizer to send the discount code.|会議の主催者から割引コードが届くのを待っているんです。|Yes / No を使わず、割引コード待ちのためまだ予約していないと間接的に伝えています。
+- The flight takes about three hours.|フライトは3時間ほどかかります。|移動時間の話で、ホテル予約の有無に答えていません。
+- Yes, I read that book last summer.|はい、その本は去年の夏に読みました。|book（予約する）を名詞「本」の意味で使ったひっかけです。
+% book=予約する|conference organizer=会議の主催者|discount code=割引コード
+@16|飲食|二者択一|easy|Would you like your coffee with milk or black?|コーヒーはミルク入りとブラックのどちらになさいますか。
++ Just black, please.|ブラックだけでお願いします。|二者択一の質問に、片方を選んで答えています。
+- Yes, I'd love a cup of tea.|はい、紅茶を1杯いただきたいです。|二者択一に Yes で答えており、しかも別の飲み物を頼んでいます。
+- From the café across the street.|通りの向かいのカフェからです。|購入場所の答えで、好みの選択になっていません。
+% black=（コーヒーが）ブラックの|across the street=通りの向かいに|a cup of=1杯の
+@17|業務|提案|medium|Why don't we test the new microphone before the guests arrive?|来場者が到着する前に新しいマイクをテストしませんか。
++ Good thinking. I'll turn on the sound system now.|いい考えですね。今すぐ音響設備の電源を入れます。|Why don't we ...? の提案に賛成し、すぐ準備に取りかかる応答です。
+- Because the room holds two hundred people.|その部屋は200人収容できるからです。|Why don't we を理由を尋ねる質問と取り違えた応答です。
+- The guests arrived ten minutes ago.|来場者は10分前に到着しました。|arrive を繰り返していますが、提案への応答になっていません。
+% test=テストする・試す|Good thinking.=いい考えですね。|sound system=音響設備
+@18|経理|金額|easy|How much is the registration fee for the trade workshop?|その業界ワークショップの参加費はいくらですか。
++ Seventy-five dollars if you register early.|早期登録すれば75ドルです。|How much（金額）に対し、条件付きの料金で答えています。
+- It runs from nine to four.|9時から4時まで行われます。|開催時間の答えで、参加費を答えていません。
+- You can register on our Web site.|当社のウェブサイトから登録できます。|登録方法の説明で、金額を答えていません。
+% registration fee=参加費・登録料|trade workshop=業界ワークショップ|register early=早期登録する
+@19|プロジェクト|付加疑問|medium|Ms. Holloway updated the client contact list, didn't she?|ホロウェイさんが顧客連絡先リストを更新しましたよね。
++ She's still verifying a few phone numbers.|まだいくつか電話番号を確認しているところです。|付加疑問の確認に対し、まだ作業中であると事実を伝えています。
+- I'll contact her after lunch.|昼食後に彼女に連絡します。|contact を動詞で繰り返したひっかけで、リストの更新に答えていません。
+- No, it's a very short list.|いいえ、とても短いリストです。|リストの長さの話で、更新されたかどうかに答えていません。
+% update=更新する|contact list=連絡先リスト|verify=確認する・照合する
+@20|物流|時期・間接応答|medium|When are the seasonal displays being delivered to the stores?|季節用のディスプレイはいつ店舗に配送されますか。
++ Check the schedule posted in the dispatch office.|配車室に掲示されている予定表を見てください。|日時を直接答えず、確認できる場所を案内する自然な間接応答です。
+- Near the main entrance of each shop.|各店舗の正面入口の近くです。|設置場所の答えで、配送時期になっていません。
+- They look very colorful this year.|今年はとてもカラフルに見えます。|ディスプレイの見た目の感想で、配送時期を答えていません。
+% seasonal=季節の|display=展示・ディスプレイ|dispatch office=配車室・発送管理室
+@21|施設|申し出|easy|Would you like me to carry those boxes to the van?|その箱をバンまでお運びしましょうか。
++ Thanks, they're heavier than they look.|ありがとうございます、見た目より重いんです。|申し出にお礼を言って受け入れています。
+- The van is parked in lot B.|バンはB駐車場に停まっています。|バンの場所の説明で、申し出への応答になっていません。
+- We carry several brands of shoes.|当店では複数のブランドの靴を扱っています。|carry を「（商品を）扱う」の意味で使ったひっかけです。
+% carry=運ぶ・（商品を）扱う|heavier=より重い|lot=駐車場・区画
+@22|社内|場所・間接応答|hard|Where can I pick up a replacement key card?|交換用のカードキーはどこで受け取れますか。
++ Ask the facilities manager on the second floor.|2階の施設管理責任者に聞いてみてください。|受け取り場所そのものではなく、担当者と居場所を案内する自然な間接応答です。
+- I lost mine last Tuesday.|先週の火曜日に自分のをなくしました。|自分の体験談で、受け取り場所を答えていません。
+- Yes, the card works at the back door too.|はい、そのカードは裏口でも使えます。|Where の疑問文に Yes で答えており、場所になっていません。
+% pick up=受け取る|replacement=交換用の|facilities manager=施設管理責任者
+@23|顧客対応|Yes/No・確認|medium|Did the courier drop off the signed contract this morning?|宅配便業者は今朝、署名済みの契約書を届けましたか。
++ Yes, it's in the inbox at reception.|はい、受付の受領トレイに入っています。|Yes で答え、届いた契約書の置き場所まで添えています。
+- Please sign at the bottom of page two.|2ページ目の一番下に署名してください。|signed と sign の連想で、配達されたかどうかに答えていません。
+- The contract expires in October.|契約は10月に満了します。|契約期限の話で、今朝届いたかどうかとは関係ありません。
+% courier=宅配便業者・急送便|drop off=届ける・預ける|reception=受付
+@24|会議|否定疑問|medium|Didn't Mr. Kowalski reserve the video conferencing room?|コワルスキさんはテレビ会議室を予約しませんでしたか。
++ He switched us to the boardroom instead.|代わりに役員会議室に変更したんです。|予約していない理由・経緯として、別の部屋に変更したことを伝えています。
+- The video quality was excellent.|映像の品質は素晴らしかったです。|video の連想ですが、部屋の予約に答えていません。
+- Yes, he's going to Dublin next week.|はい、彼は来週ダブリンへ行きます。|予定の話で、会議室の予約とは関係ありません。
+% video conferencing room=テレビ会議室|switch=変更する・切り替える|boardroom=役員会議室
+@25|オフィス|提案|medium|Shall we review the quarterly report together after lunch?|昼食後に四半期報告書を一緒に確認しませんか。
++ I have a dentist appointment at two, so how about at one?|2時に歯医者の予約があるので、1時はどうですか。|提案に対し、自分の予定を伝えて別時刻を提案する自然な応答です。
+- The report was very positive.|報告書はとても前向きな内容でした。|報告書の感想で、確認の提案に答えていません。
+- We had lunch in the cafeteria.|社員食堂で昼食を食べました。|lunch を繰り返した過去の話で、提案に答えていません。
+% quarterly report=四半期報告書|appointment=予約|how about=～はどうですか
+@26|IT|人物・間接応答|hard|Who can reset my password for the payroll system?|給与システムのパスワードは誰がリセットしてくれますか。
++ There's a self-service link on the login page.|ログインページにセルフサービスのリンクがありますよ。|担当者の名前ではなく、自分で解決できる手順を案内する自然な間接応答です。
+- Every second Friday.|隔週の金曜日です。|給与支給日などの頻度の答えで、誰が対応するかになっていません。
+- I set my alarm for six.|目覚ましを6時にセットしました。|reset と set の音のひっかけです。
+% reset=リセットする・再設定する|payroll system=給与システム|self-service=セルフサービスの
+@27|製造|理由・間接応答|hard|Why hasn't the afternoon shift started on line three?|3番ラインの午後シフトはなぜまだ始まっていないのですか。
++ The conveyor belt sensor is being recalibrated.|コンベヤーベルトのセンサーを再調整しているところなんです。|始まっていない理由を、設備の再調整中という事実で説明しています。
+- At the end of the assembly hall.|組立ホールの奥です。|場所の答えで、始まっていない理由になっていません。
+- She shifted the boxes to the left.|彼女はその箱を左に動かしました。|shift（勤務交代）を動詞「動かす」で使ったひっかけです。
+% shift=（勤務の）シフト|conveyor belt=コンベヤーベルト|recalibrate=再調整する
+@28|総務|発言への応答・間接応答|hard|The air in the archive room feels really humid today.|今日は資料室の空気がとても湿っぽく感じますね。
++ I'll call building maintenance to check the dehumidifier.|除湿機を確認してもらうようビル管理に電話しますね。|湿度が高いという発言を受け、原因確認のために取る行動を述べる自然な応答です。
+- Yes, we archived all the old invoices.|はい、古い請求書はすべて保管しました。|archive を動詞で繰り返したひっかけで、空気の湿気とは関係ありません。
+- It's on the basement level.|地下階にあります。|資料室の場所の説明で、湿気への応答として噛み合っていません。
+% archive room=資料室・保管室|humid=湿気の多い|dehumidifier=除湿機
+@29|顧客対応|依頼|medium|Would you mind moving your cart out of the aisle?|カートを通路から動かしていただけますか。
++ Sorry about that. I'll pull it over right away.|申し訳ありません。今すぐ端に寄せます。|Would you mind ...? に対し、謝罪してすぐ対応すると応じています。
+- I moved to this neighborhood last spring.|昨年の春にこの近所に引っ越しました。|move を「引っ越す」の意味で使ったひっかけです。
+- The aisle seat is already taken.|通路側の席はもう埋まっています。|aisle を飛行機の通路側席の連想で使ったひっかけです。
+% cart=カート・手押し車|aisle=通路|pull over=端に追いやる・寄せる
+@30|イベント|発言への応答|medium|We're running low on name badges for the registration desk.|受付デスクの名札が残り少なくなってきました。
++ I saw an unopened box of them in the supply cabinet.|備品キャビネットに未開封の箱があるのを見ましたよ。|不足しているという報告に対し、補充できる在庫の場所を教える自然な応答です。
+- He ran in the city marathon.|彼は市民マラソンを走りました。|running low（不足しかけている）と ran（走った）のひっかけです。
+- The registration desk opens at eight.|受付デスクは8時に開きます。|開始時刻の説明で、名札不足への対応になっていません。
+% run low on=～が残り少なくなる|name badge=名札|unopened=未開封の
+@31|営業|Yes/No・間接応答|hard|Will the new product line be launched in Europe this autumn?|新製品ラインは今年の秋にヨーロッパで発売されますか。
++ We're still waiting on regulatory approval there.|現地での規制当局の承認をまだ待っているところなんです。|Yes / No で断定せず、承認待ちで未確定だと伝える自然な間接応答です。
+- We had lunch at a small bistro.|小さなビストロで昼食を食べました。|launched（発売する）と lunch（昼食）の音のひっかけです。
+- It comes in three different colors.|3種類の色があります。|商品のバリエーションの説明で、発売予定に答えていません。
+% product line=製品ライン|launch=発売する・開始する|regulatory approval=規制当局の承認
